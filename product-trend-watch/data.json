@@ -520,6 +520,11 @@
       "media": [
         {
           "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/morinaga-in-jelly-family-matrix.webp",
+          "alt": "All 11 Morinaga in Jelly Taiwan pouch variants arranged in three rows with English labels"
+        },
+        {
+          "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/morinaga-in-jelly-gaba.webp",
           "alt": "Morinaga in Jelly GABA bedtime pouch"
         },
