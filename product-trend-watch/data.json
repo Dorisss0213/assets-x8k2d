@@ -423,6 +423,42 @@
       ]
     },
     {
+      "id": "foodology-coleology-cutting-jelly",
+      "category": "supplement",
+      "trend": "healthy-functional-snack",
+      "brand": "FOODOLOGY 푸드올로지",
+      "name": "Coleology Cutting Jelly",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">After-meal jelly stick</mark></strong> — chewy pomegranate jelly with chia seeds",
+        "<strong>Olive Young Slimming Awards</strong> — <a href=\"https://www.oliveyoung.co.kr/store/amusement/award.do?awardedYear=2024\" target=\"_blank\" rel=\"noopener\">2024 #3</a> → <a href=\"https://www.oliveyoung.co.kr/store/amusement/award.do?awardedYear=2025\" target=\"_blank\" rel=\"noopener\">2025 #1</a> → <a href=\"https://www.oliveyoung.co.kr/store/amusement/award.do?awardedYear=2026\" target=\"_blank\" rel=\"noopener\">2026 #1</a>",
+        "<strong>Garcinia cambogia extract</strong> — marketed for body-fat management",
+        "<strong>Resistant maltodextrin</strong> — soluble fibre marketed for post-meal blood sugar and regularity",
+        "<strong>Price</strong> — US$61.75 / 30 sticks (25 g each, <a href=\"https://global.oliveyoung.com/product/detail?prdtNo=GA240423305\" target=\"_blank\" rel=\"noopener\">Olive Young Global list price</a>)"
+      ],
+      "sales": "50M+ sticks sold by May 2026 <span class=\"hedge\">(<a href=\"https://career.adaptkorea.com/qjzfbow9\" target=\"_blank\" rel=\"noopener\">ADAPT, company-reported</a>)</span>",
+      "source": {
+        "label": "FOODOLOGY product page",
+        "url": "https://foodology-global.com/products/coleology-cutting-jelly"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/foodology-coleology-cutting-jelly-texture.webp",
+          "alt": "Pomegranate jelly stick with a close-up of chia seeds"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/foodology-coleology-cutting-jelly-pack.webp",
+          "alt": "FOODOLOGY Coleology Cutting Jelly 30-stick box and sachet"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/foodology-coleology-cutting-jelly-claims.webp",
+          "alt": "Promotional graphic with the brand’s product claims"
+        }
+      ]
+    },
+    {
       "id": "swisse-me-bubbling-candy",
       "category": "oral-care",
       "trend": "disruptive-format",
