@@ -36,20 +36,14 @@
     {
       "id": "healthy-functional-snack",
       "category": "supplement",
-      "name": "Functional Snacks & Jellies",
-      "summary": "Fortified cookies, fruit melts, snack pops and drink straws — plus functional chocolate and jellies in sticks, squeeze pouches and freeze-at-home formats."
+      "name": "Functional Snacks",
+      "summary": "Fortified cookies, fruit melts, marshmallow pops, mini cones, drink straws and functional chocolate."
     },
     {
-      "id": "skin-glow-jellies",
+      "id": "jelly",
       "category": "supplement",
-      "name": "Skin Glow Jellies",
-      "summary": "Beauty jelly sticks at Olive Young — glutathione + vitamin C for brightening, collagen peptides + hyaluronic acid for hydration, and PDRN for glow and a plumper look."
-    },
-    {
-      "id": "electrolyte-jelly",
-      "category": "supplement",
-      "name": "Electrolyte Jelly",
-      "summary": "Electrolytes in jelly form — a pre-workout pouch and a summer snack that doubles as frozen slush."
+      "name": "Jelly",
+      "summary": "Jelly sticks, squeeze pouches and freeze-at-home snacks for beauty, hydration and everyday nutrition."
     },
     {
       "id": "sleep-support",
@@ -317,7 +311,7 @@
     {
       "id": "babypantry-calcium-fe-zn-fruit-jelly",
       "category": "supplement",
-      "trend": "healthy-functional-snack",
+      "trend": "jelly",
       "brand": "BABYPANTRY 光合星球",
       "name": "Calcium, Iron & Zinc Fruit Jelly",
       "features": [
@@ -443,7 +437,7 @@
     {
       "id": "tci-jellie-supplement",
       "category": "supplement",
-      "trend": "healthy-functional-snack",
+      "trend": "jelly",
       "brand": "TCI (大江生医)",
       "name": "Jellie — Jelly Supplement",
       "features": [
@@ -471,7 +465,7 @@
     {
       "id": "foodology-coleology-cutting-jelly",
       "category": "supplement",
-      "trend": "healthy-functional-snack",
+      "trend": "jelly",
       "brand": "FOODOLOGY 푸드올로지",
       "name": "Coleology Cutting Jelly",
       "features": [
@@ -507,7 +501,7 @@
     {
       "id": "morinaga-in-jelly-family-taiwan",
       "category": "supplement",
-      "trend": "healthy-functional-snack",
+      "trend": "jelly",
       "brand": "Morinaga 森永",
       "name": "in Jelly Family (Taiwan)",
       "features": [
@@ -584,7 +578,7 @@
     {
       "id": "foodology-jeltiful-glutathione-c-jelly",
       "category": "supplement",
-      "trend": "skin-glow-jellies",
+      "trend": "jelly",
       "brand": "FOODOLOGY 푸드올로지",
       "name": "Jeltiful Glutathione C Ampoule Jelly",
       "features": [
@@ -615,7 +609,7 @@
     {
       "id": "cenovis-collagen-vitamin-jelly",
       "category": "supplement",
-      "trend": "skin-glow-jellies",
+      "trend": "jelly",
       "brand": "CENOVIS 세노비스",
       "name": "Collagen Vitamin Jelly",
       "features": [
@@ -643,7 +637,7 @@
     {
       "id": "rejuran-innerdot-dna-glow-boosting-jelly",
       "category": "supplement",
-      "trend": "skin-glow-jellies",
+      "trend": "jelly",
       "brand": "REJURAN 리쥬란",
       "name": "Innerdot DNA Glow Boosting Jelly",
       "features": [
@@ -672,7 +666,7 @@
     {
       "id": "pocari-sweat-electrolyte-jelly",
       "category": "supplement",
-      "trend": "electrolyte-jelly",
+      "trend": "jelly",
       "brand": "POCARI SWEAT 宝矿力水特",
       "name": "POCARI SWEAT Jelly",
       "features": [
@@ -700,7 +694,7 @@
     {
       "id": "want-want-electrolyte-jelly",
       "category": "supplement",
-      "trend": "electrolyte-jelly",
+      "trend": "jelly",
       "brand": "Want Want 旺旺",
       "name": "Electrolyte Jelly",
       "features": [
