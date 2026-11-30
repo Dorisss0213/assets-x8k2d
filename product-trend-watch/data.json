@@ -40,6 +40,12 @@
       "summary": "Cookies, fruit melts, snack pops and drink straws, plus functional chocolate and jelly supplements."
     },
     {
+      "id": "skin-glow-jellies",
+      "category": "supplement",
+      "name": "Skin Glow Jellies",
+      "summary": "Beauty jelly sticks at Olive Young — glutathione + vitamin C for brightening, collagen peptides + hyaluronic acid for hydration, and PDRN for glow and a plumper look."
+    },
+    {
       "id": "sleep-support",
       "category": "supplement",
       "name": "Sleep Support",
@@ -455,6 +461,94 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/foodology-coleology-cutting-jelly-claims.webp",
           "alt": "Promotional graphic with the brand’s product claims"
+        }
+      ]
+    },
+    {
+      "id": "foodology-jeltiful-glutathione-c-jelly",
+      "category": "supplement",
+      "trend": "skin-glow-jellies",
+      "brand": "FOODOLOGY 푸드올로지",
+      "name": "Jeltiful Glutathione C Ampoule Jelly",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Brightening positioning</mark></strong> — glutathione + vitamin C in a citrus jelly stick",
+        "<strong>Skincare-inspired blend</strong> — also contains niacinamide and retinol",
+        "<strong>Kuromi edition</strong> — seven jelly sticks with a Sanrio phone charm",
+        "<strong>Price</strong> — ₩21,900 / 7 sticks (<a href=\"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000248690\" target=\"_blank\" rel=\"noopener\">Olive Young Korea list price</a>)"
+      ],
+      "sales": "<strong>4.9/5</strong> · ~1,460 reviews <span class=\"hedge\">(<a href=\"https://m.oliveyoung.co.kr/m/mtn/search/result?query=foodology\" target=\"_blank\" rel=\"noopener\">Olive Young Korea snapshot</a>)</span>",
+      "source": {
+        "label": "FOODOLOGY ingredient list",
+        "url": "https://food-ology.co.kr/product/%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8c-%EC%95%B0%ED%94%8C-%EC%A0%A4%EB%A6%AC/2462/"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/foodology-jeltiful-glutathione-c-jelly-kuromi.webp",
+          "alt": "Purple Kuromi Glutathione C jelly pack and its featured ingredients",
+          "pos": "50% 35%"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/foodology-jeltiful-sanrio-collection.webp",
+          "alt": "Sanrio Jeltiful collection with Kuromi, Hello Kitty and Hangyodon"
+        }
+      ]
+    },
+    {
+      "id": "cenovis-collagen-vitamin-jelly",
+      "category": "supplement",
+      "trend": "skin-glow-jellies",
+      "brand": "CENOVIS 세노비스",
+      "name": "Collagen Vitamin Jelly",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">2,000 mg collagen peptides per stick</mark></strong> — low-molecular-weight peptides in a pomegranate jelly",
+        "<strong>Hydration positioning</strong> — collagen peptides + hyaluronic acid",
+        "<strong>Price</strong> — ₩19,000 / 7 × 20 g sticks (<a href=\"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000206417\" target=\"_blank\" rel=\"noopener\">Olive Young Korea</a>)"
+      ],
+      "source": {
+        "label": "CENOVIS formula and pack details",
+        "url": "https://www.ssgdfs.com/kr/goos/view/CENOVIS/food/healthfood/105258000094?stockYn=Y"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/cenovis-collagen-vitamin-jelly-pack.webp",
+          "alt": "CENOVIS pomegranate Collagen Vitamin Jelly box and stick"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/cenovis-collagen-vitamin-jelly-formula.webp",
+          "alt": "CENOVIS label showing 2,000 mg collagen peptide GT per stick"
+        }
+      ]
+    },
+    {
+      "id": "rejuran-innerdot-dna-glow-boosting-jelly",
+      "category": "supplement",
+      "trend": "skin-glow-jellies",
+      "brand": "REJURAN 리쥬란",
+      "name": "Innerdot DNA Glow Boosting Jelly",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Salmon-derived f-PDRN</mark></strong> — jelly marketed for radiance and a plumper look",
+        "<strong>Paired with</strong> — fish collagen, hyaluronic acid and elastin",
+        "<strong>2026 Better Wellness selection</strong> — <a href=\"https://www.oliveyoung.co.kr/store/amusement/award.do?awardedYear=2026\" target=\"_blank\" rel=\"noopener\">Olive Young Awards trend pick</a>",
+        "<strong>Price</strong> — from ₩19,900 / 14 × 15 g Boosting sticks + 2 Toning sticks (<a href=\"https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004990\" target=\"_blank\" rel=\"noopener\">Olive Young Korea awards offer</a>)"
+      ],
+      "source": {
+        "label": "PharmaResearch brand announcement",
+        "url": "https://pharmaresearch.com/sub/press/view.html?curpage=15&idx=72"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/rejuran-innerdot-dna-glow-boosting-awards.webp",
+          "alt": "REJURAN 2026 Better Wellness awards set with Boosting jelly and two Toning sticks"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/rejuran-innerdot-dna-glow-boosting-texture.webp",
+          "alt": "Squeezable amber REJURAN Glow Boosting Jelly texture"
         }
       ]
     },
