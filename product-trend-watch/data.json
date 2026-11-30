@@ -37,7 +37,7 @@
       "id": "healthy-functional-snack",
       "category": "supplement",
       "name": "Functional Snacks & Jellies",
-      "summary": "Cookies, fruit melts, snack pops and drink straws, plus functional chocolate and jelly supplements."
+      "summary": "Fortified cookies, fruit melts, snack pops and drink straws — plus freeze-at-home fruit jelly, functional chocolate and jelly supplements."
     },
     {
       "id": "skin-glow-jellies",
@@ -305,6 +305,40 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/babypantry-marshmallow-pops-video.webp",
           "alt": "Video thumbnail"
+        }
+      ]
+    },
+    {
+      "id": "babypantry-calcium-fe-zn-fruit-jelly",
+      "category": "supplement",
+      "trend": "healthy-functional-snack",
+      "brand": "BABYPANTRY 光合星球",
+      "name": "Calcium, Iron & Zinc Fruit Jelly",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Squeeze or freeze</mark></strong> — fruit jelly at room temperature, ice pop when frozen",
+        "<strong>Added calcium, iron and zinc</strong> — plus polydextrose, a prebiotic fibre",
+        "<strong>Price</strong> — CN¥29 / 3 × 56 g pouches (<a href=\"https://dir.jd.com/guide/jd-geo-guide-xi-xi-guo-dong-v1\" target=\"_blank\" rel=\"noopener\">JD China reference</a>)"
+      ],
+      "sales": "4K+ sold <span class=\"hedge\">(Taobao listing claim)</span>",
+      "source": {
+        "label": "Babycare product catalogue",
+        "url": "https://pages.bckid.com.cn/custom/1513387210161729538"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/babypantry-calcium-fe-zn-fruit-jelly-two-ways.webp",
+          "alt": "Side-by-side view of room-temperature fruit jelly and the frozen fruit ice pop"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/babypantry-calcium-fe-zn-fruit-jelly-pouches.webp",
+          "alt": "BabyPantry fruit jelly pouches and an orange frozen pop"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/babypantry-calcium-fe-zn-fruit-jelly-nutrients.webp",
+          "alt": "BabyPantry brand graphic featuring the squeeze pouch, added minerals and polydextrose"
         }
       ]
     },
