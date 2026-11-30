@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "categories": [
     {
       "id": "supplement",
@@ -36,8 +36,8 @@
     {
       "id": "healthy-functional-snack",
       "category": "supplement",
-      "name": "Healthy / Functional Snack",
-      "summary": "Snacks repositioned as nutrition delivery — fortification (calcium, iron, zinc, protein) plus play/interactive formats that make 'functional' feel fun, especially for kids."
+      "name": "Functional Snacks & Jellies",
+      "summary": "Cookies, fruit melts, snack pops and drink straws, plus functional chocolate and jelly supplements."
     },
     {
       "id": "sleep-support",
@@ -54,8 +54,8 @@
     {
       "id": "disruptive-format",
       "category": "oral-care",
-      "name": "Disruptive Format",
-      "summary": "Oral care escaping the toothpaste/mouthwash aisle — benefits (breath, probiotics, whitening) delivered through novel formats (candy, strips, bubbles) that make the routine itself fun and portable."
+      "name": "New Formats in Oral Care",
+      "summary": "Bubbling candies, chewable and foaming mouthwash, and hands-free floss."
     },
     {
       "id": "oral-beautification",
@@ -66,8 +66,8 @@
     {
       "id": "disruptive-format-coffee-tea",
       "category": "coffee-tea",
-      "name": "Disruptive Format",
-      "summary": "Coffee & tea escaping the hot-brew routine — nitro coffee concentrate and freeze-dried tea / fruit-tea blocks (also catching on in supplements like açaí powder) that make quality drinks instant, portable and fun."
+      "name": "Instant Coffee & Tea Formats",
+      "summary": "Nitro coffee concentrate and freeze-dried blocks for coffee, tea and fruit tea."
     },
     {
       "id": "playful-packaging",
@@ -84,44 +84,44 @@
     {
       "id": "sleep-aid",
       "category": "home-textile",
-      "name": "Sleep Aid",
-      "summary": "Bedding and bedtime accessories — supportive pillows, stay-put sheets, temperature-regulating quilts, waist belts, eye masks and sleep hoods."
+      "name": "Bedding & Sleep Accessories",
+      "summary": "Supportive pillows and waist belts, stay-put sheets, temperature-regulating quilts, eye masks and sleep hoods."
     },
     {
       "id": "disruptive-format-snacking",
       "category": "snacking",
-      "name": "Disruptive Format",
-      "summary": "One-block meal toppers — freeze-dried meat, egg and vegetables for instant noodles."
+      "name": "Freeze-Dried Topping Blocks",
+      "summary": "Meat, egg and vegetables in a single block that rehydrates in instant noodles."
     },
     {
       "id": "new-concept",
       "category": "snacking",
-      "name": "New Concept",
-      "summary": "Cold-prep instant food — cup noodles ready in five minutes with cold water."
+      "name": "Cold-Prep Instant Noodles",
+      "summary": "Cup noodles ready in five minutes with cold water."
     },
     {
       "id": "one-piece-eva",
       "category": "shoe",
       "name": "One-Piece EVA",
-      "summary": "The whole shoe — or its sole — moulded as a single piece of EVA: sculpted shapes, embedded textures and statement finishes with almost no assembly. Lightweight, washable and design-led."
+      "summary": "Moulded shoes and soles with fleece lining, sculpted or vented shapes, marbled and printed finishes, grip pods and glow details."
     },
     {
       "id": "toyfication",
       "category": "shoe",
-      "name": "Toyfication / Build Your Shoe",
-      "summary": "Shoes that double as toys — buildable, collectible and IP-collab driven (LEGO-style builds, swappable charm buckles). The shoe becomes a play platform: kids customise, collect and re-buy."
+      "name": "Playful Footwear & Charms",
+      "summary": "Character-shaped clogs, brick-studded soles, buildable charms and rotary lace dials with interchangeable buckles."
     },
     {
       "id": "minimal-materials",
       "category": "shoe",
-      "name": "Super Simple / Minimal Materials",
-      "summary": "Super simple shoes made with one or just a couple of materials — mono-material construction strips the shoe back to essentials: easier production, lower cost, recyclable by design, and an honest minimal aesthetic."
+      "name": "Five-Toe Shoes & Fleece Slip-Ons",
+      "summary": "Flexible five-toe designs with knit, mesh and strappy uppers, plus teddy-fleece slip-ons with rubber soles."
     },
     {
       "id": "4d-printing",
       "category": "shoe",
-      "name": "3D/4D Printing",
-      "summary": "Footwear printed in one shot — lattice midsole, cage upper and outsole fused into a single structure, no glue, no stitching. Chinese indie labels like 2AM turn this lab technology into radical sculpted silhouettes at accessible prices."
+      "name": "3D/4D-Printed Footwear",
+      "summary": "2AM Thug and Hybrid — printed uppers and open-lattice soles, with a knit bootie on the Hybrid."
     },
     {
       "id": "disruptive-format-supplement",
@@ -139,7 +139,8 @@
       "name": "Puzzle Cookies with Calcium, Iron & Zinc",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Buildable dinosaur cookies</mark></strong> — slot pieces together into five 3D designs",
-        "<strong>Fortified recipe</strong> — added calcium, iron and zinc"
+        "<strong>Fortified recipe</strong> — added calcium, iron and zinc",
+        "<strong>Price</strong> — US$5.99 / 80 g pack (<a href=\"https://www.yami.com/zh/p/babypantry-calcium-iron-zinc-toddler-puzzle-biscuits-80g/1165038861\" target=\"_blank\" rel=\"noopener\">Yami US</a>)"
       ],
       "sales": "300k+ sold <span class=\"hedge\">(listing claim)</span>",
       "media": [
@@ -168,7 +169,8 @@
       "name": "Daily Nutrition Mini Cookies",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">One-pack-a-day format</mark></strong> — colourful soft cookies stamped with nutrients",
-        "<strong>Nutrient mix</strong> — calcium, iron, zinc, DHA, lutein and two prebiotics"
+        "<strong>Nutrient mix</strong> — calcium, iron, zinc, DHA, lutein and two prebiotics",
+        "<strong>Price</strong> — CN¥19.90 / 49 g pack (<a href=\"https://www.smzdm.com/ju/s2jkw7r/\" target=\"_blank\" rel=\"noopener\">JD indexed reference</a>)"
       ],
       "sales": "50k+ sold <span class=\"hedge\">(listing claim)</span>",
       "media": [
@@ -192,7 +194,8 @@
       "name": "Calcium, Iron & Zinc Soft Cookies",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Colourful soft cookies</mark></strong> — stars, hearts and other playful shapes",
-        "<strong>Fortified recipe</strong> — added calcium, iron and zinc"
+        "<strong>Fortified recipe</strong> — added calcium, iron and zinc",
+        "<strong>Price</strong> — US$8.85 / 60 g pack (<a href=\"https://www.weee.com/zh/product/Calcium-iron-and-zinc-colorful-soft-cakes/3018846\" target=\"_blank\" rel=\"noopener\">Weee US</a>)"
       ],
       "sales": "100k+ sold <span class=\"hedge\">(listing claim)</span>",
       "media": [
@@ -208,11 +211,12 @@
       "id": "mushroom-fruit-melts",
       "category": "supplement",
       "trend": "healthy-functional-snack",
-      "brand": "BRAND TBC",
+      "brand": "BABYPANTRY 光合星球",
       "name": "Mushroom Fruit Melts",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Mushroom-shaped melts</mark></strong> — strawberry, peach, dragon fruit and blueberry",
-        "<strong>Made with fruit purée</strong> — added probiotics (listing claim)"
+        "<strong>Made with fruit purée</strong> — added probiotics (listing claim)",
+        "<strong>Price</strong> — US$6.99 / 18 g box (<a href=\"https://www.yami.com/us/zh/p/babypantry-fresh-fruit-raw-milk-colorful-fruit-mushroom-shaped-snack-18g-1-box/3148331621\" target=\"_blank\" rel=\"noopener\">Yami US</a>)"
       ],
       "media": [
         {
@@ -235,7 +239,8 @@
       "name": "Hawthorn Mini Cones",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Ice-cream-cone shape</mark></strong> — hawthorn snack on a stick",
-        "<strong>Five featured ingredients</strong> — hawthorn, yam, chicken gizzard lining, prebiotics and fibre"
+        "<strong>Five featured ingredients</strong> — hawthorn, yam, chicken gizzard lining, prebiotics and fibre",
+        "<strong>Price</strong> — US$10.90 / 60 g box (<a href=\"https://www.yami.com/us/zh/p/ice-cream-cone-shaped-hawthorn-sticks-60g-1-box/3165038151\" target=\"_blank\" rel=\"noopener\">Yami US offer</a>)"
       ],
       "sales": "50k+ sold <span class=\"hedge\">(listing claim)</span>",
       "media": [
@@ -255,7 +260,8 @@
       "name": "Flavored Drink Straws",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Flavour-filled straw</mark></strong> — flavours milk or water as you sip",
-        "<strong>Flavour options</strong> — hawthorn and pineapple"
+        "<strong>Flavour options</strong> — hawthorn and pineapple",
+        "<strong>Price</strong> — US$8.88 / 7 straws (hawthorn) (<a href=\"https://www.weee.com/zh/grocery-near-me/chinese-lang/explore/%E5%85%89%E5%90%88%E6%98%9F%E7%90%83\" target=\"_blank\" rel=\"noopener\">Weee US list price</a>)"
       ],
       "sales": "10k+ sold <span class=\"hedge\">(listing claim)</span>",
       "media": [
@@ -278,8 +284,9 @@
       "brand": "BABYPANTRY 光合星球",
       "name": "Filled Marshmallow Pops",
       "features": [
-        "Marshmallow pops with a <strong>gooey centre</strong> — indulgent texture hook in a kids' snack",
-        "Marketed as <strong>zero added sugar</strong> + <strong>high calcium</strong> — the guilt-free treat claim stack"
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Filled marshmallow pop</mark></strong> — soft marshmallow around a gooey centre",
+        "<strong>High-calcium positioning</strong> — brand claim",
+        "<strong>Price</strong> — US$9.75 / 6 strawberry pops (72 g) (<a href=\"https://www.weee.com/zh/grocery-near-me/chinese-lang/explore/%E5%85%89%E5%90%88%E6%98%9F%E7%90%83\" target=\"_blank\" rel=\"noopener\">Weee US list price</a>)"
       ],
       "sales": "20k+ sold <span class=\"hedge\">(listing claim)</span>",
       "media": [
@@ -658,7 +665,8 @@
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Instant tea blocks</mark></strong> — dissolve in hot or cold water",
         "<strong>Unsweetened tea</strong> — Longjing, oolong and jasmine",
-        "<strong>Real fruit and tea</strong> — freeze-dried together in fruit-tea blocks"
+        "<strong>Real fruit and tea</strong> — freeze-dried together in fruit-tea blocks",
+        "<strong>Price</strong> — CN¥39 / 8 × 1 g tea blocks (<a href=\"https://ww.dangaoss.com/h5/product/sweets_lst?ac_code=&amp;brand_id=&amp;cat_id=&amp;city_id=2&amp;flag=2&amp;keyword=&amp;sort=price&amp;tag_ids=&amp;twobrand_id=514\" target=\"_blank\" rel=\"noopener\">Dangaoss China</a>)"
       ],
       "sales": "6,000+ sold (single Tmall link) <span class=\"hedge\">(Double 11, subsidy price ¥29.8+)</span>",
       "media": [
@@ -683,7 +691,8 @@
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Pump-dispensed foam</mark></strong> — controlled dose, no rinse cup needed",
         "<strong>Alcohol-free mousse</strong> — mild formula",
-        "<strong>Compact pump</strong> — as many uses as 500 mL of liquid mouthwash (brand claim)"
+        "<strong>Compact pump</strong> — as many uses as 500 mL of liquid mouthwash (brand claim)",
+        "<strong>Price</strong> — US$13.99 / 50 mL bottle (<a href=\"https://www.weee.com/en/product/Regenerate-Advanced-Foaming-Mouthwash-Freshness/2976105/\" target=\"_blank\" rel=\"noopener\">Weee US</a>)"
       ],
       "media": [
         {
@@ -710,7 +719,8 @@
       "brand": "Gfloss",
       "name": "Hands-Free Dental Floss",
       "features": [
-        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">In-mouth floss tool</mark></strong> — guided by the tongue and lips"
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">In-mouth floss tool</mark></strong> — guided by the tongue and lips",
+        "<strong>Price</strong> — US$8.99 / 40 flossers (<a href=\"https://gfloss.com/products/gfloss-hands-free-dental-floss-40-count\" target=\"_blank\" rel=\"noopener\">Gfloss US</a>)"
       ],
       "media": [
         {
@@ -729,7 +739,8 @@
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Whole coffee blocks</mark></strong> — dissolve in hot or cold water",
         "<strong>Freeze-dried in mini cups</strong> — coffee portioned before drying",
-        "<strong>Single origins and blends</strong> — Ethiopia, Kenya and Yunnan, plus an espresso blend"
+        "<strong>Single origins and blends</strong> — Ethiopia, Kenya and Yunnan, plus an espresso blend",
+        "<strong>Price</strong> — CN¥199.90 / 28 × 2 g coffee blocks (<a href=\"https://detail.youzan.com/show/goods?alias=2xepoauundc1eay\" target=\"_blank\" rel=\"noopener\">Rishiji China</a>)"
       ],
       "sales": "20k+ reviews on JD, 5k+ monthly <span class=\"hedge\">(Tmall superstore)</span>",
       "media": [
@@ -926,11 +937,12 @@
       "id": "ramen-talk-freeze-dried-block",
       "category": "snacking",
       "trend": "disruptive-format-snacking",
-      "brand": "拉面说 (Ramen Talk)",
-      "name": "Instant Ramen with a Freeze-Dried Topping Block",
+      "brand": "Jinmailang Lamian Fan 今麦郎拉面范",
+      "name": "VIP Tomato Beef Noodles with a Freeze-Dried Topping Block",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Freeze-dried topping block</mark></strong> — beef, scrambled egg, tomato and mushrooms in one block",
-        "<strong>40 g+ topping pack</strong> — rehydrates in the noodle cup (listing claim)"
+        "<strong>40 g+ topping pack</strong> — rehydrates in the noodle cup (listing claim)",
+        "<strong>Price</strong> — CN¥73.60 / 12 × 120 g cups (Tomato Beef) (<a href=\"https://www.smzdm.com/sou/45082/\" target=\"_blank\" rel=\"noopener\">JD coupon offer, 15 Nov 2026</a>)"
       ],
       "media": [
         {
@@ -953,7 +965,8 @@
       "name": "Cold-Water Cup Noodles",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Cold-water prep</mark></strong> — add cold water and wait five minutes",
-        "<strong>Two flavours</strong> — Chicken Salt &amp; Lemon and Spicy Kimchi"
+        "<strong>Two flavours</strong> — Chicken Salt &amp; Lemon and Spicy Kimchi",
+        "<strong>Price</strong> — JP¥285 / cup (59–60 g) (<a href=\"https://www.nissin.com/jp/company/news/13820/\" target=\"_blank\" rel=\"noopener\">Nissin Japan MSRP before tax</a>)"
       ],
       "media": [
         {
@@ -972,7 +985,8 @@
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Zoned pillow support</mark></strong> — R-6 contours for the head, neck and shoulders",
         "<strong>Three-layer foam</strong> — AgileSupport® cushioning adapts as you shift",
-        "<strong>Twist-open tube</strong> — tear-open inner wrap"
+        "<strong>Twist-open tube</strong> — tear-open inner wrap",
+        "<strong>Price</strong> — From CN¥435 / pillow (<a href=\"https://h5mall.yaduo.com/subpacks/mall/privacyPolicy/privacyPolicy\" target=\"_blank\" rel=\"noopener\">Atour China offer</a>)"
       ],
       "sales": "12M+ sold across the Deep Sleep Pillow Pro series <span class=\"hedge\">(Atour, Q2 2026)</span>",
       "media": [
@@ -1011,7 +1025,8 @@
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Stay-put fit</mark></strong> — elastic long sides and reinforced woven short ends",
         "<strong>HexaSoftAir® fabric</strong> — soft sleeping surface that lies flat",
-        "<strong>Contrast trim</strong> — marks the short end for easier fitting"
+        "<strong>Contrast trim</strong> — marks the short end for easier fitting",
+        "<strong>Price</strong> — CN¥380 / 150 × 200 cm sheet (<a href=\"https://dir.jd.com/guide/jd-geo-guide-ya-duo-shen-shui-chuang-li-v1\" target=\"_blank\" rel=\"noopener\">JD China reference</a>)"
       ],
       "media": [
         {
@@ -1036,7 +1051,8 @@
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Temperature-regulating layers</mark></strong> — Drybreezer® construction with a DynamicOxy® middle layer",
         "<strong>Dry-touch lining</strong> — CloudyCaress® fabric next to skin",
-        "<strong>Easy storage</strong> — hang or fold between seasons"
+        "<strong>Easy storage</strong> — hang or fold between seasons",
+        "<strong>Price</strong> — CN¥399 / 150 × 200 cm quilt (blue) (<a href=\"https://item.jd.com/product/1frQDnaXKI19-bKC1t_z2A.html\" target=\"_blank\" rel=\"noopener\">JD China reference</a>)"
       ],
       "media": [
         {
@@ -1065,7 +1081,8 @@
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">One-piece 4D print</mark></strong> — upper, open-lattice midsole and outsole printed together",
         "<strong>Hybrid knit bootie</strong> — +5 cm lift and a quick-lace toggle",
-        "<strong>Thug profile</strong> — chunky rim and lace-up upper"
+        "<strong>Thug profile</strong> — chunky rim and lace-up upper",
+        "<strong>Price</strong> — MYR 1,089 / pair (Thug) · MYR 1,189 / pair (Hybrid) (<a href=\"https://2am3d.com/collections/sneakers\" target=\"_blank\" rel=\"noopener\">2AM Malaysia</a>)"
       ],
       "sales": "~39.5K Tmall flagship store followers",
       "media": [
@@ -1105,7 +1122,8 @@
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Teddy fleece upper</mark></strong> — plush bouclé texture",
         "<strong>Honeycomb rubber outsole</strong> — textured grip",
-        "<strong>Easy on and off</strong> — hook-and-loop strap and heel pull tab"
+        "<strong>Easy on and off</strong> — hook-and-loop strap and heel pull tab",
+        "<strong>Price</strong> — TBC"
       ],
       "media": [
         {
@@ -1130,7 +1148,8 @@
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Fleece-lined EVA clog</mark></strong> — plush lining for colder days",
         "<strong>One-piece moulded shell</strong> — rinse-clean EVA with sculpted wood grain",
-        "<strong>Three colours</strong> — black, off-white and khaki"
+        "<strong>Three colours</strong> — black, off-white and khaki",
+        "<strong>Price</strong> — TBC"
       ],
       "media": [
         {
@@ -1159,7 +1178,8 @@
       "name": "Five-Toe Barefoot Collection",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Individual toe pockets</mark></strong> — four silhouettes, from a strappy flat to a high-cut bootie",
-        "<strong>Mesh sandal sole</strong> — 3.7 mm MEGAGRIP and 3DCOCOON"
+        "<strong>Mesh sandal sole</strong> — 3.7 mm MEGAGRIP and 3DCOCOON",
+        "<strong>Price</strong> — TBC"
       ],
       "media": [
         {
@@ -1192,7 +1212,8 @@
       "name": "Five-Toe Barefoot Shoes — Sock & Slip-On",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Five-toe knit upper</mark></strong> — sock-style fit or low-cut slip-on",
-        "<strong>Thin rubber outsole</strong> — flexes with the foot"
+        "<strong>Thin rubber outsole</strong> — flexes with the foot",
+        "<strong>Price</strong> — €49.99 / pair (Minimal Socknit) (<a href=\"https://gallonshark.com/collections/women-s-barefoot-shoes\" target=\"_blank\" rel=\"noopener\">GallonShark EU list price</a>)"
       ],
       "media": [
         {
@@ -1217,7 +1238,8 @@
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Sculpted marbled EVA sole</mark></strong> — one platform across both uppers",
         "<strong>Knit sock</strong> — breathable one-piece knit",
-        "<strong>Padded puffer</strong> — quilted upper with a rounded profile"
+        "<strong>Padded puffer</strong> — quilted upper with a rounded profile",
+        "<strong>Price</strong> — US$100 / pair (Knit) · US$110 / pair (Insulated, preorder) (<a href=\"https://www.uppervoid.com/products/unisex-knit-apres-mule-mineral-black\" target=\"_blank\" rel=\"noopener\">UPPERVOID</a> · <a href=\"https://www.uppervoid.com/products/unisex-hover-insulated-mule-black-currant\" target=\"_blank\" rel=\"noopener\">Insulated variant</a>)"
       ],
       "media": [
         {
@@ -1250,7 +1272,8 @@
       "name": "Jefferson — One-Piece EVA with Statement Finishes",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Glitter gradients and prints</mark></strong> — Bio-Bling™ colour fades and Polka Dogs print",
-        "<strong>One-piece EVA</strong> — lightweight, waterproof and washable"
+        "<strong>One-piece EVA</strong> — lightweight, waterproof and washable",
+        "<strong>Price</strong> — US$55 / pair (kids’ Bio-Bling and Jefferson Print) (<a href=\"https://www.nativeshoes.com/kids/jefferson-collection\" target=\"_blank\" rel=\"noopener\">Native US list price</a>)"
       ],
       "sales": "8,871 reviews on Jefferson Print <span class=\"hedge\">(brand site)</span>",
       "media": [
@@ -1338,7 +1361,8 @@
       "name": "Crocs-Style EVA Clogs with Rubber Outsole",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Rubber grip pods</mark></strong> — textured outsole for wet surfaces",
-        "<strong>Vented EVA shell</strong> — lightweight with cutouts for airflow and drainage"
+        "<strong>Vented EVA shell</strong> — lightweight with cutouts for airflow and drainage",
+        "<strong>Price</strong> — From CN¥157 / pair (Tmall promotion snapshot, 20–26 Nov)"
       ],
       "media": [
         {
@@ -1367,7 +1391,8 @@
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">LEGO studs around the sole</mark></strong> — multicolour brick detailing",
         "<strong>Mix-and-match charms</strong> — flower and bee styling options",
-        "<strong>Three colours</strong> — black, white and toffee pink"
+        "<strong>Three colours</strong> — black, white and toffee pink",
+        "<strong>Price</strong> — US$34.99–44.99 / pair (kids’ Creativity Clog) (<a href=\"https://www.crocs.com/c/lego\" target=\"_blank\" rel=\"noopener\">Crocs US listing</a>)"
       ],
       "media": [
         {
@@ -1400,7 +1425,8 @@
       "name": "Glow-in-the-Dark Shark Slides",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Glow-in-the-dark EVA</mark></strong> — subtle speckles by day, bright glow at night",
-        "<strong>Sculpted shark shape</strong> — toothy sole edge and a rainbow-horn version"
+        "<strong>Sculpted shark shape</strong> — toothy sole edge and a rainbow-horn version",
+        "<strong>Price</strong> — TBC"
       ],
       "media": [
         {
@@ -1424,12 +1450,13 @@
       "id": "gaba-bedtime-swab",
       "category": "supplement",
       "trend": "sleep-support",
-      "brand": "Plexo",
+      "brand": "Yuanqi Daren 元气达人",
       "name": "GABA Bedtime Nasal Swab",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Snap-open nasal swab</mark></strong> — single-use cotton tip with a sealed capsule",
         "<strong>GABA + three botanicals</strong> — exosome formula (listing claim)",
-        "<strong>Pocket-size card pack</strong> — for home or travel"
+        "<strong>Pocket-size card pack</strong> — for home or travel",
+        "<strong>Price</strong> — TBC"
       ],
       "media": [
         {
@@ -1536,7 +1563,8 @@
       "name": "Padded Sleep Belt — Waist Gap Support",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Fills the gap under the waist</mark></strong> — padded belt for back and side sleepers",
-        "<strong>Zoned padding</strong> — back, sides and abdomen"
+        "<strong>Zoned padding</strong> — back, sides and abdomen",
+        "<strong>Price</strong> — CN¥89.90 / belt (<a href=\"https://www.taouq.com/id-y35KbqjGCRt2KgNer8Vfoz2fvtA-xzQZZ4s6RPP4R98H4e/\" target=\"_blank\" rel=\"noopener\">Tmall listing snapshot</a>)"
       ],
       "sales": "10,000+ sold <span class=\"hedge\">(listing claim)</span>",
       "media": [
@@ -1556,13 +1584,14 @@
       "id": "weighted-scented-sleep-masks",
       "category": "home-textile",
       "trend": "sleep-aid",
-      "brand": "MDOG 米度狗 · BRAND TBC",
+      "brand": "BRAND TBC",
       "name": "Weighted Sleep Mask × Aromatherapy (重力助眠眼罩)",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Weighted mask with swappable inserts</mark></strong> — botanical pouch or steam pocket, depending on the version",
         "<strong>MDOG botanical pouch</strong> — two dried-herb blends",
         "<strong>Steam-pocket version</strong> — about 45°C and up to 45 min of warmth (listing claim), plus neck-wrap use",
-        "<strong>Two fabric sides</strong> — cool silk-touch and warm fleece on the steam-pocket version"
+        "<strong>Two fabric sides</strong> — cool silk-touch and warm fleece on the steam-pocket version",
+        "<strong>Price</strong> — TBC"
       ],
       "sales": "3,000+ sold <span class=\"hedge\">(BRAND TBC, listing claim)</span>",
       "media": [
@@ -1592,11 +1621,12 @@
       "id": "zhenshiming-steam-eye-mask",
       "category": "home-textile",
       "trend": "sleep-aid",
-      "brand": "珍视明",
+      "brand": "Zhenshiming 珍视明",
       "name": "Goodnight Disposable Steam Eye Mask",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Self-heating steam</mark></strong> — about 30 min of gentle warmth (listing claim)",
-        "<strong>Essential-oil blends</strong> — including tangerine peel and lavender"
+        "<strong>Essential-oil blends</strong> — including tangerine peel and lavender",
+        "<strong>Price</strong> — CN¥49 / box of 10 masks (<a href=\"https://detail.youzan.com/show/goods?alias=35y218jtcx5wptq&amp;from_source=gbox_seo\" target=\"_blank\" rel=\"noopener\">Zhenshiming store</a>)"
       ],
       "media": [
         {
@@ -1619,7 +1649,8 @@
       "name": "Weighted Sleep Hood — Light-Blocking + Warmth",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Weighted full-head hood</mark></strong> — covers the eyes and ears for warmth and light blocking",
-        "<strong>Two fabric sides</strong> — cool-touch and warm plush"
+        "<strong>Two fabric sides</strong> — cool-touch and warm plush",
+        "<strong>Price</strong> — CN¥118 / hood (Australian velvet) (<a href=\"https://www.taouq.com/id-76R0dQf4t53B4eQ6afnnWHMtV-aAZjjVSjxQjadgxtq/\" target=\"_blank\" rel=\"noopener\">Tmall listing snapshot</a>)"
       ],
       "sales": "10,000+ sold <span class=\"hedge\">(listing claim)</span>",
       "media": [
@@ -1678,7 +1709,8 @@
       "name": "N3 Pillow-in-Pillow — Adjustable Height",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Adjustable pillow height</mark></strong> — 10 or 12 cm with a removable insert",
-        "<strong>Pillow-in-pillow</strong> — contoured memory foam inside a machine-washable outer pillow"
+        "<strong>Pillow-in-pillow</strong> — contoured memory foam inside a machine-washable outer pillow",
+        "<strong>Price</strong> — CN¥394.40 / pillow (10/12 cm) (Tmall promotion snapshot)"
       ],
       "sales": "20,000+ sold <span class=\"hedge\">(listing claim)</span>",
       "media": [
