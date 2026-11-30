@@ -735,7 +735,19 @@
         "<strong>Ejectable pack, TikTokable by design</strong> — a click-launcher pops the mint straight into your mouth: a playful, shareable moment built for TikTok / Xiaohongshu demo videos, so the packaging itself does the marketing",
         "<strong>Oral-targeted probiotics, not just mints</strong> — 30 billion cells per 100g of oral-care-selected strains: beyond freshening breath (sugar-free mint), they help maintain oral health and a lasting clean-mouth feeling"
       ],
-      "sales": "<strong>No.1 probiotic lozenge nationwide, 800M+ tablets sold cumulatively</strong> (certified market-position statement) · Tmall mint hot-sale chart TOP1, plus TOP1 on the candy repurchase and positive-review charts · 39k+ repeat buyers, 100k+ positive reviews <span class=\"hedge\">(Tmall, ¥49.90)</span>"
+      "sales": "<strong>No.1 probiotic lozenge nationwide, 800M+ tablets sold cumulatively</strong> (certified market-position statement) · Tmall mint hot-sale chart TOP1, plus TOP1 on the candy repurchase and positive-review charts · 39k+ repeat buyers, 100k+ positive reviews <span class=\"hedge\">(Tmall, ¥49.90)</span>",
+      "media": [
+        {
+          "type": "video",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media/lucky-kiss-eject-mint.mp4",
+          "poster": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/lucky-kiss-probiotic-mints.webp"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/lucky-kiss-probiotic-mints.webp",
+          "alt": "Lucky Kiss ejectable probiotic mint bottle"
+        }
+      ]
     },
     {
       "id": "swisse-me-bubbling-candy",
