@@ -37,13 +37,19 @@
       "id": "healthy-functional-snack",
       "category": "supplement",
       "name": "Functional Snacks & Jellies",
-      "summary": "Fortified cookies, fruit melts, snack pops and drink straws — plus freeze-at-home fruit jelly, functional chocolate and jelly supplements."
+      "summary": "Fortified cookies, fruit melts, snack pops and drink straws — plus functional chocolate and jellies in sticks, squeeze pouches and freeze-at-home formats."
     },
     {
       "id": "skin-glow-jellies",
       "category": "supplement",
       "name": "Skin Glow Jellies",
       "summary": "Beauty jelly sticks at Olive Young — glutathione + vitamin C for brightening, collagen peptides + hyaluronic acid for hydration, and PDRN for glow and a plumper look."
+    },
+    {
+      "id": "electrolyte-jelly",
+      "category": "supplement",
+      "name": "Electrolyte Jelly",
+      "summary": "Electrolytes in jelly form — a pre-workout pouch and a summer snack that doubles as frozen slush."
     },
     {
       "id": "sleep-support",
@@ -499,6 +505,83 @@
       ]
     },
     {
+      "id": "morinaga-in-jelly-family-taiwan",
+      "category": "supplement",
+      "trend": "healthy-functional-snack",
+      "brand": "Morinaga 森永",
+      "name": "in Jelly Family (Taiwan)",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">11 variants, one squeeze-pouch format</mark></strong> — Taiwan lineup from Japanese brand Morinaga",
+        "<strong>Bedtime &amp; refreshment</strong> — GABA (50 mg) for bedtime, lemon Citric Acid (2,700 mg + vitamin C), and caffeine-free Taurine + Vit. B (3,000 mg + seven B vitamins)",
+        "<strong>Teen Study &amp; Sports</strong> — grape Study with DHA and apple Sports with D-ribose, both with calcium + vitamins C and D (500 mg calcium, 80 mg vitamin C and 10 μg vitamin D per Sports pouch)",
+        "<strong>Fibre &amp; gut health</strong> — Fiber (12.5 g dietary fibre) and Probiotics + Prebiotics",
+        "<strong>Daily minerals &amp; vitamins</strong> — Mineral (calcium, iron, magnesium, zinc and copper) and Vitamin (11 vitamins, including A, C, D, E and B vitamins)",
+        "<strong>Beauty &amp; quick fuel</strong> — peach Collagen + Vit. C (5,000 mg collagen peptides) and white-grape Energy (45 g carbs, 180 kcal)",
+        "<strong>Price</strong> — NT$42 / pouch. 150 g for GABA, Citric Acid, Study and Sports, 180 g for the other seven (<a href=\"https://www.morinaga.com.tw/index.php/product/catalog/5\" target=\"_blank\" rel=\"noopener\">Morinaga Taiwan suggested price</a>)"
+      ],
+      "source": {
+        "label": "Morinaga Taiwan in Jelly range",
+        "url": "https://www.morinaga.com.tw/index.php/product/catalog/5"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/morinaga-in-jelly-gaba.webp",
+          "alt": "Morinaga in Jelly GABA bedtime pouch"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/morinaga-in-jelly-citric-acid.webp",
+          "alt": "Morinaga in Jelly Citric Acid lemon pouch"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/morinaga-in-jelly-growth-study.webp",
+          "alt": "Morinaga in Jelly Growth Study grape pouch with DHA"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/morinaga-in-jelly-growth-sports.webp",
+          "alt": "Morinaga in Jelly Growth Sports apple pouch with D-ribose"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/morinaga-in-jelly-fiber.webp",
+          "alt": "Morinaga in Jelly Fiber pouch with 12.5 g of dietary fibre"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/morinaga-in-jelly-probiotics.webp",
+          "alt": "Morinaga in Jelly Probiotics and Prebiotics pouch"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/morinaga-in-jelly-taurine-b.webp",
+          "alt": "Morinaga in Jelly caffeine-free Taurine and B Vitamins pouch"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/morinaga-in-jelly-mineral.webp",
+          "alt": "Morinaga in Jelly Mineral red-grape pouch"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/morinaga-in-jelly-collagen-c.webp",
+          "alt": "Morinaga in Jelly Collagen and Vitamin C peach pouch"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/morinaga-in-jelly-vitamin.webp",
+          "alt": "Morinaga in Jelly Vitamin passion-fruit pouch"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/morinaga-in-jelly-energy.webp",
+          "alt": "Morinaga in Jelly Energy white-grape pouch"
+        }
+      ]
+    },
+    {
       "id": "foodology-jeltiful-glutathione-c-jelly",
       "category": "supplement",
       "trend": "skin-glow-jellies",
@@ -583,6 +666,63 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/rejuran-innerdot-dna-glow-boosting-texture.webp",
           "alt": "Squeezable amber REJURAN Glow Boosting Jelly texture"
+        }
+      ]
+    },
+    {
+      "id": "pocari-sweat-electrolyte-jelly",
+      "category": "supplement",
+      "trend": "electrolyte-jelly",
+      "brand": "POCARI SWEAT 宝矿力水特",
+      "name": "POCARI SWEAT Jelly",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Pre-workout hydration jelly</mark></strong> — for people who skip drinks before exercise because they worry about stomach sloshing",
+        "<strong>Per 180 g pouch</strong> — 55 kcal, 36 mg potassium, 4 mg calcium and 1 mg magnesium",
+        "<strong>Price</strong> — JP¥2,592 / 12 × 180 g pouches (<a href=\"https://www.otsuka-plus1.com/shop/g/g07633/\" target=\"_blank\" rel=\"noopener\">Otsuka Japan, tax included</a>)"
+      ],
+      "source": {
+        "label": "Otsuka launch and product positioning",
+        "url": "https://www.otsuka.co.jp/en/company/newsreleases/2016/20160404_1.html"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/pocari-sweat-jelly-pouch.webp",
+          "alt": "POCARI SWEAT Jelly 180 g squeeze pouch"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/pocari-sweat-jelly-nutrition.webp",
+          "alt": "POCARI SWEAT Jelly nutrition facts per 180 g pouch"
+        }
+      ]
+    },
+    {
+      "id": "want-want-electrolyte-jelly",
+      "category": "supplement",
+      "trend": "electrolyte-jelly",
+      "brand": "Want Want 旺旺",
+      "name": "Electrolyte Jelly",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Summer jelly, two ways</mark></strong> — jelly at room temperature or slush when frozen",
+        "<strong>≥310 mg electrolytes</strong> — per 126 g outer bag",
+        "<strong>Four flavours</strong> — grape, white peach, cola and blueberry–raspberry",
+        "<strong>Price TBC</strong> — 4 × 126 g mixed pack (28 mini sachets, <a href=\"https://www.jd.com/jiage/131642009b74777c95cc.html\" target=\"_blank\" rel=\"noopener\">JD pack listing</a>)"
+      ],
+      "source": {
+        "label": "Want Want launch announcement",
+        "url": "https://www.sina.cn/news/detail/5302778592497411.html"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/want-want-electrolyte-jelly-four-pack.webp",
+          "alt": "Want Want Electrolyte Jelly four-flavour set, with 310 mg per 126 g outer bag on the packs"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/want-want-electrolyte-jelly-flavours.webp",
+          "alt": "Cola, grape, blueberry–raspberry and white peach Want Want jellies and sachets"
         }
       ]
     },
