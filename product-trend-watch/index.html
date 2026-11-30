@@ -212,6 +212,7 @@ let DATA_UPDATED = "";
 const $ = (s, el = document) => el.querySelector(s);
 
 function mediaHTML(p) {
+  if (!p.media || (Array.isArray(p.media) && p.media.length === 0)) return "";
   const items = Array.isArray(p.media) ? p.media : [p.media];
   if (items.length === 1) return `<div class="media">${slideHTML(items[0], true)}</div>`;
   const slides = items.map((m, i) =>
