@@ -853,25 +853,37 @@
       ]
     },
     {
-      "id": "noji-bi-phase-oral-essence",
+      "id": "oral-perfume-essences",
       "category": "oral-care",
       "trend": "oral-beautification",
-      "brand": "NOJI",
-      "name": "Bi-Phase Oral Essence",
+      "brand": "NOJI · YOUNGELF 洋精灵 · meyarn 米妍 · ShiNing 诗宁",
+      "name": "Oral \"Perfume\" — Bi-Phase Oral Essences (口腔香氛精华)",
       "features": [
-        "<strong>Skincare-look bi-phase formula</strong> — water + essential-oil layers in a flask-style dropper bottle; marketed as gentler than traditional mouthwash, framed on Ayurvedic oil-pulling (oil-water bonding, essence oil beads, turbidity control)",
-        "<strong>One essence, four ways to use</strong> — straight, diluted with water, alongside toothpaste, or dropped into aligners / retainers"
+        "<strong>Beauty concept applied to oral care</strong> — \"oral perfume\" (口腔专属轻香水) and \"oral essence\" positioning: serum-style dropper bottles, fragrance moods (rose, honey peach) and scent-led claims turn breath freshening into a self-care beauty ritual",
+        "<strong>Skincare formulation language inside the mouth</strong> — bi-phase water + essential-oil formulas: NOJI's sodium phytate recipe, meyarn's \"8.2 golden water-oil ratio — more hydrating than water, cleaner than pure oil\", ShiNing's \"oil dissolves impurities\" (以油排浊), YOUNGELF's gentle non-irritating rose formula",
+        "<strong>Breath freshening + oral-health boosting</strong> — positioned beyond instant fresh breath: essential oils soothe the mouth and maintain a clean oral feeling; NOJI gives 4 usage rituals (straight, diluted, with toothpaste, in aligners) to fit daily routines"
       ],
+      "sales": "<strong>NOJI 10,000+ sold on Tmall (top player)</strong> · ShiNing 400+ sold at ¥78 · meyarn new entry at ¥56.9 <span class=\"hedge\">(Tmall listings)</span>",
       "media": [
         {
           "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/noji-bi-phase-oral-essence-hero.webp",
-          "alt": "NOJI bi-phase oral essence hero"
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/noji-oral-essence-banner.webp",
+          "alt": "NOJI bi-phase oral essence campaign banner"
         },
         {
           "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/noji-bi-phase-oral-essence-mechanism.webp",
-          "alt": "Oil-water mechanism & usage"
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/youngelf-oral-essence.webp",
+          "alt": "YOUNGELF rose oral essence oil bottle"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/meyarn-oral-essence.webp",
+          "alt": "meyarn 8.2 golden water-oil ratio oral essence"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/shining-oral-essence.webp",
+          "alt": "ShiNing oral perfume essence banner"
         }
       ]
     },
