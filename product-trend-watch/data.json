@@ -1990,13 +1990,18 @@
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Blackout mask + ear covers</mark></strong> — wraparound fit designed to block light and muffle ambient noise",
         "<strong>40 g of weighted beads</strong> — gentle pressure around the eyes",
         "<strong>Recessed eye cups</strong> — contoured to leave room for eyelids",
-        "<strong>Price</strong> — CN¥159 / mask (<a href=\"https://detail.youzan.com/show/goods/newest?from_source=gbox_seo&amp;kdt_id=18989453\" target=\"_blank\" rel=\"noopener\">Beneunder flagship list price</a>)"
+        "<strong>Price</strong> — CN¥159 / mask (<a href=\"https://detail.youzan.com/show/goods?alias=2709nubsy57q5s9&amp;from_source=gbox_seo\" target=\"_blank\" rel=\"noopener\">Beneunder flagship list price</a>)"
       ],
       "source": {
-        "label": "Tmall flagship listing, via Taouq",
-        "url": "https://www.taouq.com/id-v69Z5odNhZt67bwaW0gtAPku0te-OpRwwaF08WnzY9dC8/"
+        "label": "Beneunder flagship product page",
+        "url": "https://detail.youzan.com/show/goods?alias=2709nubsy57q5s9&from_source=gbox_seo"
       },
       "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/beneunder-lc014-ear-cover-structure.webp",
+          "alt": "Beneunder LC014 worn in profile, with recessed ear pockets and sound-dampening cotton and PU leather layers"
+        },
         {
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/beneunder-lc014-on-face.webp",
@@ -2011,6 +2016,16 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/beneunder-lc014-contoured-fit.webp",
           "alt": "Black Beneunder LC014 worn from three angles, showing the contoured eye and ear coverage"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/beneunder-lc014-five-layer-blackout.webp",
+          "alt": "Exploded view of the Beneunder LC014 five-layer light-blocking structure"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/beneunder-lc014-size-and-colours.webp",
+          "alt": "Beneunder LC014 dimensions and blue and black colour options"
         }
       ]
     },
