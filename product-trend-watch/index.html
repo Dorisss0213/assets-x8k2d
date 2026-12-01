@@ -458,27 +458,44 @@ document.addEventListener("click", e => {
    or a single category. Deterministic, no external AI calls.
    ============================================================ */
 
-const KW_THEMES = [
-  { id: "formats", name: "Disruptive formats",
-    kw: /freeze-?dried|\bmist\b|spray|foam|jelly|patch|swab|bubbl|effervesc|nitro|concentrate|tablet|gashapon|eject|bi-?phase|lozenge/i,
-    line: "Format, not ingredient, is the innovation — the benefit leaves its usual container and the format itself becomes the reason to pay more.",
-    read: "Formats are ready-made OEM plays: re-skinning the same benefit as mists, jellies, patches and foams commands a premium and shortens time-to-market." },
-  { id: "beauty", name: "Beautification",
-    kw: /perfume|fragrance|serum|ampoule|collagen|hyaluronic|skincare|beautif|actives|香氛|essence/i,
-    line: "Skincare logic applied to categories that used to be purely functional — actives, % claims, serum and perfume formats.",
-    read: "Skincare logic (actives on front of pack, % systems, serum formats) is the clearest open lane in still-clinical categories." },
-  { id: "toy", name: "Toyfication",
-    kw: /toy|build|brick|charm|puzzle|collect|gashapon|lego|pixel|play|sticker|duplo/i,
-    line: "The product doubles as a toy, a collectible or a gift — play drives engagement, repeat purchase and IP collaborations.",
-    read: "ZURU's home turf: charm systems and IP faces make every licence a new SKU and drive repeat purchase." },
+const FORMATS = [
+  [/freeze-?dried/i, "freeze-dried blocks"],
+  [/\bmist\b|\bspray\b/i, "sprays & mists"],
+  [/jelly|jellie/i, "jellies"],
+  [/\bpatch/i, "patches"],
+  [/swab/i, "nasal swabs"],
+  [/foaming|pump[- ]foam/i, "foam formats"],
+  [/bubbl|effervesc|fizz/i, "bubbling formats"],
+  [/candy|gumm/i, "candies & gummies"],
+  [/lozenge|\btablet/i, "tablets & lozenges"],
+  [/gashapon|eject|pop[- ]?out|dispens/i, "ejectable / gashapon packs"],
+  [/ampoule|serum/i, "ampoules & serums"],
+  [/bi-?phase/i, "bi-phase formulas"],
+  [/nitro|concentrate/i, "concentrates"],
+  [/cold[- ]?water|cold[- ]?prep/i, "cold-prep formats"],
+  [/wearable/i, "wearable formats"],
+  [/weighted/i, "weighted formats"],
+  [/3d[- ]?print|4d[- ]?print/i, "3D/4D printing"],
+  [/one[- ]piece|mono[- ]material|single[- ]mater/i, "one-piece / mono-material"],
+];
+
+const CLUSTERS = [
   { id: "sleep", name: "The sleep economy",
-    kw: /sleep|晚安|melatonin|褪黑素|gaba|goodnight|good evening|deep-?sleep|pillow|quilt|nap|swab|\bmist\b|weighted/i,
-    line: "One need — sleep — sold across every category: supplements, drinks, fragrance and textiles.",
-    read: "Sleep is a cross-category brand opportunity: bundle formats into a single-idea system, the way Atour built deep sleep into a whole line." },
-  { id: "food", name: "Function hidden in familiar food",
-    kw: /protein|fibre|fiber|fortif|konjac|functional|nutrient|calcium|iron|zinc|granola|noodle|snack/i,
-    line: "Snack first, nutrition second — fortification and visible function packed into formats people already enjoy.",
-    read: "Show the function (visible protein blocks, nutrient stamps) rather than only claiming a number on the back of pack." },
+    kw: /sleep|晚安|melatonin|褪黑素|gaba|goodnight|good evening|deep-?sleep|pillow|\bquilt\b|\bnap\b|swab|weighted/i,
+    line: "One need — sleep — sold across categories.",
+    read: n => `${n} sleep products in this scope: the need cuts across formats — a single-idea sleep system (the Atour pattern) is the open play.` },
+  { id: "beauty", name: "Beautification",
+    kw: /perfume|fragrance|serum|ampoule|collagen|hyaluronic|skincare|beautif|香氛|essence|actives|%/i,
+    line: "Skincare logic applied to functional categories.",
+    read: n => `${n} products borrow skincare logic in this scope: actives, % claims and serum formats — the clearest open lane in still-clinical categories.` },
+  { id: "toy", name: "Toyfication",
+    kw: /toy|build|brick|charm|puzzle|collect|gashapon|lego|pixel|play/i,
+    line: "The product doubles as a toy or collectible.",
+    read: n => `${n} toy/collectible plays in this scope: charm systems and IP faces make every licence a new SKU and drive repeat purchase.` },
+  { id: "food", name: "Function hidden in food",
+    kw: /protein|dietary fi[bn]re|fortif|konjac|nutrient|calcium|iron|zinc/i,
+    line: "Snack first, nutrition second.",
+    read: n => `${n} function-first foods in this scope: show the function (visible protein, nutrient stamps) rather than only claiming a number.` },
 ];
 
 const esc = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -515,6 +532,8 @@ const prodSalesShort = p => {
   return s;
 };
 const trendName = id => (TRENDS.find(t => t.id === id) || {}).name || id;
+/* strip known negations so "no prints or patches" does not count as a patch format */
+const prodBlob = p => [p.name, p.brand, trendName(p.trend), (p.features || []).join(" "), p.sales || ""].join(" ").replace(/no prints or patches/gi, "");
 
 function buildInsights(scope) {
   const isAll = scope === "all";
@@ -531,88 +550,125 @@ function buildInsights(scope) {
     <div class="ins-stat"><b>${isAll ? TRENDS.length : TRENDS.filter(t => t.category === scope).length}</b><span>trends</span></div>
     <div class="ins-stat"><b>${fmtN(Math.max(...prods.map(salesNum), 0)) || "–"}</b><span>top claimed scale</span></div></div>`);
   txt.push(`ZURU LAB TREND WATCH — INSIGHTS (${isAll ? "ALL CATEGORIES" : catName(scope).toUpperCase()}) — generated ${DATA_UPDATED}`);
-  txt.push(`${isAll ? PRODUCTS.length : prods.length} products · ${isAll ? CATEGORIES.length : 1} ${isAll ? "categories" : "category"} · ${isAll ? TRENDS.length : TRENDS.filter(t => t.category === scope).length} trends`);
+  txt.push(`${isAll ? PRODUCTS.length : prods.length} products · ${isAll ? TRENDS.length : TRENDS.filter(t => t.category === scope).length} trends`);
   if (isAll) txt.push("By size: " + catCounts.map(x => `${x.c.name} ${x.n}`).join(" · "));
 
-  /* ---- cross-category themes (shared trend names) ---- */
+  /* ---- all mode: same-trend-name across categories ---- */
   if (isAll) {
     const byName = {};
     TRENDS.forEach(t => { (byName[t.name] = byName[t.name] || []).push(t); });
     const shared = Object.entries(byName).filter(([, ts]) => new Set(ts.map(t => t.category)).size > 1);
     if (shared.length) {
-      h.push(`<div class="ins-h4">Cross-category themes (same trend across categories)</div>`);
-      txt.push("", "CROSS-CATEGORY THEMES (same trend across categories)");
+      h.push(`<div class="ins-h4">Same trend, multiple categories</div>`);
+      txt.push("", "SAME TREND, MULTIPLE CATEGORIES");
       shared.forEach(([name, ts]) => {
         const cats = [...new Set(ts.map(t => t.category))];
-        const lines = [];
         h.push(`<div class="ins-theme"><h5>${esc(name)}<span class="cat-tags">${cats.length} categories</span></h5>
           <div class="t-line">${cats.map(c => esc(catName(c))).join(" · ")} — ${ts.reduce((s, t) => s + PRODUCTS.filter(p => p.trend === t.id).length, 0)} products</div>`);
-        txt.push(`- ${name} (${cats.length} categories: ${cats.map(catName).join(", ")})`);
+        txt.push(`- ${name} (${cats.map(catName).join(", ")})`);
         cats.forEach(c => {
           const ct = ts.find(t => t.category === c);
           const ps = top(PRODUCTS.filter(p => p.trend === ct.id), 1);
           if (ps[0]) {
-            const s = prodSalesShort(ps[0]);
             h.push(`<div class="ins-prod"><b>${esc(prodLabel(ps[0]))}</b><span>${esc(catName(c))}</span><span class="s">${esc(fmtN(salesNum(ps[0]))) || ""}</span></div>`);
-            lines.push(`${catName(c)}: ${prodLabel(ps[0])}${s ? " (" + s + ")" : ""}`);
+            txt.push(`    ${catName(c)}: ${prodLabel(ps[0])}${ps[0].sales ? " — " + prodSalesShort(ps[0]) : ""}`);
           }
         });
-        txt.push("  " + lines.join(" · "));
         h.push(`</div>`);
       });
     }
   }
 
-  /* ---- keyword themes ---- */
-  h.push(`<div class="ins-h4">${isAll ? "Themes that run across categories" : "What's moving in " + esc(catName(scope))}</div>`);
-  txt.push("", isAll ? "THEMES THAT RUN ACROSS CATEGORIES" : "WHAT'S MOVING");
-  let anyTheme = false;
-  KW_THEMES.forEach(th => {
-    const matches = prods.filter(p => {
-      const blob = [p.name, p.brand, trendName(p.trend), (p.features || []).join(" ")].join(" ");
-      return th.kw.test(blob);
-    });
-    if (matches.length < 2 && isAll) return;
-    if (matches.length < 1) return;
-    anyTheme = true;
-    const cats = [...new Set(matches.map(p => p.category))];
-    const best = top(matches, isAll ? 4 : 3);
-    h.push(`<div class="ins-theme"><h5>${esc(th.name)}<span class="cat-tags">${isAll ? cats.length + " categories" : matches.length + " products"}</span></h5>
-      <div class="t-line">${esc(th.line)}</div>`);
-    txt.push(`- ${th.name}${isAll ? ` (${cats.length} categories, ${matches.length} products)` : ` (${matches.length} products)`}`);
-    best.forEach(p => {
-      const s = prodSalesShort(p);
-      h.push(`<div class="ins-prod"><b>${esc(prodLabel(p))}</b>${isAll ? `<span>${esc(catName(p.category))}</span>` : ""}<span class="s">${esc(s).slice(0, 46)}</span></div>`);
-      txt.push(`    ${isAll ? catName(p.category) + ": " : ""}${prodLabel(p)}${s ? " — " + s : ""}`);
-    });
-    h.push(`<div class="ins-read">For Labs: ${esc(th.read)}</div></div>`);
-    txt.push(`  For Labs: ${th.read}`);
-  });
-
-  /* ---- category mode: trend breakdown + links ---- */
+  /* ---- category mode: real trend breakdown with curated summaries ---- */
   if (!isAll) {
-    const trends = TRENDS.filter(t => t.category === scope);
-    h.push(`<div class="ins-h4">Trend breakdown</div>`);
+    h.push(`<div class="ins-h4">Trend breakdown — what the cards say</div>`);
     txt.push("", "TREND BREAKDOWN");
-    trends.forEach(t => {
+    TRENDS.filter(t => t.category === scope).forEach(t => {
       const ps = PRODUCTS.filter(p => p.trend === t.id);
-      const best = top(ps, 2);
-      h.push(`<div class="ins-theme"><h5>${esc(t.name)}<span class="cat-tags">${ps.length} products</span></h5>
-        ${best.map(p => `<div class="ins-prod"><b>${esc(prodLabel(p))}</b><span class="s">${esc(prodSalesShort(p)).slice(0, 46)}</span></div>`).join("")}</div>`);
-      txt.push(`- ${t.name} (${ps.length}): ` + best.map(p => prodLabel(p) + (p.sales ? " — " + prodSalesShort(p) : "")).join(" · "));
+      const best = top(ps, 3);
+      h.push(`<div class="ins-theme"><h5>${esc(t.name)}<span class="cat-tags">${ps.length} products</span></h5>`);
+      if (t.summary) h.push(`<div class="t-line">${esc(t.summary)}</div>`);
+      best.forEach(p => {
+        const s = prodSalesShort(p);
+        h.push(`<div class="ins-prod"><b>${esc(prodLabel(p))}</b><span class="s">${esc(s)}</span></div>`);
+      });
+      h.push(`</div>`);
+      txt.push(`- ${t.name} (${ps.length})${t.summary ? ": " + t.summary : ""}`);
+      best.forEach(p => txt.push(`    ${prodLabel(p)}${p.sales ? " — " + prodSalesShort(p) : ""}`));
     });
-    const links = [];
-    const otherCats = CATEGORIES.filter(c => c.id !== scope);
-    KW_THEMES.forEach(th => {
-      const mine = prods.filter(p => th.kw.test([p.name, p.brand, trendName(p.trend), (p.features || []).join(" ")].join(" ")));
-      if (mine.length < 2) return;
-      const others = otherCats.filter(c => PRODUCTS.some(p => p.category === c.id && th.kw.test([p.name, p.brand, trendName(p.trend), (p.features || []).join(" ")].join(" "))));
-      if (others.length) links.push(`${th.name} → ${others.map(o => o.name).join(", ")}`);
+  }
+
+  /* ---- format map: only formats actually detected in this scope ---- */
+  const fmtRows = FORMATS.map(([re, label]) => {
+    const ps = prods.filter(p => re.test(prodBlob(p)));
+    return ps.length ? { label, ps } : null;
+  }).filter(Boolean).sort((a, b) => b.ps.length - a.ps.length);
+  if (fmtRows.length) {
+    h.push(`<div class="ins-h4">${isAll ? "Format innovations detected across the board" : "Formats in play (read from the cards)"}</div>`);
+    txt.push("", isAll ? "FORMAT INNOVATIONS DETECTED" : "FORMATS IN PLAY (read from the cards)");
+    fmtRows.forEach(f => {
+      const cats = [...new Set(f.ps.map(p => p.category))];
+      const best = top(f.ps, 2);
+      h.push(`<div class="ins-theme"><h5>${esc(f.label)}<span class="cat-tags">${f.ps.length} product${f.ps.length > 1 ? "s" : ""}${isAll ? " · " + cats.length + " categor" + (cats.length > 1 ? "ies" : "y") : ""}</span></h5>`);
+      best.forEach(p => {
+        const s = prodSalesShort(p);
+        h.push(`<div class="ins-prod"><b>${esc(prodLabel(p))}</b>${isAll ? `<span>${esc(catName(p.category))}</span>` : ""}<span class="s">${esc(s)}</span></div>`);
+      });
+      h.push(`</div>`);
+      txt.push(`- ${f.label} (${f.ps.length}${isAll ? ", " + cats.map(catName).join(" / ") : ""}): ` +
+        best.map(p => `${isAll ? catName(p.category) + ": " : ""}${prodLabel(p)}`).join(" · "));
     });
-    if (links.length) {
-      h.push(`<div class="ins-h4">Cross-category links</div>` + links.map(l => `<div class="ins-prod"><b>${esc(l.split(" → ")[0])}</b><span>${esc(l.split(" → ")[1])}</span></div>`).join(""));
-      txt.push("", "CROSS-CATEGORY LINKS", ...links.map(l => "- " + l));
-      h.push(`<div class="ins-read">For Labs: this category shares themes with others — a cross-category play (one idea, multiple formats) is the Atour-style scaling pattern.</div>`);
+    const multi = fmtRows.filter(f => new Set(f.ps.map(p => p.category)).size > 1);
+    const line = isAll
+      ? (multi.length ? `Formats repeating across categories here: ${multi.map(f => f.label.toLowerCase()).join(", ")} — the strongest OEM re-skin signals on the board.` : `Detected formats: ${fmtRows.map(f => f.label.toLowerCase()).join(", ")}.`)
+      : `Format re-skinning in this category: ${fmtRows.slice(0, 4).map(f => f.label.toLowerCase()).join(", ")} — each a ready re-skin lane for an existing benefit.`;
+    h.push(`<div class="ins-read">For Labs: ${esc(line)}</div>`);
+    txt.push("For Labs: " + line);
+  }
+
+  /* ---- cluster signals: only products actually matching in this scope ---- */
+  const clusterRows = CLUSTERS.map(cl => {
+    const ps = prods.filter(p => cl.kw.test(prodBlob(p)));
+    return ps.length >= 2 ? { cl, ps } : null;
+  }).filter(Boolean);
+  if (clusterRows.length) {
+    h.push(`<div class="ins-h4">${isAll ? "Cross-category signals" : "Theme signals"}</div>`);
+    txt.push("", isAll ? "CROSS-CATEGORY SIGNALS" : "THEME SIGNALS");
+    clusterRows.forEach(({ cl, ps }) => {
+      const cats = [...new Set(ps.map(p => p.category))];
+      const best = top(ps, isAll ? 3 : 2);
+      h.push(`<div class="ins-theme"><h5>${esc(cl.name)}<span class="cat-tags">${ps.length} products${isAll ? " · " + cats.length + " categor" + (cats.length > 1 ? "ies" : "y") : ""}</span></h5>
+        <div class="t-line">${esc(cl.line)}</div>`);
+      best.forEach(p => {
+        const s = prodSalesShort(p);
+        h.push(`<div class="ins-prod"><b>${esc(prodLabel(p))}</b>${isAll ? `<span>${esc(catName(p.category))}</span>` : ""}<span class="s">${esc(s)}</span></div>`);
+      });
+      const rline = cl.read(ps.length) + (isAll ? ` Categories: ${cats.map(catName).join(", ")}.` : "");
+      h.push(`<div class="ins-read">For Labs: ${esc(rline)}</div></div>`);
+      txt.push(`- ${cl.name} (${ps.length}${isAll ? " across " + cats.map(catName).join(", ") : ""})`);
+      best.forEach(p => txt.push(`    ${isAll ? catName(p.category) + ": " : ""}${prodLabel(p)}${p.sales ? " — " + prodSalesShort(p) : ""}`));
+      txt.push("  For Labs: " + rline);
+    });
+  }
+
+  /* ---- category mode: cross links built from detected signals ---- */
+  if (!isAll) {
+    const shared = [];
+    fmtRows.forEach(f => {
+      const re = FORMATS.find(([r, l]) => l === f.label)[0];
+      const others = CATEGORIES.filter(c => c.id !== scope && PRODUCTS.some(p => p.category === c.id && re.test(prodBlob(p)))).map(c => c.name);
+      if (others.length) shared.push(`${f.label} → ${others.join(", ")}`);
+    });
+    clusterRows.forEach(({ cl, ps }) => {
+      const others = CATEGORIES.filter(c => c.id !== scope && PRODUCTS.some(p => p.category === c.id && cl.kw.test(prodBlob(p)))).map(c => c.name);
+      if (others.length) shared.push(`${cl.name} → ${others.join(", ")}`);
+    });
+    if (shared.length) {
+      h.push(`<div class="ins-h4">Cross-category links (signals shared with other categories)</div>` +
+        shared.map(l => `<div class="ins-prod"><b>${esc(l.split(" → ")[0])}</b><span>${esc(l.split(" → ")[1])}</span></div>`).join("") +
+        `<div class="ins-read">For Labs: these signals also live outside ${esc(catName(scope))} — a cross-category system play (one idea, several formats) is the scaling pattern.</div>`);
+      txt.push("", "CROSS-CATEGORY LINKS", ...shared.map(l => "- " + l),
+        "For Labs: these signals also live outside " + catName(scope) + " — a cross-category system play (one idea, several formats) is the scaling pattern.");
     }
   }
 
@@ -623,7 +679,7 @@ function buildInsights(scope) {
     txt.push("", "STANDOUT SCALE (top by claimed sales)");
     stars.forEach((p, i) => {
       const s = prodSalesShort(p);
-      h.push(`<div class="ins-prod"><b>${i + 1}. ${esc(prodLabel(p))}</b>${isAll ? `<span>${esc(catName(p.category))}</span>` : ""}<span class="s">${esc(s).slice(0, 46)}</span></div>`);
+      h.push(`<div class="ins-prod"><b>${i + 1}. ${esc(prodLabel(p))}</b>${isAll ? `<span>${esc(catName(p.category))}</span>` : ""}<span class="s">${esc(s)}</span></div>`);
       txt.push(`${i + 1}. ${isAll ? catName(p.category) + " · " : ""}${prodLabel(p)} — ${s}`);
     });
   }
