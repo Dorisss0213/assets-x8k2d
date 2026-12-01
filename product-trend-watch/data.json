@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "categories": [
     {
       "id": "supplement",
@@ -91,7 +91,7 @@
       "id": "sleep-aid",
       "category": "home-textile",
       "name": "Bedding & Sleep Accessories",
-      "summary": "Supportive pillows and waist belts, stay-put sheets, temperature-regulating quilts, eye masks and sleep hoods."
+      "summary": "Supportive pillows and waist belts, stay-put sheets, temperature-regulating quilts, weighted and steam eye masks, and sleep hoods."
     },
     {
       "id": "disruptive-format-snacking",
@@ -1977,6 +1977,40 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/zhenshiming-steam-mask-2.webp",
           "alt": "Essential-oil blend details"
+        }
+      ]
+    },
+    {
+      "id": "beneunder-lc014-2-in-1-eye-mask",
+      "category": "home-textile",
+      "trend": "sleep-aid",
+      "brand": "Beneunder 蕉下",
+      "name": "LC014 2-in-1 Weighted Eye Mask",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Blackout mask + ear covers</mark></strong> — wraparound fit designed to block light and muffle ambient noise",
+        "<strong>40 g of weighted beads</strong> — gentle pressure around the eyes",
+        "<strong>Recessed eye cups</strong> — contoured to leave room for eyelids",
+        "<strong>Price</strong> — CN¥159 / mask (<a href=\"https://detail.youzan.com/show/goods/newest?from_source=gbox_seo&amp;kdt_id=18989453\" target=\"_blank\" rel=\"noopener\">Beneunder flagship list price</a>)"
+      ],
+      "source": {
+        "label": "Tmall flagship listing, via Taouq",
+        "url": "https://www.taouq.com/id-v69Z5odNhZt67bwaW0gtAPku0te-OpRwwaF08WnzY9dC8/"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/beneunder-lc014-on-face.webp",
+          "alt": "Blue Beneunder LC014 worn in bed, with the wrap covering the eyes and ears"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/beneunder-lc014-weighted-beads.webp",
+          "alt": "Beneunder LC014 cutaway and detail of the 40 g weighted beads"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/beneunder-lc014-contoured-fit.webp",
+          "alt": "Black Beneunder LC014 worn from three angles, showing the contoured eye and ear coverage"
         }
       ]
     },
