@@ -31,6 +31,7 @@
 3. **本地预览**：`python -m http.server 8899`，浏览器开 `http://127.0.0.1:8899/index.html`
 4. **部署**：先 `git push`，再将 `index.html` 和 `data.json` 一起部署到 `lab-product-trend-watch`（两个文件必须同时更新，不能只上传 HTML）。
    （需要 ZURU Deploy 权限 + 本机装 CLI：`curl -fsSL https://deploy.zuru.host/install | sh` 然后 `deploy login`）
+5. **看板洞察**：`insights.json` 保存整体和分品类的分析，用产品 ID 关联 `data.json` 中的案例。更新报告时同步填写分析日期和产品数，案例 ID 应对应当前看板。将报告保存在有访问权限的工作副本，并上传至 ZURU Deploy 的 `insights.json` 路径。公开 Git 仓库跟踪页面代码和看板数据。
 
 ## 注意
 

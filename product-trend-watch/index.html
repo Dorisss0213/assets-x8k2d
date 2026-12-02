@@ -36,6 +36,68 @@
   header.site h1 { font-size: 32px; font-weight: 800; letter-spacing: -0.8px; }
   header.site h1 .red { color: var(--red); }
   header.site .meta { color: var(--ink-3); font-size: 12.5px; margin-top: 8px; font-weight: 500; }
+  .site-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .insights-open, .insights-close, .insights-scope {
+    min-height: 40px; padding: 7px 14px; border: 1px solid var(--line); border-radius: 8px;
+    background: var(--card); color: var(--ink); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+  }
+  .insights-open { background: var(--red); border-color: var(--red); color: var(--card); margin-top: 5px; }
+  .insights-open:disabled { opacity: .5; cursor: default; }
+  .insights-open:hover:not(:disabled) { filter: brightness(.92); }
+
+  .insights-dialog {
+    position: fixed; inset: 0; margin: auto; width: min(1080px, calc(100vw - 32px));
+    max-width: none; max-height: 90vh; max-height: 90dvh; overflow: auto;
+    color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius);
+  }
+  .insights-dialog::backdrop { background: rgb(0 0 0 / .46); }
+  .insights-toolbar {
+    position: sticky; top: 0; z-index: 1; background: var(--bg);
+    padding: 16px 24px 0; border-bottom: 1px solid var(--line);
+  }
+  .insights-toolbar h2 { font-size: 17px; letter-spacing: -.2px; }
+  .insights-toolbar-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .insights-close:hover, .insights-scope:hover { background: var(--neutral-soft); }
+  .insights-scopes { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 0; }
+  .insights-scope { min-height: 36px; }
+  .insights-scope[aria-pressed="true"] { color: var(--red); background: var(--red-soft); border-color: var(--red-soft); }
+  .insights-content { padding: 24px; }
+  .insights-meta, .insights-note { font-size: 12px; color: var(--ink-2); }
+  .insights-note { margin-top: 20px; }
+  .insights-intro h3 { font-size: clamp(23px, 3.5vw, 34px); letter-spacing: -.6px; line-height: 1.15; margin: 7px 0; }
+  .insights-intro p:last-child { max-width: 76ch; }
+  .insights-themes { display: grid; gap: 14px; margin-top: 20px; }
+  .insights-theme { padding: 17px; border: 1px solid var(--line); border-radius: var(--radius); }
+  .insights-theme h4 { font-size: 17px; line-height: 1.3; margin-bottom: 5px; }
+  .insights-theme p { font-size: 13px; color: var(--ink-2); }
+  .insights-evidence {
+    list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(215px, 100%), 1fr));
+    gap: 7px; margin: 12px 0;
+  }
+  .insights-case {
+    display: flex; align-items: center; gap: 9px; height: 100%; padding: 8px;
+    background: var(--neutral-soft); border-radius: 8px; color: var(--ink); text-decoration: none;
+  }
+  .insights-case:hover strong { text-decoration: underline; }
+  .insights-case img { width: 54px; height: 54px; flex: 0 0 54px; object-fit: contain; border-radius: 6px; background: var(--card); }
+  .insights-case strong, .insights-case-detail { display: block; font-size: 12px; line-height: 1.4; overflow-wrap: anywhere; }
+  .insights-case strong { color: var(--red); }
+  .insights-case-detail { color: var(--ink-2); margin-top: 3px; }
+  .insights-implication { padding: 8px 11px; background: var(--red-soft); border-left: 3px solid var(--red); }
+  .insights-implication strong { color: var(--ink); margin-right: 5px; }
+  .insights-open:focus-visible, .insights-close:focus-visible, .insights-scope:focus-visible,
+  .insights-case:focus-visible, .card:focus { outline: 2px solid var(--red); outline-offset: 2px; }
+  .card:focus { scroll-margin: 16px; }
+  @media (min-width: 800px) {
+    .insights-themes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 600px) {
+    .insights-dialog { width: 100%; max-height: 100%; max-height: 100dvh; border-radius: 0; }
+    .insights-toolbar { padding: 12px 16px 0; }
+    .insights-content { padding: 16px; }
+    .insights-scopes { flex-wrap: nowrap; overflow-x: auto; }
+    .insights-scope { flex: 0 0 auto; }
+  }
 
   /* ---------- Category filter ---------- */
   .filters {
@@ -181,13 +243,26 @@
 <body>
 <div class="wrap">
   <header class="site">
-    <h1><span class="red">ZURU LAB</span> TREND WATCH</h1>
+    <div class="site-heading">
+      <h1><span class="red">ZURU LAB</span> TREND WATCH</h1>
+      <button type="button" class="insights-open" id="insightsOpen" aria-haspopup="dialog" disabled>View insights</button>
+    </div>
     <div class="meta" id="siteMeta"></div>
     <div class="filters" id="filters"></div>
   </header>
   <main id="app"></main>
   <footer>Internal use · Compiled from public listings &amp; social content · All sales figures are listing claims unless noted</footer>
 </div>
+<dialog class="insights-dialog" id="insightsDialog" aria-labelledby="insightsTitle">
+  <div class="insights-toolbar">
+    <div class="insights-toolbar-row">
+      <h2 id="insightsTitle">Trend insights</h2>
+      <form method="dialog"><button type="submit" class="insights-close">Close</button></form>
+    </div>
+    <div class="insights-scopes" id="insightsScopes" role="group" aria-label="Insight scope"></div>
+  </div>
+  <div class="insights-content" id="insightsContent"></div>
+</dialog>
 
 <script>
 /* ============================================================
@@ -212,8 +287,8 @@ let DATA_UPDATED = "";
 const $ = (s, el = document) => el.querySelector(s);
 
 function mediaHTML(p) {
-  if (!p.media || (Array.isArray(p.media) && p.media.length === 0)) return "";
-  const items = Array.isArray(p.media) ? p.media : [p.media];
+  const items = (Array.isArray(p.media) ? p.media : [p.media]).filter(Boolean);
+  if (!items.length) return "";
   if (items.length === 1) return `<div class="media">${slideHTML(items[0], true)}</div>`;
   const slides = items.map((m, i) =>
     `<div class="slide${i === 0 ? " on" : ""}">${slideHTML(m, i === 0)}</div>`).join("");
@@ -353,6 +428,132 @@ document.addEventListener("click", e => {
   window.scrollTo({ top: 0 });
 });
 
+/* ---------- Trend insights ---------- */
+const insightsDialog = $("#insightsDialog");
+const insightsScopes = $("#insightsScopes");
+const insightsContent = $("#insightsContent");
+let insightsScope = "all";
+let insightsRequest;
+let insightsReport;
+
+function escapeHTML(value) {
+  const entities = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+  return String(value ?? "").replace(/[&<>"']/g, char => entities[char]);
+}
+
+function insightCaseHTML(product, detail) {
+  const media = Array.isArray(product.media) ? product.media[0] : product.media;
+  const thumbnail = media?.type === "video" ? media.poster : media?.src;
+  return `<li><a class="insights-case" href="#${escapeHTML(product.id)}" data-product="${escapeHTML(product.id)}">
+    ${thumbnail ? `<img src="${escapeHTML(thumbnail)}" alt="" loading="lazy" width="54" height="54">` : ""}
+    <span><strong>${escapeHTML(product.brand)} · ${escapeHTML(product.name)}</strong>
+    ${detail ? `<span class="insights-case-detail">${escapeHTML(detail)}</span>` : ""}</span>
+  </a></li>`;
+}
+
+function trendCoverageHTML(trends, products) {
+  return trends.map(trend => {
+    const examples = products.filter(product => product.trend === trend.id).slice(0, 4);
+    if (!examples.length) return "";
+    return `<article class="insights-theme"><h4>${escapeHTML(trend.name)}</h4>
+      <p>${escapeHTML(trend.summary)}</p><ul class="insights-evidence">${examples.map(product => insightCaseHTML(product)).join("")}</ul></article>`;
+  }).join("");
+}
+
+function renderInsights() {
+  const category = CATEGORIES.find(item => item.id === insightsScope);
+  const products = category ? PRODUCTS.filter(product => product.category === category.id) : PRODUCTS;
+  const trends = category ? TRENDS.filter(trend => trend.category === category.id) : TRENDS;
+  const report = category ? insightsReport.categories[category.id] : insightsReport.overall;
+  const productById = new Map(products.map(product => [product.id, product]));
+  const themes = (report?.themes ?? []).map(theme => {
+    const examples = theme.evidence.filter(example => productById.has(example.product));
+    if (examples.length < 2) return "";
+    return `<article class="insights-theme">
+      <h4>${escapeHTML(theme.title)}</h4>
+      <p>${escapeHTML(theme.summary)}</p>
+      <ul class="insights-evidence">${examples.map(example => insightCaseHTML(productById.get(example.product), example.detail)).join("")}</ul>
+      <p class="insights-implication"><strong>For Labs</strong> ${escapeHTML(theme.implication)}</p>
+    </article>`;
+  }).filter(Boolean);
+  const hasAnalysis = Boolean(themes.length);
+  const count = (number, noun) => `${number} ${noun}${number === 1 ? "" : "s"}`;
+  const scope = [count(products.length, "product"), count(trends.length, "trend")];
+  if (!category) scope.splice(1, 0, `${CATEGORIES.length} ${CATEGORIES.length === 1 ? "category" : "categories"}`);
+  const changed = insightsReport.updated !== DATA_UPDATED || insightsReport.productCount !== PRODUCTS.length;
+  const sections = hasAnalysis ? themes.join("") : trendCoverageHTML(trends, products);
+
+  insightsContent.innerHTML = `<div class="insights-intro">
+      <p class="insights-meta">${scope.join(" · ")} · Board updated ${escapeHTML(DATA_UPDATED)}</p>
+      <h3>${escapeHTML(hasAnalysis ? report.title : category?.name ?? "Trend coverage")}</h3>
+      <p>${hasAnalysis ? escapeHTML(report.summary) : "Browse the current trend groups and examples for this view."}</p>
+    </div>
+    ${hasAnalysis && changed ? `<p class="insights-note">Editorial analysis covers the ${escapeHTML(insightsReport.updated)} snapshot. Newer board entries may be outside this analysis.</p>` : ""}
+    <div class="insights-themes">${sections || "<p>No product examples in this view yet.</p>"}</div>
+    <p class="insights-note">Product and performance claims come from the board’s source listings. Select an example to open its product card.</p>`;
+}
+
+function selectInsightsScope(scope) {
+  insightsScope = scope;
+  for (const button of insightsScopes.querySelectorAll("button")) {
+    button.setAttribute("aria-pressed", String(button.dataset.scope === scope));
+  }
+  if (insightsReport) renderInsights();
+  insightsDialog.scrollTop = 0;
+}
+
+$("#insightsOpen").addEventListener("click", async () => {
+  insightsScopes.innerHTML = [{ id: "all", name: "Overall" }, ...CATEGORIES].map(scope =>
+    `<button type="button" class="insights-scope" data-scope="${escapeHTML(scope.id)}">${escapeHTML(scope.name)}</button>`
+  ).join("");
+  insightsContent.innerHTML = '<p role="status">Loading insights…</p>';
+  selectInsightsScope(activeCat);
+  insightsDialog.showModal();
+  if (insightsReport) return;
+
+  try {
+    insightsRequest ??= fetch("insights.json", { cache: "no-store" }).then(async response => {
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      const report = await response.json();
+      if (!report.overall || !report.categories) throw new Error("Invalid insights report");
+      return report;
+    });
+    insightsReport = await insightsRequest;
+    if (insightsDialog.open) renderInsights();
+  } catch (error) {
+    insightsRequest = undefined;
+    insightsContent.innerHTML = '<p role="status">Unable to load insights. Close this view and open it again to retry.</p>';
+    console.error("Failed to load insights.json:", error);
+  }
+});
+
+insightsScopes.addEventListener("click", event => {
+  const button = event.target.closest("button[data-scope]");
+  if (button) selectInsightsScope(button.dataset.scope);
+});
+
+function focusProduct(product) {
+  if (activeCat !== "all" && activeCat !== product.category) {
+    activeCat = product.category;
+    renderFilters();
+    render();
+  }
+  const card = document.getElementById(product.id);
+  if (!card) return;
+  card.tabIndex = -1;
+  card.focus({ preventScroll: true });
+  card.scrollIntoView({ block: "start" });
+}
+
+insightsContent.addEventListener("click", event => {
+  const link = event.target.closest("a[data-product]");
+  if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  const product = PRODUCTS.find(item => item.id === link.dataset.product);
+  if (!product) return;
+  event.preventDefault();
+  insightsDialog.close();
+  focusProduct(product);
+});
 
 async function init() {
   try {
@@ -365,6 +566,9 @@ async function init() {
     DATA_UPDATED = data.updated || "";
     renderFilters();
     render();
+    $("#insightsOpen").disabled = false;
+    const linkedProduct = PRODUCTS.find(product => "#" + product.id === location.hash);
+    if (linkedProduct) focusProduct(linkedProduct);
   } catch (error) {
     $("#app").innerHTML = "<p>Unable to load trend data. Please try again later.</p>";
     console.error("Failed to load data.json:", error);
