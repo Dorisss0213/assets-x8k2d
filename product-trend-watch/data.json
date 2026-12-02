@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "categories": [
     {
       "id": "supplement",
@@ -115,7 +115,7 @@
       "id": "toyfication",
       "category": "shoe",
       "name": "Playful Footwear & Charms",
-      "summary": "Character-shaped clogs, brick-studded soles, buildable charms and rotary lace dials with interchangeable buckles."
+      "summary": "Character clogs, brick-studded soles, buildable and removable 3D charms, and rotary lace dials with interchangeable buckles."
     },
     {
       "id": "minimal-materials",
@@ -1753,6 +1753,35 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/crocs-lego-clogs-4.webp",
           "alt": "DIY charm accessories"
+        }
+      ]
+    },
+    {
+      "id": "hardsponge-ice-cream-sneakers",
+      "category": "shoe",
+      "trend": "toyfication",
+      "brand": "HARDSPONGE",
+      "name": "Ice Cream Sneakers with Detachable Cone",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Oversized 3D ice cream cone</mark></strong> — peel off the hook-and-loop charm or press it back on for two looks",
+        "<strong>Cookie-inspired styling</strong> — ribbed panels, a fuzzy tongue and a chunky sole",
+        "<strong>Price</strong> — CN¥999 / pair (<a href=\"https://tao.hooos.com/goods_P8AYJNjh3t6axnw8kaIvvRsPt6-DokRR8I6KavZ8KDIP.html\" target=\"_blank\" rel=\"noopener\">Tmall flagship list-price snapshot, via Hooos</a>)"
+      ],
+      "source": {
+        "label": "HARDSPONGE flagship product video",
+        "url": "https://www.douyin.com/video/7706573946094734628"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/hardsponge-ice-cream-cone-hero.webp",
+          "alt": "Pink and black HARDSPONGE sneaker with an oversized 3D ice cream cone attached to the toe",
+          "pos": "25% 50%"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/hardsponge-ice-cream-cone-on-off.webp",
+          "alt": "Side-by-side detail of the HARDSPONGE sneaker toe with the ice cream cone attached and removed"
         }
       ]
     },
