@@ -91,7 +91,7 @@
       "id": "sleep-aid",
       "category": "home-textile",
       "name": "Bedding & Sleep Accessories",
-      "summary": "Supportive pillows and waist belts, stay-put sheets, temperature-regulating quilts, weighted and steam eye masks, and sleep hoods."
+      "summary": "Supportive pillows and waist belts, stay-put sheets, temperature-regulating quilts, weighted and steam eye masks, sleep hoods, and character earplugs with carry cases."
     },
     {
       "id": "disruptive-format-snacking",
@@ -2229,6 +2229,46 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/xizhilang-electrolyte-crispy-ice-electrolytes.webp",
           "alt": "Xizhilang Electrolyte Crispy Ice packaging with sodium, potassium and chloride and an 80-plus-mg-per-100-ml electrolyte claim"
+        }
+      ]
+    },
+    {
+      "id": "kun-kun-ya-character-earplugs",
+      "category": "home-textile",
+      "trend": "sleep-aid",
+      "brand": "Kun Kun Ya 困困鸭",
+      "name": "Character Memory Foam Earplugs",
+      "features": [
+        "<strong>Cute character designs</strong> — pastel pig, bunny and flower earplugs with playful sculpted details",
+        "<strong>Soft memory foam</strong> — options for smaller ear canals and side sleeping; 38–39 dB noise reduction claimed by the brand, depending on model",
+        "<strong>Carry case as a bag charm</strong> — matching cases with hanging loops turn earplug storage into an everyday accessory"
+      ],
+      "sales": "300k+ units sold <span class=\"hedge\">(Taobao listing claim)</span>",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/kun-kun-ya-flower-earplugs-cases.webp",
+          "alt": "Kun Kun Ya flower earplugs in pastel blue and pink hanging capsule cases"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/kun-kun-ya-character-earplugs-comparison.webp",
+          "alt": "Kun Kun Ya Flower 2.0, Piggy and Bunny memory foam earplugs with model-specific size and noise-reduction claims"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/kun-kun-ya-flower-case-bag-charm.webp",
+          "alt": "A pink Kun Kun Ya capsule case with flower earplugs hanging from a handbag"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/kun-kun-ya-bunny-earplugs-case.webp",
+          "alt": "Cream-coloured Kun Kun Ya bunny earplugs and matching hanging bunny case"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/kun-kun-ya-bunny-case-bag-charm.webp",
+          "alt": "A cream-coloured Kun Kun Ya bunny earplug case worn as a charm on a silver handbag"
         }
       ]
     }
