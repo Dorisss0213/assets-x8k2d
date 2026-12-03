@@ -133,7 +133,7 @@
       "id": "disruptive-format-supplement",
       "category": "supplement",
       "name": "Disruptive Format",
-      "summary": "Supplements moving beyond pills and powders — waterless oral mists and wearable vitamin patches: portable, single-dose formats that make daily nutrient intake faster, easier and more intuitive."
+      "summary": "Supplements in portable, single-dose formats — waterless oral mists, wearable vitamin patches and individually blister-packed electrolyte tablets."
     }
   ],
   "products": [
@@ -2180,6 +2180,30 @@
           "type": "image",
           "src": "media-webp/colgate-ip-collaboration-detail.webp",
           "alt": "Close-up of Colgate Harry Potter amber gel toothpaste with Sorting Hat inclusions"
+        }
+      ]
+    },
+    {
+      "id": "keep-electrolyte-effervescent-tablets",
+      "category": "supplement",
+      "trend": "disruptive-format-supplement",
+      "brand": "Keep",
+      "name": "Electrolyte Effervescent Tablets",
+      "features": [
+        "<strong>Individually sealed blister cells</strong> — each tablet stays sealed until use, helping keep out air and moisture and reduce clumping; easy to carry as a single dose",
+        "<strong>Five electrolytes</strong> — approx. 450–490 mg per tablet, depending on flavour: sodium, potassium, magnesium, chloride and zinc; dissolves into a lightly fizzy drink",
+        "<strong>From fitness app to sports nutrition</strong> — Keep extends its fitness brand into portable, mix-with-water hydration"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/keep-electrolyte-effervescent-tablets-blister.webp",
+          "alt": "Keep electrolyte tablets in individually sealed blister cells"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/keep-electrolyte-effervescent-tablets-formula.webp",
+          "alt": "Keep electrolyte tablet boxes and the five-electrolyte blend, with approximately 450 mg per tablet and 490 mg on one flavour pack"
         }
       ]
     }
