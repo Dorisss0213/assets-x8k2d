@@ -89,19 +89,47 @@
         throw new Error("The generated report has an invalid section. Please try again.");
       }
       for (const theme of section.themes) {
-        if (![theme.title, theme.summary, theme.implication].every(text) || !Array.isArray(theme.evidence) || theme.evidence.length < 1 || theme.evidence.length > 4) {
+        if (![theme.title, theme.summary, theme.implication].every(text) || !Array.isArray(theme.evidence) || theme.evidence.length < 1 || theme.evidence.length > 8) {
           throw new Error("A generated insight is missing its supporting examples. Please try again.");
         }
         const seen = new Set();
-        for (const example of theme.evidence) {
+        theme.evidence = theme.evidence.filter(example => {
           const product = products.get(example.product);
           if (!product || seen.has(example.product) || !Number.isInteger(example.feature) || !product.features?.[example.feature] || (scope !== "all" && product.category !== scope)) {
-            throw new Error("A generated example does not match the board. Please try again.");
+            return false;
           }
           example.detail = plainText(product.features[example.feature]);
           seen.add(example.product);
-        }
+          return true;
+        });
+        if (!theme.evidence.length) throw new Error("A generated insight could not be matched to product evidence. Please try again.");
       }
+    }
+    return report;
+  }
+
+  function applyEditorialStructure(report, board, config) {
+    for (const hierarchy of config.hierarchies || []) {
+      const section = report.categories[hierarchy.category];
+      if (!section) continue;
+      const products = board.products.filter(product => product.category === hierarchy.category);
+      const parentIds = new Set(products.filter(product => hierarchy.parentTrends.includes(product.trend)).map(product => product.id));
+      const childIds = new Set(products.filter(product => hierarchy.childTrends.includes(product.trend)).map(product => product.id));
+      if (!parentIds.size || !childIds.size) continue;
+      const subordinate = section.themes.filter(theme => theme.evidence.every(example => childIds.has(example.product)));
+      const parent = section.themes.find(theme => theme.evidence.some(example => parentIds.has(example.product)));
+      if (!subordinate.length) continue;
+      if (!parent) throw new Error("The AI report did not follow the editorial grouping. Please try again.");
+      if (!parent.evidence.some(example => childIds.has(example.product))) {
+        parent.evidence = [...parent.evidence.slice(0, 3), subordinate[0].evidence[0]];
+      }
+      section.themes = section.themes.filter(theme => !subordinate.includes(theme));
+    }
+    for (const section of [report.overall, ...Object.values(report.categories)]) {
+      for (const item of [section, ...section.themes]) {
+        item.title = item.title.split(/\s+(?:drives?|boosts?|fuels?|increases?|improves?)\s+/i)[0];
+      }
+      for (const theme of section.themes) theme.evidence = theme.evidence.slice(0, 4);
     }
     return report;
   }
@@ -221,7 +249,7 @@
     let report;
     try {
       const output = result.output.trim().replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/, "");
-      report = validateReport(JSON.parse(output), board);
+      report = applyEditorialStructure(validateReport(JSON.parse(output), board), board, config);
     } catch (error) {
       attempt.clear();
       if (error instanceof SyntaxError) throw new Error("The AI returned an incomplete report. Please try again.");
