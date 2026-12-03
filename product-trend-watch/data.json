@@ -133,7 +133,7 @@
       "id": "disruptive-format-supplement",
       "category": "supplement",
       "name": "Disruptive Format",
-      "summary": "Supplements moving beyond standard pills and powders — oral mists, vitamin patches, press-to-mix shots and popping probiotic powder: formats that make daily nutrition easier, more sensory and more playful."
+      "summary": "Supplements moving beyond standard pills and powders — oral mists, vitamin patches, press-to-mix shots, popping probiotics and calcium-enriched character toppings: formats that make daily nutrition easier, more sensory and more playful."
     }
   ],
   "products": [
@@ -2314,6 +2314,40 @@
           "type": "image",
           "src": "media-webp/duolac-yam-yam-popping-probiotics.webp",
           "alt": "DUOLAC Yam Yam grape-flavoured popping probiotics Pokémon edition with Pikachu, Eevee and character stickers"
+        }
+      ]
+    },
+    {
+      "id": "bandai-charaful-character-fish-chips",
+      "category": "supplement",
+      "trend": "disruptive-format-supplement",
+      "brand": "BANDAI Charaful (Japan)",
+      "name": "Calcium-Enriched Character Fish Chips",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Sprinkle-and-reveal character toppings</mark></strong> — calcium-enriched fish-paste chips turn meals into playful scenes; pictured designs include Mickey Mouse, Doraemon, cats and Santa Claus",
+        "<strong>US adaptation opportunity</strong> — develop sweet or neutral-flavoured versions for yogurt bowls, milkshakes, salads and more",
+        "<strong>A simple TikTok reveal</strong> — sprinkle on the shapes to reveal a toy-themed meal, with scope for character collaborations"
+      ],
+      "media": [
+        {
+          "type": "image",
+          "src": "media-webp/bandai-charaful-mickey.webp",
+          "alt": "Mickey Mouse calcium-enriched fish-paste chips, with character-shaped toppings shown on a meal"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/bandai-charaful-doraemon.webp",
+          "alt": "Doraemon character-shaped fish-paste chips on a meal"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/bandai-charaful-cat.webp",
+          "alt": "Cat-shaped Charaful fish-paste chips decorating a bento meal"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/bandai-charaful-santa.webp",
+          "alt": "Santa Claus Charaful fish-paste chips decorating a Christmas meal"
         }
       ]
     }
