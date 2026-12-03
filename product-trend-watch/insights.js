@@ -9,7 +9,7 @@
   const shared = { scope: "shared" };
   const requests = new Map();
   const attempts = new Map();
-  const runtimeVersion = 1;
+  const runtimeVersion = 2;
   let selectedScope = "all";
   let activeReport;
   let requestNumber = 0;
@@ -95,9 +95,10 @@
         const seen = new Set();
         for (const example of theme.evidence) {
           const product = products.get(example.product);
-          if (!product || seen.has(example.product) || !text(example.detail) || (scope !== "all" && product.category !== scope)) {
+          if (!product || seen.has(example.product) || !Number.isInteger(example.feature) || !product.features?.[example.feature] || (scope !== "all" && product.category !== scope)) {
             throw new Error("A generated example does not match the board. Please try again.");
           }
+          example.detail = plainText(product.features[example.feature]);
           seen.add(example.product);
         }
       }
@@ -265,7 +266,7 @@
         <h4>${escapeHTML(theme.title)}</h4><p>${escapeHTML(theme.summary)}</p>
         <ul class="insights-evidence">${theme.evidence.map(example => caseHTML(byId.get(example.product), example.detail)).join("")}</ul>
         <p class="insights-implication"><strong>For Labs</strong> ${escapeHTML(theme.implication)}</p></article>`).join("") || "<p>No product examples in this category yet.</p>"}</div>
-      <p class="insights-note">AI-generated from the board’s product descriptions and editorial groups. Product and performance claims come from the source listings. Select an example to open its card.</p>`;
+      <p class="insights-note">AI-generated from the board’s product descriptions and editorial groups. Examples quote the selected card features. Product and performance claims come from source listings. Select an example to open its card.</p>`;
   }
 
   function renderScopes() {
