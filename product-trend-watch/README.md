@@ -31,7 +31,10 @@
 3. **本地预览**：`python -m http.server 8899`，浏览器开 `http://127.0.0.1:8899/index.html`
 4. **部署**：先 `git push`，再将 `index.html` 和 `data.json` 一起部署到 `lab-product-trend-watch`（两个文件必须同时更新，不能只上传 HTML）。
    （需要 ZURU Deploy 权限 + 本机装 CLI：`curl -fsSL https://deploy.zuru.host/install | sh` 然后 `deploy login`）
-5. **看板洞察**：`insights.json` 保存整体和分品类的分析，用产品 ID 关联 `data.json` 中的案例。更新报告时同步填写分析日期和产品数，案例 ID 应对应当前看板。将报告保存在有访问权限的工作副本，并上传至 ZURU Deploy 的 `insights.json` 路径。公开 Git 仓库跟踪页面代码和看板数据。
+5. **自动看板洞察**：`insights.js` 在每次点击 View insights 时重新读取 `data.json` 和 `insights-config.json`。完整内容、分析指令和运行版本共同决定 SHA-256 版本，已有卡片的文字修改也会触发新版分析。相同版本的报告保存在 ZURU 看板的共享 app-data 集合 `trend_insights_reports`，并用临时票据协调同时访问。页面在生成后再次检查版本，显示生成时间，并校验案例 ID 和所属品类。
+   - 分析使用 ZURU Connector Hub 的 `image-gen__run_model` 文字模型接口，以当前查看者身份调用。模型凭据由平台管理，首次分析按实际用量计费。生成过程中可在当前页面继续浏览，页面关闭后尚未保存的分析可能需要再次请求。
+   - `insights-config.json` 保存模型设置和分析规则。修改指令同样触发重新分析。该文件和 Labs 报告保存在有访问权限的工作副本及 ZURU Deploy。公开 Git 仓库跟踪界面代码和看板数据。
+   - 修改界面时部署 `index.html`、`insights.js`，修改分析规则时部署 `insights-config.json`。发布前核对线上版本，最后更新 `build.json`。历史 `insights.json` 保存为参考稿。
 
 ## 注意
 

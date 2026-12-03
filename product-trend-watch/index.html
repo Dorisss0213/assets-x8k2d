@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ZURU LAB TREND WATCH</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -428,110 +429,6 @@ document.addEventListener("click", e => {
   window.scrollTo({ top: 0 });
 });
 
-/* ---------- Trend insights ---------- */
-const insightsDialog = $("#insightsDialog");
-const insightsScopes = $("#insightsScopes");
-const insightsContent = $("#insightsContent");
-let insightsScope = "all";
-let insightsRequest;
-let insightsReport;
-
-function escapeHTML(value) {
-  const entities = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
-  return String(value ?? "").replace(/[&<>"']/g, char => entities[char]);
-}
-
-function insightCaseHTML(product, detail) {
-  const media = Array.isArray(product.media) ? product.media[0] : product.media;
-  const thumbnail = media?.type === "video" ? media.poster : media?.src;
-  return `<li><a class="insights-case" href="#${escapeHTML(product.id)}" data-product="${escapeHTML(product.id)}">
-    ${thumbnail ? `<img src="${escapeHTML(thumbnail)}" alt="" loading="lazy" width="54" height="54">` : ""}
-    <span><strong>${escapeHTML(product.brand)} · ${escapeHTML(product.name)}</strong>
-    ${detail ? `<span class="insights-case-detail">${escapeHTML(detail)}</span>` : ""}</span>
-  </a></li>`;
-}
-
-function trendCoverageHTML(trends, products) {
-  return trends.map(trend => {
-    const examples = products.filter(product => product.trend === trend.id).slice(0, 4);
-    if (!examples.length) return "";
-    return `<article class="insights-theme"><h4>${escapeHTML(trend.name)}</h4>
-      <p>${escapeHTML(trend.summary)}</p><ul class="insights-evidence">${examples.map(product => insightCaseHTML(product)).join("")}</ul></article>`;
-  }).join("");
-}
-
-function renderInsights() {
-  const category = CATEGORIES.find(item => item.id === insightsScope);
-  const products = category ? PRODUCTS.filter(product => product.category === category.id) : PRODUCTS;
-  const trends = category ? TRENDS.filter(trend => trend.category === category.id) : TRENDS;
-  const report = category ? insightsReport.categories[category.id] : insightsReport.overall;
-  const productById = new Map(products.map(product => [product.id, product]));
-  const themes = (report?.themes ?? []).map(theme => {
-    const examples = theme.evidence.filter(example => productById.has(example.product));
-    if (examples.length < 2) return "";
-    return `<article class="insights-theme">
-      <h4>${escapeHTML(theme.title)}</h4>
-      <p>${escapeHTML(theme.summary)}</p>
-      <ul class="insights-evidence">${examples.map(example => insightCaseHTML(productById.get(example.product), example.detail)).join("")}</ul>
-      <p class="insights-implication"><strong>For Labs</strong> ${escapeHTML(theme.implication)}</p>
-    </article>`;
-  }).filter(Boolean);
-  const hasAnalysis = Boolean(themes.length);
-  const count = (number, noun) => `${number} ${noun}${number === 1 ? "" : "s"}`;
-  const scope = [count(products.length, "product"), count(trends.length, "trend")];
-  if (!category) scope.splice(1, 0, `${CATEGORIES.length} ${CATEGORIES.length === 1 ? "category" : "categories"}`);
-  const changed = insightsReport.updated !== DATA_UPDATED || insightsReport.productCount !== PRODUCTS.length;
-  const sections = hasAnalysis ? themes.join("") : trendCoverageHTML(trends, products);
-
-  insightsContent.innerHTML = `<div class="insights-intro">
-      <p class="insights-meta">${scope.join(" · ")} · Board updated ${escapeHTML(DATA_UPDATED)}</p>
-      <h3>${escapeHTML(hasAnalysis ? report.title : category?.name ?? "Trend coverage")}</h3>
-      <p>${hasAnalysis ? escapeHTML(report.summary) : "Browse the current trend groups and examples for this view."}</p>
-    </div>
-    ${hasAnalysis && changed ? `<p class="insights-note">Editorial analysis covers the ${escapeHTML(insightsReport.updated)} snapshot. Newer board entries may be outside this analysis.</p>` : ""}
-    <div class="insights-themes">${sections || "<p>No product examples in this view yet.</p>"}</div>
-    <p class="insights-note">Product and performance claims come from the board’s source listings. Select an example to open its product card.</p>`;
-}
-
-function selectInsightsScope(scope) {
-  insightsScope = scope;
-  for (const button of insightsScopes.querySelectorAll("button")) {
-    button.setAttribute("aria-pressed", String(button.dataset.scope === scope));
-  }
-  if (insightsReport) renderInsights();
-  insightsDialog.scrollTop = 0;
-}
-
-$("#insightsOpen").addEventListener("click", async () => {
-  insightsScopes.innerHTML = [{ id: "all", name: "Overall" }, ...CATEGORIES].map(scope =>
-    `<button type="button" class="insights-scope" data-scope="${escapeHTML(scope.id)}">${escapeHTML(scope.name)}</button>`
-  ).join("");
-  insightsContent.innerHTML = '<p role="status">Loading insights…</p>';
-  selectInsightsScope(activeCat);
-  insightsDialog.showModal();
-  if (insightsReport) return;
-
-  try {
-    insightsRequest ??= fetch("insights.json", { cache: "no-store" }).then(async response => {
-      if (!response.ok) throw new Error("HTTP " + response.status);
-      const report = await response.json();
-      if (!report.overall || !report.categories) throw new Error("Invalid insights report");
-      return report;
-    });
-    insightsReport = await insightsRequest;
-    if (insightsDialog.open) renderInsights();
-  } catch (error) {
-    insightsRequest = undefined;
-    insightsContent.innerHTML = '<p role="status">Unable to load insights. Close this view and open it again to retry.</p>';
-    console.error("Failed to load insights.json:", error);
-  }
-});
-
-insightsScopes.addEventListener("click", event => {
-  const button = event.target.closest("button[data-scope]");
-  if (button) selectInsightsScope(button.dataset.scope);
-});
-
 function focusProduct(product) {
   if (activeCat !== "all" && activeCat !== product.category) {
     activeCat = product.category;
@@ -545,27 +442,22 @@ function focusProduct(product) {
   card.scrollIntoView({ block: "start" });
 }
 
-insightsContent.addEventListener("click", event => {
-  const link = event.target.closest("a[data-product]");
-  if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-  const product = PRODUCTS.find(item => item.id === link.dataset.product);
-  if (!product) return;
-  event.preventDefault();
-  insightsDialog.close();
-  focusProduct(product);
-});
+function applyBoardData(data) {
+  CATEGORIES = data.categories || [];
+  TRENDS = data.trends || [];
+  PRODUCTS = data.products || [];
+  DATA_UPDATED = data.updated || "";
+  if (activeCat !== "all" && !CATEGORIES.some(category => category.id === activeCat)) activeCat = "all";
+  renderFilters();
+  render();
+}
 
 async function init() {
   try {
     const response = await fetch("data.json", { cache: "no-store" });
     if (!response.ok) throw new Error("HTTP " + response.status);
     const data = await response.json();
-    CATEGORIES = data.categories || [];
-    TRENDS = data.trends || [];
-    PRODUCTS = data.products || [];
-    DATA_UPDATED = data.updated || "";
-    renderFilters();
-    render();
+    applyBoardData(data);
     $("#insightsOpen").disabled = false;
     const linkedProduct = PRODUCTS.find(product => "#" + product.id === location.hash);
     if (linkedProduct) focusProduct(linkedProduct);
@@ -575,7 +467,8 @@ async function init() {
   }
 }
 
-init();
 </script>
+<script src="insights.js"></script>
+<script>init();</script>
 </body>
 </html>
