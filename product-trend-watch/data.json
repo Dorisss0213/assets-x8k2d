@@ -2158,22 +2158,22 @@
       "media": [
         {
           "type": "video",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media/colgate-ip-collaboration.mp4",
-          "poster": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/colgate-ip-collaboration-hero.webp"
+          "src": "media/colgate-ip-collaboration.mp4",
+          "poster": "media-webp/colgate-ip-collaboration-hero.webp"
         },
         {
           "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/colgate-ip-collaboration-hero.webp",
+          "src": "media-webp/colgate-ip-collaboration-hero.webp",
           "alt": "Colgate Christmas and Harry Potter toothpaste tubes with themed gel inclusions"
         },
         {
           "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/colgate-ip-collaboration-gel.webp",
+          "src": "media-webp/colgate-ip-collaboration-gel.webp",
           "alt": "Colgate Christmas tree and Sorting Hat shapes suspended in transparent toothpaste gel"
         },
         {
           "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/colgate-ip-collaboration-detail.webp",
+          "src": "media-webp/colgate-ip-collaboration-detail.webp",
           "alt": "Close-up of Colgate Harry Potter amber gel toothpaste with Sorting Hat inclusions"
         }
       ]
