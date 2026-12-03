@@ -133,7 +133,7 @@
       "id": "disruptive-format-supplement",
       "category": "supplement",
       "name": "Disruptive Format",
-      "summary": "Supplements in portable, single-dose formats — waterless oral mists, wearable vitamin patches and individually blister-packed electrolyte tablets."
+      "summary": "Supplements in portable, single-dose formats — waterless oral mists, wearable vitamin patches, individually blister-packed electrolyte tablets and frozen electrolyte ice pops."
     }
   ],
   "products": [
@@ -2204,6 +2204,31 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/keep-electrolyte-effervescent-tablets-formula.webp",
           "alt": "Keep electrolyte tablet boxes and the five-electrolyte blend, with approximately 450 mg per tablet and 490 mg on one flavour pack"
+        }
+      ]
+    },
+    {
+      "id": "xizhilang-electrolyte-crispy-ice",
+      "category": "supplement",
+      "trend": "disruptive-format-supplement",
+      "brand": "Xizhilang 喜之郎",
+      "name": "Electrolyte Crispy Ice Pops",
+      "features": [
+        "<strong>Crunchy ice-pop format</strong> — a nostalgic frozen treat brings electrolyte hydration beyond sports drinks",
+        "<strong>80+ mg electrolytes per 100 ml</strong> — sodium, potassium and chloride; positioned for hydration after sweating",
+        "<strong>At least 60% fruit juice</strong> — orange, grape and lemon-cola flavours"
+      ],
+      "sales": "5,000+ sold <span class=\"hedge\">(Taobao listing claim)</span>",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/xizhilang-electrolyte-crispy-ice-fruit-flavours.webp",
+          "alt": "Xizhilang orange, grape and lemon-cola ice pops with an at-least-60-percent fruit juice claim"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/xizhilang-electrolyte-crispy-ice-electrolytes.webp",
+          "alt": "Xizhilang Electrolyte Crispy Ice packaging with sodium, potassium and chloride and an 80-plus-mg-per-100-ml electrolyte claim"
         }
       ]
     }
