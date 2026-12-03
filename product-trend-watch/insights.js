@@ -206,14 +206,15 @@
         endpoint_id: config.endpoint, input, submission_key: attempt.submissionKey, override_reason: "capability"
       }
     ));
-    while (envelope.status === "processing" && envelope.generation_id) {
+    while (String(envelope.status).toLowerCase() === "processing" && envelope.generation_id) {
       attempt.save({ generationId: envelope.generation_id });
       progress("The AI is still writing the report. This view will update when it is ready…");
       envelope = unwrapToolResult(await window.cowork.callConnectorTool("image-gen__get_generation_result", { generation_id: envelope.generation_id }));
     }
     const result = envelope.result;
-    if (!result || result.partial || result.error || envelope.status !== "completed") {
-      if (envelope.status === "failed" || result?.partial || result?.error) attempt.clear();
+    const status = String(envelope.status).toLowerCase();
+    if (!result || result.partial || result.error || status !== "completed") {
+      if (status === "failed" || result?.partial || result?.error) attempt.clear();
       throw new Error("The AI could not finish this report. Please try again.");
     }
     let report;
@@ -222,6 +223,7 @@
       report = validateReport(JSON.parse(output), board);
     } catch (error) {
       attempt.clear();
+      if (error instanceof SyntaxError) throw new Error("The AI returned an incomplete report. Please try again.");
       throw error;
     }
     const document = { fingerprint, generatedAt: new Date().toISOString(), boardUpdated: board.updated || "", report };
