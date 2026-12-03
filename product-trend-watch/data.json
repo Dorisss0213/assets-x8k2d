@@ -133,7 +133,7 @@
       "id": "disruptive-format-supplement",
       "category": "supplement",
       "name": "Disruptive Format",
-      "summary": "Supplements moving beyond pills and powders — waterless oral mists, wearable vitamin patches and press-to-mix dual-chamber shots: portable formats that make nutrient intake easier and more playful."
+      "summary": "Supplements moving beyond standard pills and powders — oral mists, vitamin patches, press-to-mix shots and popping probiotic powder: formats that make daily nutrition easier, more sensory and more playful."
     }
   ],
   "products": [
@@ -2294,6 +2294,26 @@
           "type": "image",
           "src": "media-webp/press-shot-vitamin-ampoule-listing.webp",
           "alt": "PRESS SHOT All In One Energy Ampoule 10-vial pack on Olive Young"
+        }
+      ]
+    },
+    {
+      "id": "duolac-yam-yam-popping-probiotics",
+      "category": "supplement",
+      "trend": "disruptive-format-supplement",
+      "brand": "DUOLAC (Korea)",
+      "name": "Yam Yam Popping Probiotics — Pokémon Edition",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Popping in your mouth</mark></strong> — grape-flavoured probiotic powder puts the popping sensation at the heart of the experience",
+        "<strong>ASMR-friendly TikTok moment</strong> — the pops and crackles make daily probiotics more fun, turning the sensory experience into shareable content",
+        "<strong>Pokémon IP collaboration</strong> — character-led packaging and collectible stickers offer inspiration for playful supplement collaborations"
+      ],
+      "sales": "Pokémon collaboration sets sold out within 7 days of launch <span class=\"hedge\">(reported)</span>",
+      "media": [
+        {
+          "type": "image",
+          "src": "media-webp/duolac-yam-yam-popping-probiotics.webp",
+          "alt": "DUOLAC Yam Yam grape-flavoured popping probiotics Pokémon edition with Pikachu, Eevee and character stickers"
         }
       ]
     }
