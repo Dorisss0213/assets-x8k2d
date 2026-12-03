@@ -133,7 +133,7 @@
       "id": "disruptive-format-supplement",
       "category": "supplement",
       "name": "Disruptive Format",
-      "summary": "Supplements in portable, single-dose formats — waterless oral mists, wearable vitamin patches, individually blister-packed electrolyte tablets and frozen electrolyte ice pops."
+      "summary": "Supplements moving beyond pills and powders — waterless oral mists, wearable vitamin patches and press-to-mix dual-chamber shots: portable formats that make nutrient intake easier and more playful."
     }
   ],
   "products": [
@@ -2269,6 +2269,31 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/kun-kun-ya-bunny-case-bag-charm.webp",
           "alt": "A cream-coloured Kun Kun Ya bunny earplug case worn as a charm on a silver handbag"
+        }
+      ]
+    },
+    {
+      "id": "press-shot-vitamin-ampoule",
+      "category": "supplement",
+      "trend": "disruptive-format-supplement",
+      "brand": "PRESS SHOT (Korea)",
+      "name": "Dual-Chamber Vitamin & Amino-Acid Shot",
+      "features": [
+        "<strong>Dual-chamber bottle</strong> — vitamin powder in the cap stays separate from the liquid until use",
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Press, shake, turn pink</mark></strong> — press the cap to release the powder, then shake for 10 seconds as the liquid changes colour",
+        "<strong>A built-in TikTok moment</strong> — the press–shake–colour-change sequence inspires a playful \"mix your own potion\" supplement concept"
+      ],
+      "sales": "6.76M+ bottles sold across all channels <span class=\"hedge\">(Feb 2022–Jan 2026; brand-reported on Olive Young)</span>",
+      "media": [
+        {
+          "type": "video",
+          "src": "media/press-shot-vitamin-ampoule.mp4",
+          "poster": "media-webp/press-shot-vitamin-ampoule-listing.webp"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/press-shot-vitamin-ampoule-listing.webp",
+          "alt": "PRESS SHOT All In One Energy Ampoule 10-vial pack on Olive Young"
         }
       ]
     }
