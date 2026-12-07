@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "categories": [
     {
       "id": "supplement",
@@ -30,6 +30,11 @@
       "id": "shoe",
       "name": "Shoe",
       "emoji": "👟"
+    },
+    {
+      "id": "consumer-tech",
+      "name": "Consumer Tech",
+      "emoji": "💍"
     }
   ],
   "trends": [
@@ -134,6 +139,12 @@
       "category": "supplement",
       "name": "Disruptive Format",
       "summary": "Supplements moving beyond standard pills and powders — oral mists, vitamin patches, press-to-mix shots, popping probiotics and calcium-enriched character toppings: formats that make daily nutrition easier, more sensory and more playful."
+    },
+    {
+      "id": "jewellery-led-wearables",
+      "category": "consumer-tech",
+      "name": "Jewellery-Led Wearables",
+      "summary": "Gem-set rings bring seasonal jewellery drops to wearables. One app keeps sleep and mood history together as users switch styles."
     }
   ],
   "products": [
@@ -2348,6 +2359,45 @@
           "type": "image",
           "src": "media-webp/bandai-charaful-santa.webp",
           "alt": "Santa Claus Charaful fish-paste chips decorating a Christmas meal"
+        }
+      ]
+    },
+    {
+      "id": "riingvo-ai-emotion-smart-ring",
+      "category": "consumer-tech",
+      "trend": "jewellery-led-wearables",
+      "brand": "Riingvo (China)",
+      "name": "AI Emotion Smart Ring",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Everyday jewellery styling</mark></strong> — rounded natural stones and mother-of-pearl in Cloud, star-shaped stone settings in Starburst.",
+        "<strong>Sleep &amp; mood in one app</strong> — sleep-stage estimates, a nightly sleep score, AI mood insights and a mood diary. <a href=\"https://apps.apple.com/cn/app/riingvo/id6746978248\" target=\"_blank\" rel=\"noopener\">App Store</a> · <a href=\"https://www.xiaoyuzhoufm.com/episode/6aca5971e742e36efcc100d8\" target=\"_blank\" rel=\"noopener\">Sponsored podcast</a>",
+        "<strong>Price</strong> — CN¥489 (~US$73) Starburst / CN¥539 (~US$81) Cloud Christmas after Tmall discounts. <a href=\"https://www.investing.com/currencies/usd-cny-historical-data\" title=\"US$1 = CN¥6.6685 on 7 Dec 2026\" target=\"_blank\" rel=\"noopener\">7 Dec FX</a>"
+      ],
+      "sales": "500+ paid buyers (Starburst) · 400+ (Cloud Christmas) <span class=\"hedge\">(Tmall listing screenshot)</span>",
+      "source": {
+        "label": "Riingvo official product site",
+        "url": "https://riingvo.com/"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "media-webp/riingvo-cloud-on-hand.webp",
+          "alt": "Riingvo Cloud rings in red chalcedony and tiger’s eye shown on hand and next to their stones"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/riingvo-app-features.webp",
+          "alt": "Riingvo product graphic showing mood insights, a mood diary and sleep monitoring"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/riingvo-starburst-detail.webp",
+          "alt": "Rose-gold Riingvo Starburst ring with three coloured star-set stones and visible inner sensors"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/riingvo-tmall-listings.webp",
+          "alt": "Tmall listing screenshot with CN¥489 and 500+ paid buyers for Starburst, and CN¥539 and 400+ for Cloud Christmas"
         }
       ]
     }
