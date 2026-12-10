@@ -144,7 +144,7 @@
       "id": "jewellery-led-wearables",
       "category": "consumer-tech",
       "name": "Jewellery-Led Wearables",
-      "summary": "Connected devices designed as jewellery first — sculpted rings, gem-set finishes and modular necklaces or bracelets, with collectible styles and accessories that suit different outfits."
+      "summary": "Smart rings, gem-style ear clips and modular jewellery designed to work with everyday outfits."
     },
     {
       "id": "interchangeable-accessories",
@@ -156,7 +156,7 @@
       "id": "sleep-support-consumer-tech",
       "category": "consumer-tech",
       "name": "Sleep Support",
-      "summary": "Connected products that track sleep and adapt the sleep environment, including automatic heating and cooling with independent controls for each sleeper."
+      "summary": "Sleep tracking built into pillows and mattress covers, plus CES sleep masks and independent bed-temperature controls."
     },
     {
       "id": "toyfication-home-textile",
@@ -2417,9 +2417,9 @@
       "brand": "Riingvo (China)",
       "name": "AI Emotion Smart Ring",
       "features": [
-        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Everyday jewellery styling</mark></strong> — rounded natural stones and mother-of-pearl in Cloud, star-shaped stone settings in Starburst.",
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Smart ring, everyday jewellery</mark></strong> — Cloud comes in rounded stone and mother-of-pearl designs; Starburst uses colourful star-set accents",
         "<strong>Sleep &amp; mood in one app</strong> — sleep-stage estimates, a nightly sleep score, AI mood insights and a mood diary. <a href=\"https://apps.apple.com/cn/app/riingvo/id6746978248\" target=\"_blank\" rel=\"noopener\">App Store</a> · <a href=\"https://www.xiaoyuzhoufm.com/episode/6aca5971e742e36efcc100d8\" target=\"_blank\" rel=\"noopener\">Sponsored podcast</a>",
-        "<strong>Price</strong> — CN¥489 (~US$73) Starburst / CN¥539 (~US$81) Cloud Christmas after Tmall discounts. <a href=\"https://www.investing.com/currencies/usd-cny-historical-data\" title=\"US$1 = CN¥6.6685 on 7 Dec 2026\" target=\"_blank\" rel=\"noopener\">7 Dec FX</a>"
+        "<strong>Price</strong> — CN¥489 (~US$73) Starburst / CN¥539 (~US$81) Cloud Christmas per ring after Tmall discounts. <a href=\"https://www.investing.com/currencies/usd-cny-historical-data\" title=\"US$1 = CN¥6.6685 on 7 Dec 2026\" target=\"_blank\" rel=\"noopener\">7 Dec FX</a>"
       ],
       "sales": "500+ paid buyers (Starburst) · 400+ (Cloud Christmas) <span class=\"hedge\">(Tmall listing screenshot)</span>",
       "source": {
@@ -2434,8 +2434,8 @@
         },
         {
           "type": "image",
-          "src": "media-webp/riingvo-app-features.webp",
-          "alt": "Riingvo product graphic showing mood insights, a mood diary and sleep monitoring"
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/riingvo-cloud-stones-full.webp",
+          "alt": "Riingvo Cloud in red chalcedony, tiger’s eye, white mother-of-pearl and iridescent mother-of-pearl"
         },
         {
           "type": "image",
@@ -2444,8 +2444,67 @@
         },
         {
           "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/riingvo-starburst-blue-stone.webp",
+          "alt": "Silver-colour Riingvo Starburst smart ring with a blue star-set stone"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/riingvo-starburst-purple-stone.webp",
+          "alt": "Rose-gold-colour Riingvo Starburst ring with a purple star-set stone"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/riingvo-app-features.webp",
+          "alt": "Riingvo product graphic showing mood insights, a mood diary and sleep monitoring"
+        },
+        {
+          "type": "image",
           "src": "media-webp/riingvo-tmall-listings.webp",
           "alt": "Tmall listing screenshot with CN¥489 and 500+ paid buyers for Starburst, and CN¥539 and 400+ for Cloud Christmas"
+        }
+      ]
+    },
+    {
+      "id": "of-hunger-electronic-gems",
+      "category": "consumer-tech",
+      "trend": "jewellery-led-wearables",
+      "brand": "OF HUNGER (China)",
+      "name": "Electronic Gems — Open-Ear AI Earbuds",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Gem-style open-ear clips</mark></strong> — Bluetooth earbuds for music and calls, styled like jewellery",
+        "<strong>AI tools in the app</strong> — live conversation translation, AI chat, and meeting recording with summaries",
+        "<strong>Price</strong> — CN¥2,080 / pair with charging case (White Zircon silver-case gift box, <a href=\"https://www.smzdm.com/p/184349956/\" target=\"_blank\" rel=\"noopener\">Tmall listing snapshot</a>)"
+      ],
+      "sales": "5,000+ sold <span class=\"hedge\">(Taobao listing, supplied)</span>",
+      "source": {
+        "label": "OF HUNGER product and stone-series catalogue",
+        "url": "https://www.ofhunger.com/pages/shop"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/of-hunger-electronic-gems-worn.webp",
+          "alt": "OF HUNGER faceted clear-stone open-ear earbuds worn like jewellery"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/of-hunger-electronic-gems-closeup.webp",
+          "alt": "Side close-up of the OF HUNGER ear clip and faceted stone face"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/of-hunger-electronic-gems-silver-case.webp",
+          "alt": "Electronic Gems clear-stone earbuds in a silver charging case"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/of-hunger-electronic-gems-pink-case.webp",
+          "alt": "Electronic Gems earbuds in the pink-lined case, shown in a Tmall campaign image"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/of-hunger-oriental-futurism-stones.webp",
+          "alt": "Ten stone designs in the related OF HUNGER Oriental Futurism sub-series, sold separately from the classic styles"
         }
       ]
     },
@@ -2546,6 +2605,34 @@
           "type": "image",
           "src": "media-webp/brainco-easleep-mask-jd-listing.webp",
           "alt": "BrainCo Easleep JD listing showing a subsidized RMB1,949 price and 40,000+ units sold"
+        }
+      ]
+    },
+    {
+      "id": "serta-xunfeng-sleep-tracking-pillow",
+      "category": "consumer-tech",
+      "trend": "sleep-support-consumer-tech",
+      "brand": "Serta 舒达",
+      "name": "Xunfeng Smart Sleep-Tracking Pillow",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Sleep tracking built into the pillow</mark></strong> — a thin, flexible sensor detects tiny vibrations from heartbeat, breathing and movement",
+        "<strong>Plug-in setup</strong> — connect to power before use for a sleep score and overnight report (supplied product notes)",
+        "<strong>Price</strong> — CN¥623 / pillow (10 cm gift box, <a href=\"https://www.smzdm.com/p/185420650/\" target=\"_blank\" rel=\"noopener\">JD price snapshot</a>)"
+      ],
+      "source": {
+        "label": "Serta Xunfeng smart pillow on JD",
+        "url": "https://item.jd.com/100417541204.html"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/serta-xunfeng-smart-pillow-hero.webp",
+          "alt": "Serta Xunfeng blue smart pillow in use beside its sleep-tracking report"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/serta-xunfeng-smart-pillow-report.webp",
+          "alt": "Serta Xunfeng listing showing heart rate, breathing, movement and the sleep-score display"
         }
       ]
     },
