@@ -159,6 +159,12 @@
       "summary": "Sleep tracking built into pillows and mattress covers, plus CES sleep masks and independent bed-temperature controls."
     },
     {
+      "id": "smart-swim-goggles",
+      "category": "consumer-tech",
+      "name": "Smart Swim Goggles",
+      "summary": "Swim goggles with underwater music and spoken swim stats, or live pace and distance in the lens."
+    },
+    {
       "id": "toyfication-home-textile",
       "category": "home-textile",
       "name": "Toyfication",
@@ -2692,6 +2698,71 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/serta-xunfeng-smart-pillow-hero.webp",
           "alt": "Serta Xunfeng blue smart pillow in use beside its sleep-tracking report"
+        }
+      ]
+    },
+    {
+      "id": "holosport-sollawave-music-swim-goggles",
+      "category": "consumer-tech",
+      "trend": "smart-swim-goggles",
+      "brand": "HoloSport 光粒",
+      "name": "SollaWave Music Swim Goggles",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Music + spoken swim stats</mark></strong> — built-in waterproof earbuds call out laps, distance and pace mid-swim",
+        "<strong>32 GB offline storage</strong> — load your music before swimming and customise voice updates in the app",
+        "<strong>Price</strong> — US$149 / pair (non-prescription, <a href=\"https://holosport.ai/products/sollawave-smart-swim-goggles-with-swimming-headphones\" target=\"_blank\" rel=\"noopener\">HoloSport price snapshot</a>)"
+      ],
+      "sales": "3,000+ sold <span class=\"hedge\">(Taobao listing)</span>",
+      "source": {
+        "label": "SollaWave on HoloSport",
+        "url": "https://holosport.ai/products/sollawave-smart-swim-goggles-with-swimming-headphones"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/holosport-sollawave-voice-stats.webp",
+          "alt": "SollaWave goggles in use with an earbud and an example of spoken lap, distance and pace updates",
+          "pos": "50% 92%"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/holosport-sollawave-underwater-music.webp",
+          "alt": "An underwater swimmer wearing SollaWave goggles with the built-in waterproof earbuds and a music playback graphic",
+          "pos": "50% 90%"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/holosport-sollawave-all-in-one.webp",
+          "alt": "SollaWave listing graphic showing the goggles and integrated features"
+        }
+      ]
+    },
+    {
+      "id": "holosport-holoswim-3-pro-ar-swim-goggles",
+      "category": "consumer-tech",
+      "trend": "smart-swim-goggles",
+      "brand": "HoloSport 光粒",
+      "name": "HoloSwim 3 Pro AR Swim Goggles",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Live stats in the lens</mark></strong> — check distance and pace mid-swim",
+        "<strong>Open-water navigation</strong> — built-in GPS and compass for route guidance",
+        "<strong>Price</strong> — US$229 / pair (Sunset Orange, non-prescription, <a href=\"https://holosport.ai/products/holoswim-3-pro-smart-swim-goggles?variant=50972520677412\" target=\"_blank\" rel=\"noopener\">HoloSport price snapshot</a>)"
+      ],
+      "source": {
+        "label": "HoloSwim 3 Pro on HoloSport",
+        "url": "https://holosport.ai/products/holoswim-3-pro-smart-swim-goggles?variant=50972520677412"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/holoswim-3-pro-ar-display.webp",
+          "alt": "HoloSwim 3 Pro goggles in use with an illustration of the in-lens AR display",
+          "pos": "65% 84%"
+        },
+        {
+          "type": "video",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media/holoswim-3-pro-field-demo.mp4",
+          "poster": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/holoswim-3-pro-in-lens-video-poster.webp"
         }
       ]
     },
