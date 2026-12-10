@@ -151,6 +151,12 @@
       "category": "consumer-tech",
       "name": "Interchangeable Accessories",
       "summary": "Wearable tech that adapts to different outfits and routines through interchangeable necklaces, wristbands, clips, pins and covers."
+    },
+    {
+      "id": "sleep-support-consumer-tech",
+      "category": "consumer-tech",
+      "name": "Sleep Support",
+      "summary": "Connected products that track sleep and adapt the sleep environment, including automatic heating and cooling with independent controls for each sleeper."
     }
   ],
   "products": [
@@ -2449,6 +2455,36 @@
           "type": "image",
           "src": "media-webp/shakespeare-smart-rings-designs.webp",
           "alt": "SHAKESPEARE smart ring designs with sculpted bands, engraved patterns and stone-set styles"
+        }
+      ]
+    },
+    {
+      "id": "dreamok-smart-mattress-cover",
+      "category": "consumer-tech",
+      "trend": "sleep-support-consumer-tech",
+      "brand": "Dreamok (China)",
+      "name": "Smart Mattress Cover",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Upgrade the bed you already own</mark></strong> — a smart cover adds connected functionality without replacing the mattress",
+        "<strong>Sleep tracking + automatic heating and cooling</strong> — adjusts temperature throughout the night, with independent control for each side of the bed",
+        "<strong>Launch price</strong> — RMB8,999 (reported launch pricing)"
+      ],
+      "sales": "RMB1M+ first-day sales <span class=\"hedge\">(reported)</span> · 300+ sold on Taobao · 1,000+ on JD <span class=\"hedge\">(listing claims)</span>",
+      "media": [
+        {
+          "type": "image",
+          "src": "media-webp/dreamok-smart-mattress-cover-system.webp",
+          "alt": "Dreamok smart mattress cover system layered over an existing mattress"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/dreamok-smart-mattress-cover-dual-zone.webp",
+          "alt": "Dreamok independent left and right sleep temperature zones illustrated at 27 and 24 degrees Celsius"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/dreamok-smart-mattress-cover-tracking.webp",
+          "alt": "Dreamok app sleep tracking dashboard and overnight sleep metrics"
         }
       ]
     }
