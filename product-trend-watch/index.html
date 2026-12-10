@@ -339,6 +339,7 @@ function cardHTML(p) {
       <span class="brand">${p.brand}</span>
       <div class="name">${p.name}</div>
       <ul class="feats">${p.features.map(f => `<li>${f}</li>`).join("")}</ul>
+      ${p.price ? `<div class="src"><strong>Price:</strong> ${p.price}</div>` : ""}
       ${p.sales ? `<div class="sales">📈 ${p.sales}</div>` : ""}
       ${p.source ? `<div class="src">Source: ${p.source.url ? `<a href="${p.source.url}" target="_blank" rel="noopener">${p.source.label}</a>` : p.source.label}</div>` : ""}
     </div>

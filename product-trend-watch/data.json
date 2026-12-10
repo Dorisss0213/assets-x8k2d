@@ -169,6 +169,12 @@
       "category": "home-textile",
       "name": "Toyfication",
       "summary": "Home textiles that feel like toys — character IP, plush forms and playful cushion-to-blanket reveals combine everyday function with collectible appeal."
+    },
+    {
+      "id": "electrical-stimulation-wearables",
+      "category": "consumer-tech",
+      "name": "Electrical Stimulation Wearables",
+      "summary": "Wrist-worn devices marketed for targeted electrical stimulation to address everyday needs such as travel-related nausea, fatigue and focus, beyond health tracking."
     }
   ],
   "products": [
@@ -2903,6 +2909,70 @@
           "type": "video",
           "src": "media/tbh-character-home-textiles-case-3.mp4",
           "poster": "media-webp/tbh-character-home-textiles-case-3-poster.webp"
+        }
+      ]
+    },
+    {
+      "id": "emeterm-anti-nausea-wristband",
+      "category": "consumer-tech",
+      "trend": "electrical-stimulation-wearables",
+      "brand": "EmeTerm 舒乐定",
+      "name": "Anti-Nausea Wristband",
+      "features": [
+        "<strong>Electrical stimulation at the wrist</strong> — pulses stimulate the median nerve, with travel-related nausea relief as the intended use.",
+        "<strong>Drug-free travel positioning</strong> — a reusable wristband for car, boat and plane journeys, offering a wearable alternative to taking anti-nausea medication.",
+        "<strong>Established market presence</strong> — brand materials highlight US FSA/HSA eligibility, CCTV coverage and appearances at the China International Import Expo."
+      ],
+      "price": "CN¥799",
+      "sales": "5,000+ sold on Tmall <span class=\"hedge\">(listing snapshot)</span> · 1M+ units sold globally and three consecutive years at No.1 in Tmall’s pulse-based anti-vomiting category <span class=\"hedge\">(brand-reported; ranking material cites Oct 2022–Jul 2026 data)</span>",
+      "source": {
+        "label": "EmeTerm brand materials and supplied Tmall listing"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/emeterm-anti-nausea-wristband-hero.webp",
+          "alt": "EmeTerm anti-nausea wristband and brand-promoted travel uses"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/emeterm-anti-nausea-wristband-comparison.webp",
+          "alt": "Brand comparison of electrical stimulation, medication and pressure wristbands"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/emeterm-anti-nausea-brand-sales.webp",
+          "alt": "EmeTerm brand material citing global sales, Tmall category ranking, FSA/HSA eligibility, CCTV coverage and CIIE appearances"
+        }
+      ]
+    },
+    {
+      "id": "emeterm-ecoffee-wristband",
+      "category": "consumer-tech",
+      "trend": "electrical-stimulation-wearables",
+      "brand": "EmeTerm 舒乐定",
+      "name": "eCoffee — Electronic Coffee Wristband",
+      "features": [
+        "<strong>Caffeine-free energy positioning</strong> — marketed to support alertness and focus and help with fatigue through electrical stimulation at the wrist.",
+        "<strong>Adjustable stimulation for everyday routines</strong> — adjustable intensity, with work, study and exercise presented as key use occasions.",
+        "<strong>A familiar name for unfamiliar technology</strong> — “electronic coffee” translates nerve-stimulation technology into an easy-to-understand daily benefit."
+      ],
+      "price": "CN¥899",
+      "sales": "800+ sold on Tmall · 2,000+ cart additions <span class=\"hedge\">(supplied listing snapshot)</span>",
+      "source": {
+        "label": "eCoffee official product page; benefits are brand claims",
+        "url": "https://www.emeterm.com/products/ecoffee"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/emeterm-ecoffee-wristband-hero.webp",
+          "alt": "EmeTerm eCoffee electronic coffee wristband with exercise positioning"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/emeterm-ecoffee-wristband-comparison.webp",
+          "alt": "Brand comparison presenting adjustable stimulation and claims relating to fatigue, stress and HRV"
         }
       ]
     }

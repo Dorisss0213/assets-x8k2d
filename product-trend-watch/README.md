@@ -26,6 +26,7 @@
      }
      ```
    - 加新 category / trend：改 `data.json` 的 `categories` / `trends` 数组（id 全局唯一，同名趋势在不同品类下用不同 id，如 `disruptive-format` vs `disruptive-format-snacking`）
+   - `price` is optional: use it for a separate displayed price (for example, `CN¥799`), keeping `features` to three highlights.
 2. **图片/视频**：压缩成 webp（图片 ≤1000px 宽）和 ≤5MB 的 mp4，放进 `product-trend-watch/media-webp/`（图）和 `media/`（视频），提交推送；`data.json` 里用 CDN 链接：
    `https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/文件名.webp`
 3. **本地预览**：`python -m http.server 8899`，浏览器开 `http://127.0.0.1:8899/index.html`
