@@ -2487,6 +2487,31 @@
           "alt": "Dreamok app sleep tracking dashboard and overnight sleep metrics"
         }
       ]
+    },
+    {
+      "id": "brainco-easleep-ces-sleep-mask",
+      "category": "consumer-tech",
+      "trend": "sleep-support-consumer-tech",
+      "brand": "BrainCo Easleep (China)",
+      "name": "CES Smart Sleep Mask",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">CES built into a sleep mask</mark></strong> — low-level electrical stimulation marketed to promote relaxation and support sleep (brand claims)",
+        "<strong>Positive review signals, unverified</strong> — shopping-platform reviewers report feeling calmer and improved sleep over time; authenticity and paid-review status are unknown",
+        "<strong>Discounted price</strong> — around RMB2,000 (~US$300, reported); supplied JD screenshot shows RMB1,949 after subsidies"
+      ],
+      "sales": "40,000+ units sold <span class=\"hedge\">(JD listing claim)</span>",
+      "media": [
+        {
+          "type": "image",
+          "src": "media-webp/brainco-easleep-mask-lifestyle.webp",
+          "alt": "BrainCo Easleep sleep mask worn in bed"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/brainco-easleep-mask-jd-listing.webp",
+          "alt": "BrainCo Easleep JD listing showing a subsidized RMB1,949 price and 40,000+ units sold"
+        }
+      ]
     }
   ]
 }
