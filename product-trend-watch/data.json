@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "categories": [
     {
       "id": "supplement",
@@ -145,6 +145,12 @@
       "category": "consumer-tech",
       "name": "Jewellery-Led Wearables",
       "summary": "Gem-set rings bring seasonal jewellery drops to wearables. One app keeps sleep and mood history together as users switch styles."
+    },
+    {
+      "id": "interchangeable-accessories",
+      "category": "consumer-tech",
+      "name": "Interchangeable Accessories",
+      "summary": "Wearable tech that adapts to different outfits and routines through interchangeable necklaces, wristbands, clips, pins and covers."
     }
   ],
   "products": [
@@ -2398,6 +2404,26 @@
           "type": "image",
           "src": "media-webp/riingvo-tmall-listings.webp",
           "alt": "Tmall listing screenshot with CN¥489 and 500+ paid buyers for Starburst, and CN¥539 and 400+ for Cloud Christmas"
+        }
+      ]
+    },
+    {
+      "id": "plaud-notepin-interchangeable-accessories",
+      "category": "consumer-tech",
+      "trend": "interchangeable-accessories",
+      "brand": "PLAUD",
+      "name": "NotePin — Wearable AI Note-Taker",
+      "features": [
+        "<strong>AI notes on the go</strong> — records conversations, transcribes them and generates summaries and action points",
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">One device, four ways to wear it</mark></strong> — necklace, wristband, clip or magnetic pin, with interchangeable accessories to suit different outfits",
+        "<strong>Business-outfit opportunity</strong> — more refined covers and interchangeable accessories could help wearable tech fit naturally with professional wardrobes"
+      ],
+      "sales": "2M+ professional users · US$100M annual recurring subscription revenue <span class=\"hedge\">(PLAUD-reported, across its product range; not NotePin-only)</span>",
+      "media": [
+        {
+          "type": "image",
+          "src": "media-webp/plaud-notepin-wearing-options.webp",
+          "alt": "PLAUD NotePin worn as a wristband, necklace, clip and magnetic pin"
         }
       ]
     }
