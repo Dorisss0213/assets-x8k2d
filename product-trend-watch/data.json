@@ -157,6 +157,12 @@
       "category": "consumer-tech",
       "name": "Sleep Support",
       "summary": "Connected products that track sleep and adapt the sleep environment, including automatic heating and cooling with independent controls for each sleeper."
+    },
+    {
+      "id": "toyfication-home-textile",
+      "category": "home-textile",
+      "name": "Toyfication",
+      "summary": "Home textiles that feel like toys — character IP, plush forms and playful cushion-to-blanket reveals combine everyday function with collectible appeal."
     }
   ],
   "products": [
@@ -2647,6 +2653,39 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/urban-forest-pony-neck-pillow.webp",
           "alt": "URBAN FOREST pony neck pillow character case with a hanging loop"
+        }
+      ]
+    },
+    {
+      "id": "tbh-character-ip-home-textiles",
+      "category": "home-textile",
+      "trend": "toyfication-home-textile",
+      "brand": "tbh / The Beast (China)",
+      "name": "Character Plush Cushions & Hidden Blankets",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Plush cushion, blanket inside</mark></strong> — a cuddly character cushion stores a blanket that can be pulled out for use",
+        "<strong>Toys meet home textiles</strong> — character IP and plush toy-like shapes turn practical soft furnishings into playful home companions",
+        "<strong>A collaboration playbook</strong> — tbh is The Beast's homeware brand; its character-led products offer a reference for bringing ZURU designs and IP into home textile accessories"
+      ],
+      "sales": "RMB42M Tmall sales on the opening day of the 2026 Double 11 festival <span class=\"hedge\">(The Beast brand-level figure, reported; not sales of these featured products)</span>",
+      "source": {
+        "label": "User-supplied Douyin video examples"
+      },
+      "media": [
+        {
+          "type": "video",
+          "src": "media/tbh-character-home-textiles-panda.mp4",
+          "poster": "media-webp/tbh-character-home-textiles-panda-poster.webp"
+        },
+        {
+          "type": "video",
+          "src": "media/tbh-character-home-textiles-case-2.mp4",
+          "poster": "media-webp/tbh-character-home-textiles-case-2-poster.webp"
+        },
+        {
+          "type": "video",
+          "src": "media/tbh-character-home-textiles-case-3.mp4",
+          "poster": "media-webp/tbh-character-home-textiles-case-3-poster.webp"
         }
       ]
     }
