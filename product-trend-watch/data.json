@@ -144,7 +144,7 @@
       "id": "jewellery-led-wearables",
       "category": "consumer-tech",
       "name": "Jewellery-Led Wearables",
-      "summary": "Gem-set rings bring seasonal jewellery drops to wearables. One app keeps sleep and mood history together as users switch styles."
+      "summary": "Connected devices designed as jewellery first — sculpted rings, gem-set finishes and modular necklaces or bracelets, with collectible styles and accessories that suit different outfits."
     },
     {
       "id": "interchangeable-accessories",
@@ -2510,6 +2510,39 @@
           "type": "image",
           "src": "media-webp/brainco-easleep-mask-jd-listing.webp",
           "alt": "BrainCo Easleep JD listing showing a subsidized RMB1,949 price and 40,000+ units sold"
+        }
+      ]
+    },
+    {
+      "id": "nirva-modular-ai-jewellery",
+      "category": "consumer-tech",
+      "trend": "jewellery-led-wearables",
+      "brand": "NIRVA (US-based)",
+      "name": "Modular AI Jewellery",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">One smart module, collectible chains</mark></strong> — a slim metal core blends into interchangeable pearl or metal chains; wear it as a necklace or bracelet to match different outfits",
+        "<strong>AI journaling for self-awareness</strong> — positioned to listen to the wearer's speech, create daily journals, identify mood and relationship patterns, and offer personalized app reflections",
+        "<strong>Pop Mart-style accessory roadmap</strong> — reported plans for monthly new designs and quarterly brand or designer collaborations inspire ZURU collectible accessories and IP. Website currently collecting preorder-update sign-ups; cadence is a reported plan, not an established release record."
+      ],
+      "source": {
+        "label": "US$33M total funding — GeekPark, 23 Oct 2026",
+        "url": "https://about.geekpark.net/nirva-raises-33-million-for-ai-jewelry-ceo-wei-lyu-on-where-the-first-ai-native-device-should-star/"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "media-webp/nirva-ai-jewellery-bracelets.webp",
+          "alt": "NIRVA metal modules worn on interchangeable metal and cord bracelets"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/nirva-ai-jewellery-pearl-necklace.webp",
+          "alt": "NIRVA slim metal module integrated into a pearl necklace"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/nirva-ai-jewellery-modules.webp",
+          "alt": "NIRVA slim metal modules in four polished and textured finishes"
         }
       ]
     }
