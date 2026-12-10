@@ -2426,6 +2426,31 @@
           "alt": "PLAUD NotePin worn as a wristband, necklace, clip and magnetic pin"
         }
       ]
+    },
+    {
+      "id": "shakespeare-jewellery-smart-rings",
+      "category": "consumer-tech",
+      "trend": "jewellery-led-wearables",
+      "brand": "SHAKESPEARE (China)",
+      "name": "Jewellery-First Smart Rings",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Jewellery-first design</mark></strong> — sculpted bands, intricate patterns and lab-grown diamonds; RMB1,699–4,999 depending on materials and stones (reported Taobao pricing)",
+        "<strong>Smart functionality inside a statement ring</strong> — marketed with sleep, heart rate, stress and menstrual cycle tracking",
+        "<strong>ZURU opportunity</strong> — combine smart functionality with distinctive jewellery designs and potential IP collaborations; seen at INNO100 and Zpilot in Shenzhen, with offline sales unknown"
+      ],
+      "sales": "500+ sold on its best-selling Taobao listing <span class=\"hedge\">(reported listing claim; not total brand sales)</span>",
+      "media": [
+        {
+          "type": "image",
+          "src": "media-webp/shakespeare-smart-rings-lifestyle.webp",
+          "alt": "SHAKESPEARE sculpted smart rings worn as jewellery in gold and silver finishes"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/shakespeare-smart-rings-designs.webp",
+          "alt": "SHAKESPEARE smart ring designs with sculpted bands, engraved patterns and stone-set styles"
+        }
+      ]
     }
   ]
 }
