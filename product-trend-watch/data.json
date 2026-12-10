@@ -2375,6 +2375,36 @@
       ]
     },
     {
+      "id": "lumia-2-smart-earrings",
+      "category": "consumer-tech",
+      "trend": "jewellery-led-wearables",
+      "brand": "LUMIA (US)",
+      "name": "Lumia 2 — Smart Earrings",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Health tracking as jewellery</mark></strong> — smart earrings combine jewellery design with sleep, recovery and menstrual cycle tracking (brand positioning)",
+        "<strong>Blood-flow tracking as the differentiator</strong> — the brand claims a metric other wearables do not track, positioned to help users understand changes in energy and fatigue",
+        "<strong>Gym-friendly ear-worn format</strong> — keeps fingers clear during workouts (brand comparison). Supplied chart lists US$249 plus membership from US$9.99/month; limited market availability reported."
+      ],
+      "sales": "US$2M+ pledged by 6,100+ backers <span class=\"hedge\">(Kickstarter, reported campaign figures; not retail sales)</span>",
+      "media": [
+        {
+          "type": "image",
+          "src": "media-webp/lumia-2-smart-earrings-hero.webp",
+          "alt": "Lumia smart earrings worn as jewellery, showing the sensor tucked behind the earring"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/lumia-2-blood-flow-tracking.webp",
+          "alt": "Lumia brand material illustrating blood-flow tracking and energy insights"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/lumia-2-brand-comparison.webp",
+          "alt": "Lumia brand comparison chart with wellness features, gym-friendly positioning, US$249 base price and membership from US$9.99 per month"
+        }
+      ]
+    },
+    {
       "id": "riingvo-ai-emotion-smart-ring",
       "category": "consumer-tech",
       "trend": "jewellery-led-wearables",
