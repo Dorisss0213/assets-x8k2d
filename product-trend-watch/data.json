@@ -2545,6 +2545,40 @@
           "alt": "NIRVA slim metal modules in four polished and textured finishes"
         }
       ]
+    },
+    {
+      "id": "momax-1-sense-soul-smart-ring",
+      "category": "consumer-tech",
+      "trend": "interchangeable-accessories",
+      "brand": "MOMAX (Hong Kong)",
+      "name": "1-Sense Soul — Smart Ring with Swappable Covers",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Swappable silicone covers</mark></strong> — change the ring's look with playful protective sleeves, creating room for ZURU designs and IP collaborations",
+        "<strong>Everyday wellness tracking</strong> — marketed for sleep, stress and menstrual cycle tracking; <a href=\"https://momaxsense.com/blogs/news/onesense-soul-your-invisible-wellness-companion\" target=\"_blank\" rel=\"noopener\">no additional paid app subscription</a> (brand-stated)",
+        "<strong>Accessible price & retail</strong> — US$99.99 on the official global site; also reported at Hong Kong retailers including Fortress"
+      ],
+      "sales": "JPY13,249,720 raised from 1,088 backers <span class=\"hedge\">(Japan GREEN FUNDING campaign; approximately US$82,000 as reported, not overall sales)</span>",
+      "source": {
+        "label": "Japanese campaign results",
+        "url": "https://greenfunding.jp/mospace/projects/9056/activities/41273"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "media-webp/momax-1-sense-soul-collaboration.webp",
+          "alt": "MOMAX smart ring with a playful patterned silicone cover in a Chill Cycle Club collaboration"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/momax-1-sense-soul-ring.webp",
+          "alt": "MOMAX 1-Sense Soul smart ring in a warm metallic finish"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/momax-1-sense-soul-silicone-cover.webp",
+          "alt": "MOMAX product-page image showing a purple silicone ring protector worn on the finger"
+        }
+      ]
     }
   ]
 }
