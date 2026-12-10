@@ -2242,15 +2242,15 @@
       },
       "media": [
         {
-          "type": "video",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media/ranvoo-spa5-bubble-demo.mp4",
-          "poster": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/ranvoo-spa5-bubble-video-poster.webp"
-        },
-        {
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/ranvoo-spa5-airflow-cutaway.webp",
           "alt": "RANVOO diagram showing the air pump, hollow brush head and bubble stream",
           "pos": "50% 5%"
+        },
+        {
+          "type": "video",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media/ranvoo-spa5-bubble-demo.mp4",
+          "poster": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/ranvoo-spa5-bubble-video-poster.webp"
         },
         {
           "type": "image",
