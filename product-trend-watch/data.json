@@ -66,7 +66,7 @@
       "id": "disruptive-format",
       "category": "oral-care",
       "name": "New Formats in Oral Care",
-      "summary": "Bubbling candies, chewable and foaming mouthwash, hands-free floss, and IP-collaboration gel toothpaste."
+      "summary": "Bubbling candies, chewable and foaming mouthwash, hands-free floss, bubble-jet toothbrushes and IP-collaboration gel toothpaste."
     },
     {
       "id": "oral-beautification",
@@ -2213,6 +2213,54 @@
       ]
     },
     {
+      "id": "ranvoo-airjet-x5-bubble-toothbrush",
+      "category": "oral-care",
+      "trend": "disruptive-format",
+      "brand": "RANVOO 锐舞",
+      "name": "AirJet X5 Bubble Toothbrush (SPA5)",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Brushing + bubble jets in one pass</mark></strong> — bristles clean tooth surfaces while the head directs microbubbles between teeth to help loosen trapped food",
+        "<strong>Tank-free design</strong> — airflow mixes with liquid and toothpaste around the brush head, with no reservoir to fill",
+        "<strong>Price</strong> — from CN¥739 / brush with coupon (event price from CN¥1,039, Douyin flagship screenshot)"
+      ],
+      "sales": "8,000+ sold <span class=\"hedge\">(Douyin flagship listing screenshot)</span>",
+      "source": {
+        "label": "RANVOO official SPA5 product page",
+        "url": "https://cn.ranvoo.com/qpddys/"
+      },
+      "media": [
+        {
+          "type": "video",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media/ranvoo-spa5-bubble-demo.mp4",
+          "poster": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/ranvoo-spa5-bubble-video-poster.webp"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/ranvoo-spa5-airflow-cutaway.webp",
+          "alt": "RANVOO diagram showing the air pump, hollow brush head and bubble stream",
+          "pos": "50% 5%"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/ranvoo-spa5-bubble-nozzle.webp",
+          "alt": "Brand illustration of the bubble outlet and bristles directed between teeth",
+          "pos": "50% 25%"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/ranvoo-spa5-gumline-illustration.webp",
+          "alt": "Brand illustration showing the brush and bubbles around the gumline",
+          "pos": "50% 55%"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/ranvoo-spa5-douyin-listing.webp",
+          "alt": "Douyin flagship screenshot showing from CN¥739 after coupons and 8,000+ sold",
+          "pos": "50% 70%"
+        }
+      ]
+    },
+    {
       "id": "keep-electrolyte-effervescent-tablets",
       "category": "supplement",
       "trend": "disruptive-format-supplement",
@@ -2615,8 +2663,8 @@
       "brand": "Serta 舒达",
       "name": "Xunfeng Smart Sleep-Tracking Pillow",
       "features": [
-        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Sleep tracking built into the pillow</mark></strong> — a thin, flexible sensor detects tiny vibrations from heartbeat, breathing and movement",
-        "<strong>Plug-in setup</strong> — connect to power before use for a sleep score and overnight report (supplied product notes)",
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Sleep tracking built into the pillow</mark></strong> — a thin, flexible piezoelectric film detects tiny vibrations from heartbeat, breathing and movement",
+        "<strong>Keep plugged in overnight</strong> — continuous power for the sensor and Wi-Fi, with a sleep score and overnight report",
         "<strong>Price</strong> — CN¥623 / pillow (10 cm gift box, <a href=\"https://www.smzdm.com/p/185420650/\" target=\"_blank\" rel=\"noopener\">JD price snapshot</a>)"
       ],
       "source": {
@@ -2626,13 +2674,24 @@
       "media": [
         {
           "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/serta-xunfeng-smart-pillow-hero.webp",
-          "alt": "Serta Xunfeng blue smart pillow in use beside its sleep-tracking report"
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/serta-xunfeng-sleeper-and-report.webp",
+          "alt": "Serta Xunfeng smart pillow in use with heartbeat, breathing and overnight sleep-score previews",
+          "pos": "75% 50%"
         },
         {
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/serta-xunfeng-smart-pillow-report.webp",
           "alt": "Serta Xunfeng listing showing heart rate, breathing, movement and the sleep-score display"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/serta-xunfeng-sensor-and-power-faq.webp",
+          "alt": "Serta FAQ showing the flexible piezoelectric film and the need for continuous plug-in power"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/serta-xunfeng-smart-pillow-hero.webp",
+          "alt": "Serta Xunfeng blue smart pillow in use beside its sleep-tracking report"
         }
       ]
     },
