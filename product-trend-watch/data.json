@@ -96,7 +96,7 @@
       "id": "sleep-aid",
       "category": "home-textile",
       "name": "Bedding & Sleep Accessories",
-      "summary": "Supportive pillows and waist belts, stay-put sheets, temperature-regulating quilts, weighted and steam eye masks, sleep hoods, and character earplugs with carry cases."
+      "summary": "Supportive pillows and waist belts, stay-put sheets, temperature-regulating quilts, weighted and steam eye masks, sleep hoods, character earplugs with carry cases, and inflatable travel neck pillows with character pumps and storage cases."
     },
     {
       "id": "disruptive-format-snacking",
@@ -2607,6 +2607,46 @@
           "type": "image",
           "src": "media-webp/momax-1-sense-soul-silicone-cover.webp",
           "alt": "MOMAX product-page image showing a purple silicone ring protector worn on the finger"
+        }
+      ]
+    },
+    {
+      "id": "urban-forest-mole-inflatable-neck-pillow",
+      "category": "home-textile",
+      "trend": "sleep-aid",
+      "brand": "URBAN FOREST",
+      "name": "Mole Inflatable Neck Pillow",
+      "features": [
+        "<strong>Pump, storage case and bag charm in one</strong> — squeeze the mole to inflate the neck pillow, pack it back inside after use, then clip the character case onto a bag",
+        "<strong>Different characters, same practical idea</strong> — mole and pony versions turn a travel essential into a playful accessory",
+        "<strong>IP opportunity for Labs</strong> — explore characters such as Fugglers as functional travel accessories with an integrated pump and storage case"
+      ],
+      "sales": "2,000+ units sold <span class=\"hedge\">(Tmall listing claim)</span>",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/urban-forest-mole-neck-pillow-lifestyle.webp",
+          "alt": "URBAN FOREST inflatable neck pillow in use, with its mole character pump and storage case"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/urban-forest-mole-neck-pillow-storage.webp",
+          "alt": "The mole character case opens to store the deflated neck pillow"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/urban-forest-mole-neck-pillow-pump.webp",
+          "alt": "Squeezing the mole character pump inflates the neck pillow through its valve"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/urban-forest-mole-neck-pillow-bag-charms.webp",
+          "alt": "Colourful URBAN FOREST character cases carried as backpack charms"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/urban-forest-pony-neck-pillow.webp",
+          "alt": "URBAN FOREST pony neck pillow character case with a hanging loop"
         }
       ]
     }
