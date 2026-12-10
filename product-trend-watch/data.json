@@ -2913,6 +2913,30 @@
       ]
     },
     {
+      "id": "omi-necklace-ai-note-taker",
+      "category": "consumer-tech",
+      "trend": "interchangeable-accessories",
+      "brand": "OMI (US)",
+      "name": "OMI — Necklace AI Note-Taker",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Hands-free note-taking</mark></strong> — records conversations and turns them into transcripts, summaries and to-dos",
+        "<strong>Searchable memory</strong> — ask about past conversations and send action points to task apps",
+        "<strong>Price</strong> — US$129; 300 free cloud minutes/month. Optional Pro: US$29.99/month (<a href=\"https://www.omi.me/\" target=\"_blank\" rel=\"noopener\">official site</a>)"
+      ],
+      "sales": "<strong>25,000 devices sold</strong> <span class=\"hedge\">(co-founder/COO Aarav Garg, public disclosure)</span>",
+      "source": {
+        "label": "Device sales — co-founder profile",
+        "url": "https://intro.co/aaravgarg"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "media-webp/omi-necklace-ai-note-taker.webp",
+          "alt": "OMI silver necklace AI note-taker in a white silicone cover"
+        }
+      ]
+    },
+    {
       "id": "emeterm-anti-nausea-wristband",
       "category": "consumer-tech",
       "trend": "electrical-stimulation-wearables",
@@ -2973,30 +2997,6 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/emeterm-ecoffee-wristband-comparison.webp",
           "alt": "Brand comparison presenting adjustable stimulation and claims relating to fatigue, stress and HRV"
-        }
-      ]
-    },
-    {
-      "id": "omi-necklace-ai-note-taker",
-      "category": "consumer-tech",
-      "trend": "interchangeable-accessories",
-      "brand": "OMI (US)",
-      "name": "OMI — Necklace AI Note-Taker",
-      "features": [
-        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Hands-free note-taking</mark></strong> — records conversations and turns them into transcripts, summaries and to-dos",
-        "<strong>Searchable memory</strong> — ask about past conversations and send action points to task apps",
-        "<strong>Price</strong> — US$129; 300 free cloud minutes/month. Optional Pro: US$29.99/month (<a href=\"https://www.omi.me/\" target=\"_blank\" rel=\"noopener\">official site</a>)"
-      ],
-      "sales": "<strong>25,000 devices sold</strong> <span class=\"hedge\">(co-founder/COO Aarav Garg, public disclosure)</span>",
-      "source": {
-        "label": "Device sales — co-founder profile",
-        "url": "https://intro.co/aaravgarg"
-      },
-      "media": [
-        {
-          "type": "image",
-          "src": "media-webp/omi-necklace-ai-note-taker.webp",
-          "alt": "OMI silver necklace AI note-taker in a white silicone cover"
         }
       ]
     }
