@@ -3164,9 +3164,9 @@
       "brand": "Love Wellness",
       "name": "SLEEP Quick Melt Strips",
       "features": [
-        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Melts on the tongue, no water needed</mark></strong> — 5 mg melatonin with chamomile and lavender; 81% of surveyed users said it worked within an hour (brand study, 22 women, self-reported)",
-        "<strong>Built to replace gummies and capsules</strong> — thin pullulan film, sugar-free, vegan, dye-free and third-party tested; the format now spans seven benefit SKUs, Sleep to Hair, Skin &amp; Nails",
-        "<strong>Price</strong> — US$12.99 per 15-strip 1-pack (Ulta and lovewellness.co); 2×15 strips US$16.89, list US$25.98 with Subscribe &amp; Save 35% off, about US$0.56–0.86 a night"
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Melts on the tongue, no water needed</mark></strong> — 5 mg melatonin with chamomile and lavender; 81% said it worked within an hour <span class=\"hedge\">(brand study, 22 women)</span>",
+        "<strong>Built to replace gummies and capsules</strong> — thin pullulan film, sugar-free, vegan and third-party tested; now spans seven benefit SKUs, Sleep to Hair, Skin &amp; Nails",
+        "<strong>Price</strong> — US$12.99 / 15-strip pack (Ulta and lovewellness.co); 2-pack US$16.89, list US$25.98, Subscribe &amp; Save 35% off"
       ],
       "sales": "<strong>4.4/5 from ~36 reviews</strong> at Ulta <span class=\"hedge\">(listing)</span> · 3.9/5 from 56 ratings and 50+ bought in past week on Amazon <span class=\"hedge\">(ASIN listing)</span> · No.558 in Herbal &amp; Nutritional Sleep Supplements <span class=\"hedge\">(Amazon rank)</span>",
       "source": {
