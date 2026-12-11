@@ -66,7 +66,7 @@
       "id": "disruptive-format",
       "category": "oral-care",
       "name": "New Formats in Oral Care",
-      "summary": "Bubbling candies, burst liquid capsules, chewable and foaming mouthwash, hands-free floss, bubble-jet toothbrushes and IP-collaboration gel toothpaste."
+      "summary": "Bubbling candies, burst liquid capsules, chewable and foaming mouthwash, hands-free floss, bubble-jet toothbrushes, IP-collaboration gel toothpaste and auto-restringing flossers that refill from a replaceable capsule."
     },
     {
       "id": "oral-beautification",
@@ -3193,6 +3193,40 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/love-wellness-sleep-strips-ingredients.webp",
           "alt": "Cutaway of the dissolvable strip layers, with chamomile, lavender and melatonin 5 mg called out"
+        }
+      ]
+    },
+    {
+      "id": "qicobay-upflosser-c1s",
+      "category": "oral-care",
+      "trend": "disruptive-format",
+      "brand": "QicoBay",
+      "name": "UpFlosser C1S — Auto-Restringing Flosser with Refill Capsules",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A flosser that restrings itself</mark></strong> — press the button and fresh floss feeds out of a replaceable capsule, then reels back in, so one 90-use capsule replaces some 90 floss picks",
+        "<strong>Colour and flavour come as a set</strong> — the C1S runs in nine colours, and the limited Rainbow Collection gift box pairs seven of them with seven natural flavours (out of stock, open for back-order)",
+        "<strong>Price</strong> — US$29.00 per flosser with one capsule and a case, up to US$199.00 for the seven-piece Rainbow Collection; refills US$15.00 for three or US$28.00 for six"
+      ],
+      "sales": "3.8/5 from 190 ratings and 50+ bought in past month on Amazon US <span class=\"hedge\">(ASIN B0DCZNV3DD, #430 in Dental Floss)</span> · the 2023 Kickstarter for the original C1 raised US$52,665 from 860 backers",
+      "source": {
+        "label": "QicoBay official product page and Amazon US listing",
+        "url": "https://qicobay.com/products/qicobay-c1s-flosser"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/qicobay-c1s-flosser-inuse.webp",
+          "alt": "A person holding the QicoBay C1S flosser mid-use, with the floss extended from the body and the capsule window visible"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/qicobay-c1s-rainbow-collection.webp",
+          "alt": "The C1S Rainbow Collection gift box open to show seven flossers in purple, blue, green, cyan, sand yellow, orange and lava red, with the printed slogan 'Every Smile Deserves a Rainbow'"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/qicobay-c1s-flosser-lava-red.webp",
+          "alt": "The QicoBay C1S flosser in Lava Red on a white background, showing the capsule window and the round metal push button"
         }
       ]
     }
