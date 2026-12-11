@@ -2840,6 +2840,48 @@
       ]
     },
     {
+      "id": "weslamic-itasbih",
+      "category": "consumer-tech",
+      "trend": "jewellery-led-wearables",
+      "brand": "WESLAMIC",
+      "name": "iTasbih — Smart Dhikr Ring Line",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Smart tasbih turned into jewellery</mark></strong> — a ring that counts dhikr silently on tap and pairs with the WESLAMIC App for daily and weekly records, prayer-time reminders and habit tracking; the brand positions the line as \"Smart Tasbih Jewelry\" rather than a screen-first gadget",
+        "<strong>Prayer reminders plus milestones</strong> — the app calculates Fajr, Dhuhr, Asr, Maghrib and Isha from the user location and sends five daily vibration reminders, while the ring itself vibrates at the traditional 33 / 66 / 99 dhikr milestones, every 100 counts, a custom target, or stays silent; counts run up to 9,999",
+        "<strong>iTasbih Life adds vitals tracking</strong> — the 3.5-generation Life model (US$129) tracks heart rate, sleep cycles, heart-rate variability and SpO2, and adds step, distance and pace counting alongside the dhikr counter, in an aluminium frame that ships with a charging case",
+        "<strong>Four SKUs across one design language</strong> — Peace 1 at US$69, Peace 1 DIY at US$109 with a stone-setting kit, Burgundy at US$89 in a velvet-pouch gift box, and Life at US$129; the Peace 1 ring weighs around 3 g in an aluminium frame, is IP68 dust- and water-resistant, and runs up to 7 days on roughly 40 minutes of magnetic charging",
+        "<strong>Commercial terms</strong> — 33-day risk-free returns, 1-year (365-day) warranty, 7-day dispatch, and a 999-day quality guarantee as stated on the brand site; the app supports ten languages and both iOS and Android over Bluetooth LE"
+      ],
+      "sales": "500,000+ orders delivered, 300,000 users and 30+ countries <span class=\"hedge\">(brand-stated cumulative figures on weslamic.com, checked 2026-12-11; not independently audited or time-bounded)</span>",
+      "source": {
+        "label": "WESLAMIC official site",
+        "url": "https://www.weslamic.com/"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/weslamic-itasbih-life-giftbox.webp",
+          "alt": "WESLAMIC iTasbih Life gift box beside the ring and charging case, presented as a ready-to-give set"
+        },
+        {
+          "type": "video",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media/weslamic-itasbih-peace1.mp4",
+          "poster": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/weslamic-itasbih-peace1-preview.webp",
+          "alt": "iTasbih Peace 1 worn on the hand, showing the dhikr count on the ring display"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/weslamic-itasbih-diy-rings.webp",
+          "alt": "Peace 1 DIY rings in rose gold and black with interchangeable stone settings"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/weslamic-itasbih-burgundy.webp",
+          "alt": "WESLAMIC iTasbih Burgundy ring with its velvet pouch and gift box"
+        }
+      ]
+    },
+    {
       "id": "urban-forest-mole-inflatable-neck-pillow",
       "category": "home-textile",
       "trend": "toyfication-home-textile",
