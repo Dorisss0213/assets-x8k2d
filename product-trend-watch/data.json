@@ -144,7 +144,7 @@
       "id": "jewellery-led-wearables",
       "category": "consumer-tech",
       "name": "Jewellery-Led Wearables",
-      "summary": "Smart rings, gem-style ear clips and modular jewellery designed to work with everyday outfits."
+      "summary": "Smart rings, gem-style ear clips and modular jewellery designed to work with everyday outfits, plus screenless trackers styled with swappable bands and clip-on charms."
     },
     {
       "id": "interchangeable-accessories",
@@ -3069,6 +3069,46 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/oggeguh-chocolate-toothpaste-listing.webp",
           "alt": "Tmall listing for the 80 g chocolate SKU showing the CN¥78 price and the free-gift bundle"
+        }
+      ]
+    },
+    {
+      "id": "whoop-5-charm-bands",
+      "category": "consumer-tech",
+      "trend": "jewellery-led-wearables",
+      "brand": "WHOOP (US)",
+      "name": "WHOOP 5.0 — Screenless Tracker with DIY Charm Bands",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A screenless tracker turned into jewellery</mark></strong> — the WHOOP 5.0 has no display, so bands and charms carry the look: SuperKnit, CoreKnit, CloudKnit, SportFlex and Italian leather",
+        "<strong>A third-party charm economy</strong> — WHOOP sells no charms itself; independent makers clip ceramic and gold-tone charms onto the 24 mm band, from about US$1 on AliExpress to €18 from Claspora",
+        "<strong>Bands priced as the accessory layer</strong> — add-on bands run US$39–129 and slide onto any WHOOP band via the Fast Link slider, so styling rotates without new hardware",
+        "<strong>Price</strong> — US$199–359 a year for One, Peak and Life memberships, each bundling 12 months of subscription with device, charger and band; 14+ day battery, IP68"
+      ],
+      "sales": "2.5M+ members, bookings up 103% year on year in 2025 and a US$1.1B run rate <span class=\"hedge\">(brand-stated figures in WHOOP's Series G announcement, Mar 2026; a separate trade report cites 3M+ members, 58% outside the US, without a stated date)</span>",
+      "source": {
+        "label": "WHOOP official site and Series G announcement",
+        "url": "https://www.whoop.com/"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/whoop-charm-animals.webp",
+          "alt": "Purple WHOOP band with gold clip-on animal charms attached, with more ceramic charms held in the palm"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/whoop-superknit-rose.webp",
+          "alt": "Official WHOOP rose SuperKnit band with the Fast Link slider and the RISE ABOVE debossed tab"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/whoop-band-charm-worn.webp",
+          "alt": "WHOOP bands worn on the wrist with small metallic charms clipped on, in white and blue"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/whoop-charm-tennis.webp",
+          "alt": "A row of WHOOP bands in gold, silver, black and cream, with a close-up of a tennis-ball charm attached"
         }
       ]
     }
