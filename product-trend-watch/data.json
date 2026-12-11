@@ -66,7 +66,7 @@
       "id": "disruptive-format",
       "category": "oral-care",
       "name": "New Formats in Oral Care",
-      "summary": "Bubbling candies, chewable and foaming mouthwash, hands-free floss, bubble-jet toothbrushes and IP-collaboration gel toothpaste."
+      "summary": "Bubbling candies, burst liquid capsules, chewable and foaming mouthwash, hands-free floss, bubble-jet toothbrushes and IP-collaboration gel toothpaste."
     },
     {
       "id": "oral-beautification",
@@ -3109,6 +3109,51 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/whoop-charm-tennis.webp",
           "alt": "A row of WHOOP bands in gold, silver, black and cream, with a close-up of a tennis-ball charm attached"
+        }
+      ]
+    },
+    {
+      "id": "duo-burster-mint-ball",
+      "category": "oral-care",
+      "trend": "disruptive-format",
+      "brand": "Garglin 佳口林 (Dong-A Pharm)",
+      "name": "Duo Burster Mint Ball — 4.7mm Dual-Capsule Breath Freshener",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A 4.7mm liquid capsule that bursts in two stages</mark></strong> — the dual capsule releases cooling mint in the mouth, then again on swallowing, so freshness lands at the pop and after",
+        "<strong>Seamless coating, no shell left behind</strong> — a thin film dissolves with the capsule so no gel casing remains; sugar-free, 10 kcal per 30-capsule case",
+        "<strong>Packaged like an accessory</strong> — the case carries a loop that clips to a bag like a keyring, turning breath care into a self-care item sold through CU, Olive Young and Costco",
+        "<strong>Price</strong> — US$5.40–8.49 per 30-capsule case (Shilla duty-free, Yami US), NZ$35 for the limited double case, and 10 kcal per case"
+      ],
+      "sales": "1M+ units sold within a year of launch; MD's PICK at the 2025 Olive Young Awards; listed through CU, Olive Young and Costco <span class=\"hedge\">(company figures reported by Seoul Economic Daily, May 2026; the 4.7mm dual-capsule format and CU listing reported by Asia Economy, Aug 2025)</span>",
+      "source": {
+        "label": "Dong-A Pharm product page and Seoul Economic Daily",
+        "url": "https://www.dapharm.com/en/brand/product/DUO01"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/duo-burster-miniball-case.webp",
+          "alt": "Transparent blue-tinted Duo Burster case holding teal-and-clear mint balls, with several loose capsules scattered in front on a white background"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/duo-burster-miniball-pack.webp",
+          "alt": "Duo Burster Mint Ball retail box in blue with the transparent case visible, showing the dual capsule diagram and the 30-capsule count"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/duo-burster-miniball-single.webp",
+          "alt": "A single teal-and-clear 4.7mm mint capsule held in steel tweezers against a white background"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/duo-burster-miniball-palm.webp",
+          "alt": "Two teal mint capsules poured from the transparent case into an open palm"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/duo-burster-miniball-keychain.webp",
+          "alt": "The transparent Duo Burster case clipped to a black leather bag with a blue-and-white rope lanyard"
         }
       ]
     }
