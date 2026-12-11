@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "categories": [
     {
       "id": "supplement",
@@ -2997,6 +2997,37 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/emeterm-ecoffee-wristband-comparison.webp",
           "alt": "Brand comparison presenting adjustable stimulation and claims relating to fatigue, stress and HRV"
+        }
+      ]
+    },
+    {
+      "id": "oggeguh-chocolate-toothpaste",
+      "category": "oral-care",
+      "trend": "oral-beautification",
+      "brand": "o.ggeguH",
+      "name": "Chocolate Dentifrice — Cocoa Flavour Pump Toothpaste",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Chocolate you can brush</mark></strong> — a cocoa-flavoured toothpaste that dispenses as a glossy, chocolate-brown gel, taking the chocolate shelf cue from confectionery all the way into the bathroom cabinet",
+        "<strong>Press-pump packaging</strong> — a metered pump head gives one clean pea-sized dose per push, with no tube residue and no mess on the brush",
+        "<strong>Cocoa extract with xylitol</strong> — cocoa extract and xylitol in a fluoride-free base, formulated to gently clean while strengthening and repairing tooth enamel",
+        "<strong>Price</strong> — CN¥78 / 80 g (Taobao listing, 2026-12-11)"
+      ],
+      "sales": "1,000+ sold on Taobao, 119 posts on Xiaohongshu and 100+ on Douyin <span class=\"hedge\">(listing and platform counts, 2026-12-11)</span>",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/oggeguh-chocolate-toothpaste-hero.webp",
+          "alt": "o.ggeguH chocolate toothpaste — cocoa-brown pump bottle with matching Chocolat carton"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/oggeguh-chocolate-toothpaste-texture.webp",
+          "alt": "Chocolate-brown toothpaste gel dispensed from the o.ggeguH pump head"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/oggeguh-chocolate-toothpaste-listing.webp",
+          "alt": "Tmall listing for the 80 g chocolate SKU showing the CN¥78 price and the free-gift bundle"
         }
       ]
     }
