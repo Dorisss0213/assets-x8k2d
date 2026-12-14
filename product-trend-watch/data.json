@@ -180,7 +180,7 @@
       "id": "wearable-health-monitoring",
       "category": "consumer-tech",
       "name": "Wearable Health Monitoring",
-      "summary": "Body-worn monitors that read pulse rate and oxygen level around the clock — soft infant socks and bands paired with a bedside base station that turns readings into colour-coded alerts."
+      "summary": "Body-worn monitors for babies — soft socks and clip-on bands reading pulse rate, oxygen level or abdominal movement, plus bedside hardware that raises colour-coded alerts."
     }
   ],
   "products": [
@@ -3361,6 +3361,50 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/inne-ifocus-dha-focus-season.webp",
           "alt": "A torn blister sheet held open with one black softgel pushed out and a yellow one still seated, on a Watsons poster about a split morning and evening formula"
+        }
+      ]
+    },
+    {
+      "id": "sense-u-pro-clip-on-baby-monitor",
+      "category": "consumer-tech",
+      "trend": "wearable-health-monitoring",
+      "brand": "Sense-U",
+      "name": "Sense-U Pro — Clip-On Baby Movement Monitor",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Reads the cause, not the symptom</mark></strong> — clipped to the diaper, it tracks abdominal movement, sleep position and feeling temperature instead of heart rate <span class=\"hedge\">(brand claim)</span>",
+        "<strong>Wakes the baby before it alarms you</strong> — 15 seconds without abdominal movement triggers a gentle vibration to rouse the baby; rollover and overheating trigger a loud alarm and an app alert <span class=\"hedge\">(brand claim)</span>",
+        "<strong>Price</strong> — US$172 for the Bluetooth version, list US$264 (shop.sense-u.com); US$158 for the Long Range version, list US$224; sleep analysis is free"
+      ],
+      "sales": "Award-winning (brand claim, 2018 iF Design Award) <span class=\"hedge\">(Sense-U)</span> · 200+ bought in past month on Amazon <span class=\"hedge\">(ASIN B089NQKWP6)</span> · 4.0/5 on Amazon across 1,300+ ratings <span class=\"hedge\">(ASIN listing)</span>",
+      "source": {
+        "label": "Sense-U Pro Baby Monitor product page and Amazon listing",
+        "url": "https://shop.sense-u.com/products/baby-monitor"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/sense-u-pro-clip-on-baby-monitor.webp",
+          "alt": "Baby lying on a bed wearing the small white Sense-U Pro clip-on monitor on the diaper, surrounded by callouts for easy clip-on design, abdominal movement, arousal vibration and audible alarms, rollover and overheating alerts, real-time app notifications and sleep status and quality analysis"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/sense-u-pro-alert-vibration.webp",
+          "alt": "Baby sleeping on a bed with the Sense-U Pro clipped to the diaper, under the heading Arousal Vibration and Audible Alarm, triggered by no abdominal movement, with a 15-second gentle vibration to wake the baby and a 20-second loud sound to notify parents"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/sense-u-pro-sleep-analysis.webp",
+          "alt": "Hand holding a phone showing the Sense-U Baby app sleep report with deep sleep 6 hours 43 minutes, light sleep 5 hours 30 minutes, two wakeups, average abdominal movement 32 per minute and average feeling temperature 90.2 degrees Fahrenheit"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/sense-u-pro-device-and-app-alert.webp",
+          "alt": "Split view showing a baby wearing the clip-on monitor with a green status light and the phone app raising a Slow Abdominal Movement alert, with a note to check the baby is okay and properly worn"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/sense-u-pro-app-readings.webp",
+          "alt": "Phone showing the Sense-U Baby app with a Pro Baby Monitor panel reading breathing 28 per minute and feeling temperature 76.8 degrees Fahrenheit, and a sleep chart of 12 hours 28 minutes split into deep, light and awake stages, next to the white Sense-U clip-on device"
         }
       ]
     }
