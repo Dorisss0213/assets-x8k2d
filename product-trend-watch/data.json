@@ -174,7 +174,7 @@
       "id": "electrical-stimulation-wearables",
       "category": "consumer-tech",
       "name": "Electrical Stimulation Wearables",
-      "summary": "Wrist-worn devices marketed for targeted electrical stimulation to address everyday needs such as travel-related nausea, fatigue and focus, beyond health tracking."
+      "summary": "Wrist-worn devices marketed for targeted electrical stimulation to address everyday needs such as travel-related nausea, fatigue and focus, beyond health tracking — extending into body-wired pod systems where the app guides muscle training, recovery and pain-relief programmes."
     }
   ],
   "products": [
@@ -3227,6 +3227,46 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/qicobay-c1s-flosser-lava-red.webp",
           "alt": "The QicoBay C1S flosser in Lava Red on a white background, showing the capsule window and the round metal push button"
+        }
+      ]
+    },
+    {
+      "id": "powerdot-duo-red",
+      "category": "consumer-tech",
+      "trend": "electrical-stimulation-wearables",
+      "brand": "PowerDot (Therabody)",
+      "name": "PowerDot 2.0 Duo Red — Wireless EMS Muscle Stimulator",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Two pods, so both sides train at once</mark></strong> — the Duo pairs two Bluetooth pods to work both sides of a muscle group in one session; the app guides pad placement, intensity and duration",
+        "<strong>EMS for training, TENS for pain</strong> — neuromuscular stimulation contracts the muscle for strength and recovery, while Smart TENS targets pain; the device is FDA cleared and runs 10+ preset programmes",
+        "<strong>Consumable pads drive the repeat business</strong> — electrode pads last only 25–30 uses, so replacement packs are sold separately: 4 rectangular and 8 round pads per box, roughly three months of training",
+        "<strong>Price</strong> — €549 for the Duo on PowerDot's own European store, against a €349 MSRP at European retailers and €315–329 on sale; the single-pod Uno is €299, replacement pads €49"
+      ],
+      "sales": "No published sales figure for the device; PowerDot's own European store lists the Duo as in stock, while several EU retailers show it out of stock <span class=\"hedge\">(store and retailer listings, 2026-12-14)</span>",
+      "source": {
+        "label": "PowerDot Europe official store and Therabody product listing",
+        "url": "https://lars-dk.myshopify.com/products/powerdot-muscle-stimulator"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/powerdot-duo-red-training.webp",
+          "alt": "An athlete in a dark gym with four red PowerDot electrode pads wired to her thighs, holding a phone to control the session"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/powerdot-duo-red-app-session.webp",
+          "alt": "Red PowerDot pods and leads on a cream background beside a phone showing a running session timer and training videos"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/powerdot-duo-red-legs-stimulation.webp",
+          "alt": "Red PowerDot pads attached to a runner's calves and knees, with drawn pulse rings showing the electrical stimulation"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/powerdot-duo-red-in-box.webp",
+          "alt": "PowerDot Duo Red kit laid out on white: carry case, storage box, four lead cables, electrode pads, instruction booklet and a replacement PADS pouch"
         }
       ]
     }
