@@ -60,7 +60,7 @@
       "id": "high-protein-snacks",
       "category": "snacking",
       "name": "High Protein Snacks",
-      "summary": "Everyday snack formats (popcorn, chips, bars) repositioned around protein content — snack first, supplement second."
+      "summary": "Everyday snack formats (popcorn, chips, bars, baked-apple meringue cones in a cup) repositioned around protein content — snack first, supplement second."
     },
     {
       "id": "disruptive-format",
@@ -3405,6 +3405,40 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/sense-u-pro-app-readings.webp",
           "alt": "Phone showing the Sense-U Baby app with a Pro Baby Monitor panel reading breathing 28 per minute and feeling temperature 76.8 degrees Fahrenheit, and a sleep chart of 12 hours 28 minutes split into deep, light and awake stages, next to the white Sense-U clip-on device"
+        }
+      ]
+    },
+    {
+      "id": "applite-apple-meringue",
+      "category": "snacking",
+      "trend": "high-protein-snacks",
+      "brand": "APP'LITE (Belyov Pastila, Russia)",
+      "name": "Apple Meringue Baked Dessert — 35 g Cup",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Two ingredients, nothing else</mark></strong> — the classic apple cup is 99% baked apple and 1% egg white, whipped into a meringue-style dessert with no flour and no added sugar",
+        "<strong>Piped meringue cones in a cup</strong> — 35 g tubs from a Russian pastila house founded in 1881, carrying 6.0 g protein and 0.1 g fat per 100 g <span class=\"hedge\">(listing)</span>",
+        "<strong>Price</strong> — CN¥15.88 per 35 g cup on Douyin and CN¥17.50 on Youzan (Douyin list CN¥18.78, 14 Dec 2026); classic apple or a blueberry, strawberry and raspberry mix"
+      ],
+      "sales": "600+ sold on Douyin <span class=\"hedge\">(listing)</span> · 3,000+ added to cart, 139 favourited, weekly sales up over 1x and 398 viewing at capture <span class=\"hedge\">(listing)</span>",
+      "source": {
+        "label": "APP'LITE Pastila Bar Classic Apple 35 g product listing and Douyin Shop page",
+        "url": "https://www.kaufbei.tv/en/art/applite-pastila-bar-classic-apple-35-g"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/applite-meringue-detail.webp",
+          "alt": "Two APP'LITE Meringue cups, berry mix and classic, on a stone slab surrounded by apple slices and piped meringue cones, beside a panel showing 99% apple and 1% egg white"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/applite-meringue-flavours.webp",
+          "alt": "Two APP'LITE Meringue cups side by side, classic apple with a green lid and berry mix with a berry-printed lid, above plates of pink and cream piped meringue cones"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/applite-meringue-listing.webp",
+          "alt": "Douyin Shop listing for Belyov Pastila apple meringue showing the APP'LITE Russian-made banner, a price from CN¥15.88, 600+ sold and the full product title"
         }
       ]
     }
