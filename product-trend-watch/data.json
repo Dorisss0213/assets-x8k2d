@@ -60,7 +60,7 @@
       "id": "high-protein-snacks",
       "category": "snacking",
       "name": "High Protein Snacks",
-      "summary": "Everyday snack formats (popcorn, chips, bars, baked-apple meringue cones in a cup) repositioned around protein content — snack first, supplement second."
+      "summary": "Everyday snack formats (popcorn, chips, bars, baked-apple meringue cones in a cup, protein ice cream) repositioned around protein content — snack first, supplement second."
     },
     {
       "id": "disruptive-format",
@@ -3439,6 +3439,55 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/applite-meringue-listing.webp",
           "alt": "Douyin Shop listing for Belyov Pastila apple meringue showing the APP'LITE Russian-made banner, a price from CN¥15.88, 600+ sold and the full product title"
+        }
+      ]
+    },
+    {
+      "id": "kaughter-high-protein-ice-cream",
+      "category": "snacking",
+      "trend": "high-protein-snacks",
+      "brand": "Kaughter",
+      "name": "12% High Protein Ice Cream",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">12% protein — the national bar for \"high protein\"</mark></strong>, against 3.0–3.2% in domestic and imported cow-milk ice cream <span class=\"hedge\">(brand comparison)</span>",
+        "<strong>Zero added sugar, ≤100 kcal per 80g cup</strong> — sucrose, fructose, glucose and maltose all undetected; 0 flavourings, 0 colourants, 0 trans fat",
+        "<strong>Price</strong> — ¥99 for a 10-cup box on Douyin Mall, JD cold-chain shipping included; matcha, cocoa, latte milk and French vanilla"
+      ],
+      "sales": "3,000+ sold, 16,000 store units, 5,000+ cart adds, 200+ repeat buyers <span class=\"hedge\">(Douyin listing)</span>",
+      "source": {
+        "label": "Kaughter Douyin Mall listing and product page",
+        "url": null
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/kaughter-protein-ice-cream-hero.webp",
+          "alt": "Four 80g cups in matcha, cocoa, latte milk and French vanilla"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/kaughter-four-flavours-spec.webp",
+          "alt": "Four-flavour line-up with 12% protein, ≤100 kcal per cup and JD cold-chain delivery"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/kaughter-french-vanilla-cup.webp",
+          "alt": "French vanilla cup close-up with the Kaughter logo"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/kaughter-zero-sugar-badges.webp",
+          "alt": "Douyin detail badges for 12% protein, 0 added sugar and 0 trans fat"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/kaughter-protein-calorie-comparison.webp",
+          "alt": "Brand chart comparing protein and calories per 80g cup"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/kaughter-douyin-listing.webp",
+          "alt": "Douyin Mall listing showing price, sales and repeat buyers"
         }
       ]
     }
