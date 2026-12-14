@@ -138,7 +138,7 @@
       "id": "disruptive-format-supplement",
       "category": "supplement",
       "name": "Disruptive Format",
-      "summary": "Supplements moving beyond standard pills and powders — oral mists, vitamin patches, press-to-mix shots, popping probiotics and calcium-enriched character toppings: formats that make daily nutrition easier, more sensory and more playful."
+      "summary": "Supplements moving beyond standard pills and powders — oral mists, vitamin patches, press-to-mix shots, popping probiotics, day/night split chewable softgels and calcium-enriched character toppings: formats that make daily nutrition easier, more sensory and more playful."
     },
     {
       "id": "jewellery-led-wearables",
@@ -3317,6 +3317,50 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/owlet-dream-sock-connectivity.webp",
           "alt": "Round base station on a wooden table with callouts for the primary notification source, 2.4 GHz Wi-Fi requirement and Bluetooth connection to the Dream Sock sensor"
+        }
+      ]
+    },
+    {
+      "id": "inne-ifocus-dha",
+      "category": "supplement",
+      "trend": "disruptive-format-supplement",
+      "brand": "inne 因你 (Germany)",
+      "name": "iFocus DHA Day & Night — 60 Fish-Shaped Softgels",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A fish for the day, a fish for the night</mark></strong> — 60 fish-shaped chewable softgels in a daytime orange (Focus) and a nighttime dark-chocolate (Memory) formula, one each morning and night",
+        "<strong>Same DHA base, different third act</strong> — 250 mg DHA and 50 mg phosphatidylserine each; day adds 35 mg L-tyrosine, night 30 mg Bacopa monnieri <span class=\"hedge\">(pack says L-tyrosine, site says L-lysine)</span>",
+        "<strong>Price</strong> — CN¥278 per 60-softgel case on JD.com (CN¥744 for three cases), CN¥278-315 on Tmall Global (JD China reference, 14 Dec 2026)"
+      ],
+      "sales": "<strong>No.1 in JD.com's DHA best-seller ranking</strong> <span class=\"hedge\">(JD.com category ranking)</span> · review counts across JD.com listing pages range from 10,000 to 500,000+ <span class=\"hedge\">(listing)</span> · also sold at Watsons China <span class=\"hedge\">(retail material)</span>",
+      "source": {
+        "label": "inne 因你 iFocus DHA official product page and JD.com listing",
+        "url": "https://inne.com/products/inne-ifocus-dha"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/inne-ifocus-dha-box.webp",
+          "alt": "A hand holding two stacked inne boxes: the blue MEMORY pack with a moon icon and Great Taste badge on top of the orange-to-yellow iFocus DHA pack with a sun icon, labelled 60 chewable softgels"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/inne-ifocus-dha-hero.webp",
+          "alt": "Watsons exam-season poster showing the blue MEMORY and orange FOCUS inne boxes beside two blister packs of black and cream fish-shaped softgels"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/inne-ifocus-dha-nutrients.webp",
+          "alt": "Two fish-shaped softgels, black and cream, held between fingers above the pack's dose panel listing 250 mg DHA, 50 mg phosphatidylserine and 35 mg L-tyrosine for the day softgel and 30 mg Bacopa monnieri extract for the night softgel"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/inne-ifocus-dha-softgels.webp",
+          "alt": "Two silver blister sheets held in a hand, each holding six fish-shaped softgels in black and yellow"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/inne-ifocus-dha-focus-season.webp",
+          "alt": "A torn blister sheet held open with one black softgel pushed out and a yellow one still seated, on a Watsons poster about a split morning and evening formula"
         }
       ]
     }
