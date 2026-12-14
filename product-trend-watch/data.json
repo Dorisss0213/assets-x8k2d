@@ -60,7 +60,7 @@
       "id": "high-protein-snacks",
       "category": "snacking",
       "name": "High Protein Snacks",
-      "summary": "Everyday snack formats (popcorn, chips, bars, baked-apple meringue cones in a cup, protein ice cream) repositioned around protein content — snack first, supplement second."
+      "summary": "Everyday snack formats (popcorn, chips, bars, baked-apple meringue cones in a cup, protein ice cream, air-puffed protein finger pops) repositioned around protein content — snack first, supplement second."
     },
     {
       "id": "disruptive-format",
@@ -3488,6 +3488,45 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/kaughter-douyin-listing.webp",
           "alt": "Douyin Mall listing showing price, sales and repeat buyers"
+        }
+      ]
+    },
+    {
+      "id": "benope-finger-pop",
+      "category": "snacking",
+      "trend": "high-protein-snacks",
+      "brand": "Benope (Korea)",
+      "name": "Finger Pop Air-Puffed Protein Snack — 48 g",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Twenty grams of protein in one 48 g bag</mark></strong> — an air-puffed corn snack with 20 g protein and only 0.7-1.6 g sugar by flavour, at 191-193 kcal a bag",
+        "<strong>Three savoury flavours</strong> — onion with 7% onion powder, a smoky barbecue umami and a mildly sweet spicy &amp; sweet, all packed in one 48 g bag",
+        "<strong>Price</strong> — S$5.90 per 48 g bag on JoyK Singapore, about CN¥29 at 14 Dec 2026 rates; sold as single bags or a mixed three-flavour pack"
+      ],
+      "sales": "700,000+ bags sold across all channels through Sept 2025 <span class=\"hedge\">(brand-reported)</span> · 4.9/5 on Benope's own Korean mall <span class=\"hedge\">(brand)</span> · No.1 in snacks on Olive Young Korea and No.1 overall on Qoo10 Japan <span class=\"hedge\">(brand)</span>",
+      "source": {
+        "label": "Benope Finger Pop product page and JoyK Singapore listing",
+        "url": "https://www.joyk.sg/collections/korean-snack/products/benope-fingerpop-protein-snack-3-flavor-mix-high-protein-snack-healthy-tasty-on-the-go"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/benope-crisp-ball-range.webp",
+          "alt": "Three Benope Finger Pop bags on orange pedestals, green onion, brown barbecue and red spicy and sweet, each showing 20 g protein and its sugar badge, with bowls of crisps, an onion and a chilli"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/benope-crisp-ball-spicy.webp",
+          "alt": "Red Benope Spicy and Sweet Finger Pop bag on a napkin with the crisps spilled out, beside a panel listing 191 kcal, 20 g protein, 484 mg sodium, 20 g carbs, 1.6 g sugar, 1.8 g fibre and 3.8 g fat"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/benope-crisp-ball-hold.webp",
+          "alt": "A hand with blue nail polish holding three Benope Finger Pop bags, the green onion pack in front showing 20 g protein and 0.7 g sugar with the onion powder content below"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/benope-crisp-ball-bowl.webp",
+          "alt": "A plate of orange Benope Finger Pop crisps with a pink fork, the red spicy and sweet bag behind"
         }
       ]
     }
