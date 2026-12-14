@@ -181,6 +181,12 @@
       "category": "consumer-tech",
       "name": "Wearable Health Monitoring",
       "summary": "Body-worn monitors for babies — soft socks and clip-on bands reading pulse rate, oxygen level or abdominal movement, plus bedside hardware that raises colour-coded alerts."
+    },
+    {
+      "id": "high-fibre-snacks",
+      "category": "snacking",
+      "name": "High Fibre Snacks",
+      "summary": "Snacks that lead with fibre — wholemeal bars and crackers, dried-fruit packs, apple-and-egg fruit-cake toasts and freeze-dried vegetable chips that keep the whole vegetable in the bag and leave the oil out."
     }
   ],
   "products": [
@@ -3527,6 +3533,86 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/benope-crisp-ball-bowl.webp",
           "alt": "A plate of orange Benope Finger Pop crisps with a pink fork, the red spicy and sweet bag behind"
+        }
+      ]
+    },
+    {
+      "id": "linxiaoyan-pocket-apple-toast",
+      "category": "snacking",
+      "trend": "high-fibre-snacks",
+      "brand": "邻小言 (LIN XIAO YAN)",
+      "name": "口袋苹果吐司（果糕）— Apple-and-Egg Fruit-Cake Toast",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Twice the fibre of kale</mark></strong> — the brand's own chart puts 100g of the toast at 9.1g of dietary fibre against 3.7g for 100g of kale, and every pouch is printed with 53.7mg of vitamin C per 100g",
+        "<strong>Only apples and eggs</strong> — the ingredient list reads apple and egg and nothing else, with apple at 95% or more; no flour, no sucrose, no preservatives and no added sugar",
+        "<strong>Baked, not leavened</strong> — apple is washed, baked, whipped and slow-dried at low temperature into a chewy fruit cake rather than soft bread, and a 21-day shelf life makes it a small-batch buy",
+        "<strong>Price</strong> — ¥20.8 for the 5-piece trial box at the brand's Tmall flagship store, ¥28.9 for the main 10-piece case, ¥27.9 and ¥34.7 for the JD 200g and 250g packs"
+      ],
+      "sales": "50k–100k units in 30 days for the brand's top Douyin listing <span class=\"hedge\">(Chanxuan sales tracker)</span>; the Tmall flagship store shows 20,000+ sold, 74 buyers in the past 24 hours and over 20,000 repeat customers a year",
+      "source": {
+        "label": "Lin Xiao Yan Tmall flagship store and JD listings",
+        "url": "https://item.jd.com/100332280325.html"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/linxiaoyan-pocket-apple-toast-fibre.webp",
+          "alt": "Brand comparison card showing the Lin Xiao Yan pocket apple toast at 9.1g of dietary fibre per 100g next to 100g of kale at 3.7g, with the brand logo above"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/linxiaoyan-pocket-apple-toast-vitc-pouch.webp",
+          "alt": "A single-serve pouch of the apple toast held up to camera and printed with the claim that every 100g contains at least 53.7mg of vitamin C"
+        },
+        {
+          "type": "video",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media/linxiaoyan-pocket-apple-toast.mp4",
+          "poster": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/linxiaoyan-pocket-apple-toast-vitc-pouch.webp"
+        }
+      ]
+    },
+    {
+      "id": "veggie-vice-zucchini-chips",
+      "category": "snacking",
+      "trend": "high-fibre-snacks",
+      "brand": "Veggie Vice",
+      "name": "Freeze-Dried Veggie Chips — Zucchini Sea Salt and Broccoli Sour Cream & Onion",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A chip that is just vegetables</mark></strong> — thinly sliced zucchini is freeze-dried crisp and seasoned only with sea salt, so the ingredient list reads zucchini and sea salt, with no oil, starch or filler",
+        "<strong>Fibre you can count</strong> — one 0.7oz bag is 60 calories with 4g of dietary fibre and 4g of protein, and the broccoli pack claims a full pound of broccoli per 1oz bag",
+        "<strong>Real shelf presence, early scale</strong> — the brand launched at Sprouts Farmers Market in April 2026 and now runs in Sprouts stores nationwide, tagged gluten-free, keto, non-GMO and plant-based",
+        "<strong>Price</strong> — $6.99 a bag across the range, $27.96 for a 4-pack case, $41.94 for a 6-pack case, $49.99 for the 9-bag sampler, and $24.99 for a 3-pack on Amazon US"
+      ],
+      "sales": "3.6/5 from 50 ratings on Amazon US <span class=\"hedge\">(ASIN B0GGTS6FFM, #113 in Vegetable Chips & Crisps)</span>; the brand's own store shows 4.9 from 11 reviews on the zucchini chips and 4.7 from 15 on the broccoli, with no published sales figure",
+      "source": {
+        "label": "Veggie Vice official store and Amazon US listing",
+        "url": "https://www.veggievice.com/products/simply-salted-zucchini-chips"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/veggie-vice-zucchini-chips-lineup.webp",
+          "alt": "Three black Veggie Vice freeze-dried zucchini chip bags in sea salt standing behind a white bowl of fresh zucchini slices"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/veggie-vice-nutrition-facts.webp",
+          "alt": "Nutrition facts panel for the 0.7oz sea salt zucchini chips showing 60 calories, 4g of fibre and 4g of protein per bag, beside a panel listing fibre, protein and seven vitamins and minerals"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/veggie-vice-zucchini-chip-in-hand.webp",
+          "alt": "A hand holding a single freeze-dried zucchini chip between thumb and finger under the slogan 'All of the fun, none of the guilt'"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/veggie-vice-broccoli-claims.webp",
+          "alt": "Fresh broccoli florets next to four stacked labels reading gluten-free, fibre rich, keto and non-GMO"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/veggie-vice-broccoli-chips-lineup.webp",
+          "alt": "Two Veggie Vice broccoli chip bags in sour cream and onion, one showing the back panel with the copy 'approx. 1 lb of broccoli per bag', behind a white bowl of broccoli florets"
         }
       ]
     }
