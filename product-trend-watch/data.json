@@ -187,6 +187,12 @@
       "category": "snacking",
       "name": "High Fibre Snacks",
       "summary": "Snacks that lead with fibre — wholemeal bars and crackers, dried-fruit packs, apple-and-egg fruit-cake toasts and freeze-dried vegetable chips that keep the whole vegetable in the bag and leave the oil out."
+    },
+    {
+      "id": "ai-dietary-capture",
+      "category": "consumer-tech",
+      "name": "AI Dietary Capture",
+      "summary": "Wearables that watch you eat — pendants and necklaces with wide-angle cameras and motion sensors that identify food, estimate portions and score every meal, with no photo and no logging."
     }
   ],
   "products": [
@@ -3648,6 +3654,46 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/xixitiao-dog-paw-clogs-pawprint.webp",
           "alt": "Yellow big-eye dog clogs worn on a tiled floor with a round inset close-up of the orange paw-pad outsole and the caption '一步一小狗爪印！'"
+        }
+      ]
+    },
+    {
+      "id": "odyss-n1-ai-dietary-necklace",
+      "category": "consumer-tech",
+      "trend": "ai-dietary-capture",
+      "brand": "ODYSS",
+      "name": "N1 — AI Dietary Necklace",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A necklace that logs every meal</mark></strong> — N1 hangs a 120° wide-angle camera at chest height, watches your hands and plate and turns each bite into nutrition data, with no photo and no log",
+        "<strong>Three scores per meal, not a food diary</strong> — every intake is graded on nutrition quality, energy balance and eating rhythm, then turned into two or three prompts like adding 20g of protein at dinner",
+        "<strong>Privacy built into the hardware</strong> — a physical switch kills the camera and mic on the spot, only food imagery is processed, faces are blurred and raw frames are deleted after the insights",
+        "<strong>Price</strong> — the ODYSS store is running a VIP deposit reservation for N1 with no published retail price, and the brand plans a crowdfunding round and overseas KOL test before its own-store shipping"
+      ],
+      "sales": "Winner of the 2026 IFA Innovation Award in Beauty Tech and Health & Wellbeing <span class=\"hedge\">(IFA Berlin, September 2026)</span>; ODYSS says the first batch is close to mass production and the store is taking VIP deposit reservations, with no published unit-sales figure <span class=\"hedge\">(ODYSS)</span>",
+      "source": {
+        "label": "ODYSS N1 product page and the company's IFA 2026 innovation award announcement",
+        "url": "https://www.odyss.life/pages/odyss-n1"
+      },
+      "media": [
+        {
+          "type": "video",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media/odyss-n1-ai-dietary-necklace.mp4",
+          "poster": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/odyss-n1-poster.webp"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/odyss-n1-scan-ui.webp",
+          "alt": "Supermarket aisle shot with an on-screen scan card reading 'Perrier Sparkling Water' with the notes Satisfies your thirst, Avoiding risks and diseases and Supports your daily goals, next to the ODYSS life mark"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/odyss-n1-nutrition-scores.webp",
+          "alt": "Scan card for a tub of yoghurt listing 240 kcal and 25 g of sugar with the line 'Impact on your body: Water Retention and Bloating, Blood Sugar Spike and Crash'"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/odyss-n1-sugar-alert.webp",
+          "alt": "Orange warning card reading 'Sugar Monster is about to attack you!' with a vitality score of plus 87 and a team vitality of minus 10, held over a kitchen table with a glass of cola"
         }
       ]
     }
