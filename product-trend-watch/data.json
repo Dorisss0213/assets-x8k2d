@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "categories": [
     {
       "id": "supplement",
@@ -3613,6 +3613,41 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/veggie-vice-broccoli-chips-lineup.webp",
           "alt": "Two Veggie Vice broccoli chip bags in sour cream and onion, one showing the back panel with the copy 'approx. 1 lb of broccoli per bag', behind a white bowl of broccoli florets"
+        }
+      ]
+    },
+    {
+      "id": "xixitiao-dog-paw-clogs",
+      "category": "shoe",
+      "trend": "toyfication",
+      "brand": "XiXiTiao 喜喜条",
+      "name": "Big-Eye Dog One-Piece EVA Clogs — Paw-Print Soles",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A step that leaves a paw print</mark></strong> — the moulded EVA sole carries a raised paw-pad tread, so every stride presses a dog paw into the floor and grips wet bathroom tiles",
+        "<strong>One-piece EVA, built to flex</strong> — moulded in a single EVA piece with a wrapped toe box that shields the toes, an arch-support footbed and a soft springy feel that survives repeated bending",
+        "<strong>Three colours in 36 to 41</strong> — the dog comes in yellow, white and black, in 36-37, 38-39 and 40-41 sizing, and the raised paw sole works at home, in the shower or out on the street",
+        "<strong>Price</strong> — the brand's Alibaba factory FOB list runs ¥14.55–28.25 a pair across its EVA clog models, and comparable cartoon-dog EVA slides on Taobao retail at ¥23.9–36.8"
+      ],
+      "sales": "30,000+ buyers paid across Taobao <span class=\"hedge\">(淘宝全网三万人+付款)</span>",
+      "source": {
+        "label": "XiXiTiao Taobao storefront and the brand's Alibaba International showroom",
+        "url": "https://www.alibaba.com/showroom/xixitiao.html"
+      },
+      "media": [
+        {
+          "type": "video",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media/xixitiao-dog-paw-clogs.mp4",
+          "poster": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/xixitiao-dog-paw-clogs-poster.webp"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/xixitiao-dog-paw-clogs-features.webp",
+          "alt": "Black dog-face EVA clog sold in four feature panels reading EVA one-piece moulding for a light bendable shoe, a wrapped toe box that protects the toes, a Q-cute paw-pad sole with cushioning and grip, and an arch-support footbed for long wear"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/xixitiao-dog-paw-clogs-pawprint.webp",
+          "alt": "Yellow big-eye dog clogs worn on a tiled floor with a round inset close-up of the orange paw-pad outsole and the caption '一步一小狗爪印！'"
         }
       ]
     }
