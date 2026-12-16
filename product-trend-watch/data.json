@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "categories": [
     {
       "id": "supplement",
@@ -78,7 +78,7 @@
       "id": "disruptive-format-coffee-tea",
       "category": "coffee-tea",
       "name": "Instant Coffee & Tea Formats",
-      "summary": "Nitro coffee concentrate and freeze-dried blocks for coffee, tea and fruit tea."
+      "summary": "Nitro coffee concentrate, pressed tea shapes and freeze-dried blocks for coffee, tea and fruit tea."
     },
     {
       "id": "playful-packaging",
@@ -96,7 +96,7 @@
       "id": "sleep-aid",
       "category": "home-textile",
       "name": "Bedding & Sleep Accessories",
-      "summary": "Supportive pillows and waist belts, stay-put sheets, temperature-regulating quilts, weighted and steam eye masks, sleep hoods, character earplugs with carry cases, and inflatable travel neck pillows with character pumps and storage cases."
+      "summary": "Supportive pillows and waist belts, stay-put sheets, temperature-regulating quilts, weighted and steam eye masks, sleep hoods, character earplugs with carry cases, warming earplugs with replaceable heat inserts, and inflatable travel neck pillows with character pumps and storage cases."
     },
     {
       "id": "disruptive-format-snacking",
@@ -3694,6 +3694,80 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/odyss-n1-sugar-alert.webp",
           "alt": "Orange warning card reading 'Sugar Monster is about to attack you!' with a vitality score of plus 87 and a team vitality of minus 10, held over a kitchen table with a glass of cola"
+        }
+      ]
+    },
+    {
+      "id": "tea-drops-discovery-sampler",
+      "category": "coffee-tea",
+      "trend": "disruptive-format-coffee-tea",
+      "brand": "Tea Drops",
+      "name": "Discovery Tea Gift Sampler",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Tea in hearts, stars and flowers</mark></strong> — drop a Chai Spice star, Peppermint heart or Rose Earl Grey flower into hot water and stir",
+        "<strong>Pressed tea</strong> — They press finely ground whole tea leaves and cane sugar into shapes. The leaf particles can settle at the bottom of the cup",
+        "<strong>Idea to test</strong> — freeze-dry filtered tea extract in the same shapes for a smoother cup with less sediment"
+      ],
+      "price": "US$18.99 for 9 individually wrapped drops in 9 flavours, in a reusable wooden box",
+      "source": {
+        "label": "Tea Drops · Discovery Tea Gift Sampler",
+        "url": "https://www.myteadrop.com/products/discovery-tea-sampler"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/tea-drops-discovery-flavours.webp",
+          "alt": "Nine Tea Drops flavours including a Chai Spice star, a Peppermint heart and a Rose Earl Grey flower"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/tea-drops-discovery-cup.webp",
+          "alt": "A hand dropping a star-shaped tea blend into a glass cup"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/tea-drops-discovery-gift.webp",
+          "alt": "The wooden sampler box and nine individually wrapped Tea Drops"
+        }
+      ]
+    },
+    {
+      "id": "kobayashi-nightmin-warming-earplugs",
+      "category": "home-textile",
+      "trend": "sleep-aid",
+      "brand": "Kobayashi",
+      "name": "Nightmin — Warming Earplugs",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Warmth and quieter nights</mark></strong> — soft earplugs muffle sound while disposable inserts warm the hollow of the outer ear, an area rich in nerve endings",
+        "<strong>About 20 minutes at 40°C</strong> — pop a fresh pair of inserts into the reusable earplugs at bedtime",
+        "<strong>One flexible fit</strong> — the redesigned petal-shaped tips flex to accommodate different ear canal sizes and angles"
+      ],
+      "price": "<a href=\"https://shop.tsuruha.co.jp/10188005.html\" target=\"_blank\" rel=\"noopener\">Starter kit</a> JP¥985 (~US$6.09) for one pair and 5 nights of inserts. <a href=\"https://shop.tsuruha.co.jp/10156151.html\" target=\"_blank\" rel=\"noopener\">Refills</a> JP¥548 (~US$3.39) for 7 nights. <a href=\"https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261215.pdf\" target=\"_blank\" rel=\"noopener\" title=\"Bank of Japan, 15 Dec 2026, 17:00 JST midpoint, US$1 = JP¥161.86\">15 Dec FX</a>",
+      "sales": "~4 million units sold across the Nightmin earplug range by 16 Sep 2026, before the October redesign <span class=\"hedge\">(<a href=\"https://www.kobayashi.co.jp/newsrelease/2026/20260917_01/\" target=\"_blank\" rel=\"noopener\">Kobayashi, 17 Sep 2026</a>)</span>",
+      "source": {
+        "label": "Kobayashi · Nightmin Ear Warming Time",
+        "url": "https://www.kobayashi.co.jp/brand/nightmin/mimihogu.html"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/nightmin-warming-earplugs-kit.webp",
+          "alt": "Nightmin starter kit with reusable earplugs and five pairs of heat inserts"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/nightmin-warming-earplugs-placement.webp",
+          "alt": "Side sleeper and illustration showing where the insert warms the hollow of the outer ear"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/nightmin-warming-earplugs-fit.webp",
+          "alt": "Kobayashi diagram showing the flexible earplug tip adjusting to different widths and angles"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/nightmin-warming-earplugs-refills.webp",
+          "alt": "Nightmin refill pack with seven pairs of warming inserts"
         }
       ]
     }
