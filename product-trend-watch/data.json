@@ -78,7 +78,7 @@
       "id": "disruptive-format-coffee-tea",
       "category": "coffee-tea",
       "name": "Instant Coffee & Tea Formats",
-      "summary": "Nitro coffee concentrate, pressed tea shapes and freeze-dried blocks for coffee, tea and fruit tea."
+      "summary": "Coffee paste in a tube, nitro coffee concentrate, pressed tea shapes and freeze-dried blocks for coffee, tea and fruit tea."
     },
     {
       "id": "playful-packaging",
@@ -3768,6 +3768,45 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/nightmin-warming-earplugs-refills.webp",
           "alt": "Nightmin refill pack with seven pairs of warming inserts"
+        }
+      ]
+    },
+    {
+      "id": "nonormal-coffee-paste",
+      "category": "coffee-tea",
+      "trend": "disruptive-format-coffee-tea",
+      "brand": "NoNormal",
+      "name": "Outdoor Coffee — Paste in a Tube",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">20× concentrated coffee paste</mark></strong> — mix a teaspoon of Classic Black or Sweet Black with 150 ml of hot or cold water",
+        "<strong>Coffee without water</strong> — unlike freeze-dried granules, Sweet Black spreads onto a chocolate bar. You can also squeeze it straight into your mouth like an energy gel",
+        "<strong>Easy to pack</strong> — the compact tube reseals between servings, so cyclists and campers can skip the bulky bottle of liquid concentrate. No refrigeration needed after opening"
+      ],
+      "price": "~US$23 for 20 servings · <a href=\"https://wise.com/us/currency-converter/chf-to-usd-rate/history\" target=\"_blank\" rel=\"noopener\" title=\"CHF 19.90 at approximately US$1.15 per CHF on 16 Dec 2026\">16 Dec FX</a>",
+      "source": {
+        "label": "NoNormal · Classic Black &amp; Sweet Black",
+        "url": "https://nonormal.com/"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/nonormal-coffee-tube.webp",
+          "alt": "NoNormal coffee paste squeezed from the black tube onto a camping spoon"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/nonormal-coffee-snack.webp",
+          "alt": "Sweet Black coffee paste on a chocolate bar"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/nonormal-coffee-outdoors.webp",
+          "alt": "Paddler enjoying Sweet Black directly from the tube on the water"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/nonormal-coffee-mix.webp",
+          "alt": "A teaspoon of coffee paste mixed with water in a camping mug"
         }
       ]
     }
