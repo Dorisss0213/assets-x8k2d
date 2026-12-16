@@ -193,6 +193,12 @@
       "category": "consumer-tech",
       "name": "AI Dietary Capture",
       "summary": "Wearables that watch you eat — pendants and necklaces with wide-angle cameras and motion sensors that identify food, estimate portions and score every meal, with no photo and no logging."
+    },
+    {
+      "id": "nutrient-enriched-coffee",
+      "category": "coffee-tea",
+      "name": "Nutrient-Enriched Coffee",
+      "summary": "Coffee brands are adding protein to everyday coffee orders, blending it into the drink or whipping it into cold foam."
     }
   ],
   "products": [
@@ -3807,6 +3813,39 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/nonormal-coffee-mix.webp",
           "alt": "A teaspoon of coffee paste mixed with water in a camping mug"
+        }
+      ]
+    },
+    {
+      "id": "three-ways-to-add-nutrients-to-coffee",
+      "category": "coffee-tea",
+      "trend": "nutrient-enriched-coffee",
+      "brand": "Luckin Coffee 瑞幸 · Starbucks",
+      "name": "Three Ways to Add Nutrients to Coffee",
+      "features": [
+        "<strong>Protein in the coffee.</strong> Luckin’s High-Protein Americano blends protein peptide powder into black coffee. Its menu lists about 8.1 g of protein and 44 kcal for a large hot cup with no extra sugar.",
+        "<strong>Potassium in the straw.</strong> Luckin pairs its Coconut Water Americano with a potassium-enriched straw. The beads are visible through the clear straw, making the added mineral part of the drinking experience.",
+        "<strong>Protein in the foam.</strong> Starbucks offers Protein Cold Foam as a topping customers can add to their usual cold drink. On a grande, the foam adds about 15 g of protein."
+      ],
+      "source": {
+        "label": "Luckin menu and supplied product materials; Starbucks press release",
+        "url": "https://about.starbucks.com/press/2025/starbucks-goes-all-in-on-protein-announces-arrival-of-new-protein-lattes-and-protein-cold-foam-to-the-menu/"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/luckin-high-protein-americano-menu.webp",
+          "alt": "Luckin menu showing a large hot High-Protein Americano"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/luckin-potassium-straw.webp",
+          "alt": "Visible beads inside the clear straw served with a Luckin Coconut Water Americano"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/starbucks-protein-cold-foam-range.webp",
+          "alt": "Starbucks protein beverage range with cold foam toppings"
         }
       ]
     }
