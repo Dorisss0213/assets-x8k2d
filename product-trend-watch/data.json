@@ -199,6 +199,12 @@
       "category": "coffee-tea",
       "name": "Nutrient-Enriched Coffee",
       "summary": "Coffee brands are adding protein to everyday coffee orders, blending it into the drink or whipping it into cold foam."
+    },
+    {
+      "id": "at-home-blood-testing",
+      "category": "consumer-tech",
+      "name": "At-Home Blood Testing",
+      "summary": "Upper-arm collectors fill a small tube at home. The sample goes to a lab by mail or into a countertop analyzer for results in minutes."
     }
   ],
   "products": [
@@ -3929,6 +3935,79 @@
           "type": "video",
           "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media/euthymol-barbie-reel.mp4",
           "poster": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/euthymol-barbie-reel-poster.webp"
+        }
+      ]
+    },
+    {
+      "id": "mgi-bloomics",
+      "category": "consumer-tech",
+      "trend": "at-home-blood-testing",
+      "brand": "MGI (China)",
+      "name": "Bloomics — Mail-In Blood Collection Kit",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Collect on the upper arm</mark></strong> — a single-use patch combines microneedles and suction to draw blood directly into a removable tube.",
+        "<strong>200 µL in up to 90 seconds</strong> — the user removes the filled tube and mails it to a lab for testing.",
+        "<strong>In use in China</strong> — <a href=\"https://www.wegene.com/shop/item/179\" target=\"_blank\" rel=\"noopener\">WeGene</a> pairs Bloomics with its Bio+ biological age test."
+      ],
+      "source": {
+        "label": "MGI · Bloomics product guide",
+        "url": "https://global-mgitech.com/wp-content/uploads/2025/10/EN-Bloomics-Flyer-1-1_compressed.pdf#page=3"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/mgi-bloomics-collector.webp",
+          "alt": "MGI Bloomics upper-arm collector with a tube attached"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/mgi-bloomics-tube.webp",
+          "alt": "The 200 µL tube separates from the single-use collector"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/mgi-bloomics-workflow.webp",
+          "alt": "How the sample travels from an upper-arm patch to a lab"
+        }
+      ]
+    },
+    {
+      "id": "juce-home-blood-testing",
+      "category": "consumer-tech",
+      "trend": "at-home-blood-testing",
+      "brand": "JUCE (China)",
+      "name": "CX1 Blood Collector with C2 and J2 Home Analyzers",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Get results at home</mark></strong> — the disposable <a href=\"https://www.jucelife.com/zh/product/blood-collection-1\" target=\"_blank\" rel=\"noopener\">CX1</a> collects at least 300 µL from the upper arm. The tube fits into a test cartridge for the analyzer.",
+        "<strong>C2 · About 10 minutes</strong> — one sample gives eight metabolic readings, including glucose, blood lipids, ketones and uric acid.",
+        "<strong>J2 · About 20 minutes per kit</strong> — different kits check thyroid function, inflammation and other markers, including AMH and vitamin D."
+      ],
+      "price": "CN¥4,122–5,199 for analyzer bundles on JD.com <span class=\"hedge\">(C2 price includes a subsidy)</span>",
+      "sales": "<strong>600+ C2 and 200+ J2 units sold</strong> · 100% positive ratings on both listings <span class=\"hedge\">(JD.com snapshot, Dec 2026)</span>",
+      "source": {
+        "label": "JUCE · Home testing systems",
+        "url": "https://jucelife.com/en/solution"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/juce-home-blood-testing.webp",
+          "alt": "White C2 and rose gold J2 tabletop analyzers with the pink CX1 upper-arm collector"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/juce-cx1-collector.webp",
+          "alt": "JUCE CX1 disposable upper-arm collector and sample tube"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/juce-c2-home-analyzer.webp",
+          "alt": "JUCE C2 home analyzer for metabolic tests"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/juce-j2-home-analyzer.webp",
+          "alt": "JUCE J2 home analyzer for specialized tests"
         }
       ]
     }
