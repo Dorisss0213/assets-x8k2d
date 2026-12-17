@@ -198,7 +198,7 @@
       "id": "nutrient-enriched-coffee",
       "category": "coffee-tea",
       "name": "Nutrient-Enriched Coffee",
-      "summary": "Coffee brands are adding protein to everyday coffee orders, blending it into the drink or whipping it into cold foam."
+      "summary": "Coffee with added protein, minerals or other functional ingredients, offering benefits beyond a daily caffeine fix."
     },
     {
       "id": "at-home-blood-testing",
@@ -4008,6 +4008,30 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/juce-j2-home-analyzer.webp",
           "alt": "JUCE J2 home analyzer for specialized tests"
+        }
+      ]
+    },
+    {
+      "id": "positive-hotel-camera-ready-coffee",
+      "category": "coffee-tea",
+      "trend": "nutrient-enriched-coffee",
+      "brand": "POSITIVE HOTEL",
+      "name": "Camera-Ready Functional Coffee",
+      "features": [
+        "<strong>Benefit-led coffee</strong> — Marketed for morning facial puffiness and weight control, with a stated 160mg potassium, 30mg magnesium and 150mg EGCG per serving.",
+        "<strong>Ice cream-inspired pouches</strong> — Mint Dark Chocolate and Raspberry Sorbet flavours make functional coffee feel more playful.",
+        "<strong>For ZURU</strong> — Could we build a coffee range around different benefits, such as De-puff, Gut Health and Beauty, giving consumers more reasons to drink coffee?"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "src": "media/positive-hotel-camera-ready-coffee.mp4",
+          "poster": "media-webp/positive-hotel-camera-ready-coffee-poster.webp"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/positive-hotel-camera-ready-coffee.webp",
+          "alt": "POSITIVE HOTEL Mint Dark Chocolate and Raspberry Sorbet coffee pouches"
         }
       ]
     }
