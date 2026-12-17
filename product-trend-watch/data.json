@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "categories": [
     {
       "id": "supplement",
@@ -138,7 +138,7 @@
       "id": "disruptive-format-supplement",
       "category": "supplement",
       "name": "Disruptive Format",
-      "summary": "Supplements moving beyond standard pills and powders — oral mists, vitamin patches, press-to-mix shots, popping probiotics, day/night split chewable softgels and calcium-enriched character toppings: formats that make daily nutrition easier, more sensory and more playful."
+      "summary": "Supplements moving beyond standard pills and powders — liquid electrolyte drops, oral mists, vitamin patches, press-to-mix shots, popping probiotics, day/night split chewable softgels and calcium-enriched character toppings: formats that make daily nutrition easier, more sensory and more playful."
     },
     {
       "id": "jewellery-led-wearables",
@@ -3846,6 +3846,40 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/starbucks-protein-cold-foam-range.webp",
           "alt": "Starbucks protein beverage range with cold foam toppings"
+        }
+      ]
+    },
+    {
+      "id": "buoy-liquid-electrolyte-drops",
+      "category": "supplement",
+      "trend": "disruptive-format-supplement",
+      "brand": "Buoy",
+      "name": "Liquid Electrolyte Drops — Variety Kit",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A squeeze in your usual drink</mark></strong> — add unflavoured, unsweetened electrolyte drops to coffee, tea, water or a smoothie",
+        "<strong>Six colour-coded formulas</strong> — Hydration, Energy, Digestion, Immunity, Brain Health and Rescue (extra sodium), each in a pocket-sized bottle",
+        "<strong>Mix and match</strong> — build a kit with three or more bottles or try one of each in the Variety Kit"
+      ],
+      "price": "US$88 for 6 bottles · 220 servings (US$0.40 each)",
+      "source": {
+        "label": "Buoy · Liquid Electrolyte Variety Kit",
+        "url": "https://justaddbuoy.com/products/liquid-electrolyte-variety-kit"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/buoy-drops-range.webp",
+          "alt": "Buoy’s six colour-coded bottles with each formula labelled"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/buoy-drops-squeeze.webp",
+          "alt": "A hand squeezing Buoy drops into a glass alongside the other formulas"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/buoy-drops-hand.webp",
+          "alt": "Buoy’s pocket-sized bottle in one hand and a glass of water in the other"
         }
       ]
     }
