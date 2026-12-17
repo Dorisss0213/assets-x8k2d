@@ -3882,6 +3882,55 @@
           "alt": "Buoy’s pocket-sized bottle in one hand and a glass of water in the other"
         }
       ]
+    },
+    {
+      "id": "euthymol-purple-corrector-serum",
+      "category": "oral-care",
+      "trend": "oral-beautification",
+      "brand": "EUTHYMOL",
+      "name": "Purple Corrector Serum Toothpaste",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A serum for your teeth</mark></strong> — one pump onto your brush. The purple tint is designed to visually offset yellow tones.",
+        "<strong>Beauty-led oral care</strong> — the British brand, now part of Korea’s LG H&H, matches the paste colour to each flavour in its Tea Edition and has teamed up with HUNTER.",
+        "<strong>That whipped cream swirl?</strong> The pink swirl in the Barbie reel was styled for the campaign. The tube itself doesn’t pipe that shape."
+      ],
+      "price": "US$17 approx. for 60 mL (Korea RRP ₩22,900)",
+      "source": {
+        "label": "LG H&H · EUTHYMOL Korea",
+        "url": "https://www.lghnh.com/news/press/view.jsp?seq=4226"
+      },
+      "media": [
+        {
+          "type": "video",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media/euthymol-purple-serum.mp4",
+          "poster": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/euthymol-purple-serum-poster.webp"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/euthymol-serum-editorial.webp",
+          "alt": "The purple pump and matching toothbrush styled as a beauty magazine spread"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/euthymol-serum-desk.webp",
+          "alt": "EUTHYMOL Purple Corrector pump and matching brush on an office desk"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/euthymol-tea-edition.webp",
+          "alt": "Turquoise Lime & Sea Salt and coral Grapefruit Black Tea toothpastes on a palette"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/euthymol-hunter.webp",
+          "alt": "The EUTHYMOL × HUNTER collaboration alongside the purple oral care range"
+        },
+        {
+          "type": "video",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media/euthymol-barbie-reel.mp4",
+          "poster": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/euthymol-barbie-reel-poster.webp"
+        }
+      ]
     }
   ]
 }
