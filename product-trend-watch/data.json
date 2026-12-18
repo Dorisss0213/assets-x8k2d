@@ -211,12 +211,6 @@
       "summary": "Upper-arm collectors fill a small tube at home. The sample goes to a lab by mail or into a countertop analyzer for results in minutes."
     },
     {
-      "id": "wearable-heat-patches",
-      "category": "pain-relief",
-      "name": "Wearable Heat Patches",
-      "summary": "Single-use heat patches borrow from skincare, with rose essence ampoules, playful prints and shapes tailored to different parts of the body."
-    },
-    {
       "id": "pain-relief-beautification",
       "category": "pain-relief",
       "name": "Beautification",
@@ -3673,37 +3667,65 @@
       ]
     },
     {
-      "id": "three-ways-to-add-nutrients-to-coffee",
       "category": "coffee-tea",
       "trend": "nutrient-enriched-coffee",
-      "brand": "Luckin Coffee 瑞幸 · Starbucks",
-      "name": "Three Ways to Add Nutrients to Coffee",
+      "id": "luckin-high-protein-americano",
+      "brand": "Luckin Coffee 瑞幸",
+      "name": "High-Protein Americano",
       "features": [
-        "<strong>Protein in the coffee.</strong> Luckin’s High-Protein Americano blends protein peptide powder into black coffee. Its menu lists about 8.1 g of protein and 44 kcal for a large hot cup with no extra sugar.",
-        "<strong>Potassium in the straw.</strong> Luckin pairs its Coconut Water Americano with a potassium-enriched straw. The beads are visible through the clear straw, making the added mineral part of the drinking experience.",
-        "<strong>Protein in the foam.</strong> Starbucks offers Protein Cold Foam as a topping customers can add to their usual cold drink. On a grande, the foam adds about 15 g of protein."
+        "<strong>Protein in the coffee.</strong> Luckin’s High-Protein Americano blends protein peptide powder into black coffee. Its menu lists about 8.1 g of protein and 44 kcal for a large hot cup with no extra sugar."
       ],
-      "source": {
-        "label": "Luckin menu and supplied product materials; Starbucks press release",
-        "url": "https://about.starbucks.com/press/2025/starbucks-goes-all-in-on-protein-announces-arrival-of-new-protein-lattes-and-protein-cold-foam-to-the-menu/"
-      },
       "media": [
         {
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/luckin-high-protein-americano-menu.webp",
           "alt": "Luckin menu showing a large hot High-Protein Americano"
-        },
+        }
+      ],
+      "source": {
+        "label": "Luckin menu and supplied product materials"
+      }
+    },
+    {
+      "category": "coffee-tea",
+      "trend": "nutrient-enriched-coffee",
+      "id": "luckin-potassium-straw-americano",
+      "brand": "Luckin Coffee 瑞幸",
+      "name": "Coconut Water Americano with Potassium-Enriched Straw",
+      "features": [
+        "<strong>Potassium in the straw.</strong> Luckin pairs its Coconut Water Americano with a potassium-enriched straw. The beads are visible through the clear straw, making the added mineral part of the drinking experience."
+      ],
+      "media": [
         {
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/luckin-potassium-straw.webp",
           "alt": "Visible beads inside the clear straw served with a Luckin Coconut Water Americano"
-        },
+        }
+      ],
+      "source": {
+        "label": "Luckin menu and supplied product materials"
+      }
+    },
+    {
+      "category": "coffee-tea",
+      "trend": "nutrient-enriched-coffee",
+      "id": "starbucks-protein-cold-foam",
+      "brand": "Starbucks",
+      "name": "Protein Cold Foam",
+      "features": [
+        "<strong>Protein in the foam.</strong> Starbucks offers Protein Cold Foam as a topping customers can add to their usual cold drink. On a grande, the foam adds about 15 g of protein."
+      ],
+      "media": [
         {
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/starbucks-protein-cold-foam-range.webp",
           "alt": "Starbucks protein beverage range with cold foam toppings"
         }
-      ]
+      ],
+      "source": {
+        "label": "Starbucks press release",
+        "url": "https://about.starbucks.com/press/2025/starbucks-goes-all-in-on-protein-announces-arrival-of-new-protein-lattes-and-protein-cold-foam-to-the-menu/"
+      }
     },
     {
       "id": "buoy-liquid-electrolyte-drops",
@@ -3874,14 +3896,14 @@
       ],
       "media": [
         {
-          "type": "video",
-          "src": "media/positive-hotel-camera-ready-coffee.mp4",
-          "poster": "media-webp/positive-hotel-camera-ready-coffee-poster.webp"
-        },
-        {
           "type": "image",
           "src": "media-webp/positive-hotel-camera-ready-coffee.webp",
           "alt": "POSITIVE HOTEL Mint Dark Chocolate and Raspberry Sorbet coffee pouches"
+        },
+        {
+          "type": "video",
+          "src": "media/positive-hotel-camera-ready-coffee.mp4",
+          "poster": "media-webp/positive-hotel-camera-ready-coffee-poster.webp"
         }
       ]
     },
@@ -3969,7 +3991,7 @@
     {
       "id": "yuanqi-daren-rose-essence-heat-patches",
       "category": "pain-relief",
-      "trend": "wearable-heat-patches",
+      "trend": "pain-relief-beautification",
       "brand": "Yuanqi Daren 元气达人",
       "name": "Damask Rose Self-Heating Patches",
       "features": [
@@ -4049,7 +4071,7 @@
     {
       "id": "hello-whipped-toothpaste",
       "category": "oral-care",
-      "trend": "disruptive-format",
+      "trend": "oral-beautification",
       "brand": "hello",
       "name": "Whipped Fluoride Toothpaste",
       "features": [
