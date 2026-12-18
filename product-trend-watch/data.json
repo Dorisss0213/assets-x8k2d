@@ -207,7 +207,7 @@
     },
     {
       "id": "wearable-heat-patches",
-      "category": "home-textile",
+      "category": "pain-relief",
       "name": "Wearable Heat Patches",
       "summary": "Single-use heat patches borrow from skincare, with rose essence ampoules, playful prints and shapes tailored to different parts of the body."
     },
@@ -3963,7 +3963,7 @@
     },
     {
       "id": "yuanqi-daren-rose-essence-heat-patches",
-      "category": "home-textile",
+      "category": "pain-relief",
       "trend": "wearable-heat-patches",
       "brand": "Yuanqi Daren 元气达人",
       "name": "Damask Rose Self-Heating Patches",
