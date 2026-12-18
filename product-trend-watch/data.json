@@ -144,7 +144,7 @@
       "id": "jewellery-led-wearables",
       "category": "consumer-tech",
       "name": "Jewellery-Led Wearables",
-      "summary": "Smart rings, gem-style ear clips and modular jewellery designed to work with everyday outfits, plus screenless trackers styled with swappable bands and clip-on charms."
+      "summary": "Smart rings, gem-like earbuds, adjustable earplugs and screenless trackers bring everyday functions to jewellery, from sleep tracking to noise control."
     },
     {
       "id": "interchangeable-accessories",
@@ -199,6 +199,12 @@
       "category": "consumer-tech",
       "name": "At-Home Blood Testing",
       "summary": "Upper-arm collectors fill a small tube at home. The sample goes to a lab by mail or into a countertop analyzer for results in minutes."
+    },
+    {
+      "id": "wearable-heat-patches",
+      "category": "home-textile",
+      "name": "Wearable Heat Patches",
+      "summary": "Single-use heat patches borrow from skincare, with rose essence ampoules, playful prints and shapes tailored to different parts of the body."
     }
   ],
   "products": [
@@ -3977,6 +3983,100 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/loop-earwear-colourwall.webp",
           "alt": "Two round white display stands holding fifteen Loop earplugs in pink, lilac, blue, apricot, red, mint, navy, cream, black, orange and burgundy"
+        }
+      ]
+    },
+    {
+      "id": "loop-switch-2-adjustable-earplugs",
+      "category": "consumer-tech",
+      "trend": "jewellery-led-wearables",
+      "brand": "Loop 律谱 (Belgium)",
+      "name": "Switch 2 Adjustable Earplugs",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A volume dial for your ears</mark></strong> — twist the ring to change modes without taking the earplugs out",
+        "<strong>Three mechanical settings</strong> — 20 dB for conversation, 23 dB for concerts, 26 dB for focus. No batteries or charging",
+        "<strong>Also in the range</strong> — <a href=\"https://www.swarovski.com/en-US/p-M5746072/LOOP-Experience-2-Earplugs?variantID=5746072\" target=\"_blank\" rel=\"noopener\">Swarovski × Loop Experience 2</a> with crystal accents (US$129 list price, US$34.95 for the standard pair)"
+      ],
+      "price": "US$59.95 / pair (Switch 2)",
+      "source": {
+        "label": "Loop US",
+        "url": "https://us.loopearplugs.com/products/switch"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/loop-switch-2-emerald-pair.webp",
+          "alt": "Emerald Loop Switch 2 earplugs showing the rotating ring and mode markings",
+          "pos": "50% 0%"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/loop-switch-2-dial.webp",
+          "alt": "Side view of the Switch 2 dial and the three mode indicators"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/loop-switch-2-in-ear.webp",
+          "alt": "Emerald Switch 2 worn in the ear, with the dial facing out",
+          "pos": "50% 0%"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/loop-swarovski-experience-2-crystals.webp",
+          "alt": "Swarovski × Loop Experience 2 crystal edition",
+          "pos": "50% 45%"
+        }
+      ]
+    },
+    {
+      "id": "yuanqi-daren-rose-essence-heat-patches",
+      "category": "home-textile",
+      "trend": "wearable-heat-patches",
+      "brand": "Yuanqi Daren 元气达人",
+      "name": "Damask Rose Self-Heating Patches",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A rose essence ampoule with every patch</mark></strong> — squeeze it onto the flower-shaped pad before applying",
+        "<strong>Targeted warmth</strong> — single-use patches for the shoulders, lower back or abdomen",
+        "<strong>Beyond the rose patch</strong> — printed wraps shaped for the neck, knees, ankles and waist"
+      ],
+      "price": "From CN¥69 / box of 5 patches",
+      "sales": "10K+ buyers each for several styles · 550K store followers <span class=\"hedge\">(Taobao store and listings, brand range)</span>",
+      "source": {
+        "label": "Yuanqi Daren flagship store",
+        "url": "https://detail.youzan.com/show/goods?alias=361pbuitxohbmow"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/yuanqi-daren-rose-essence-ampoule.webp",
+          "alt": "Rose essence being squeezed from a single-use ampoule onto the flower-shaped heat patch"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/yuanqi-daren-rose-patch-box.webp",
+          "alt": "Box of five Damask rose heat patches with the printed patch and individually wrapped ampoule"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/yuanqi-daren-rose-patch-placement.webp",
+          "alt": "Brand illustrations showing where the rose patches fit on the neck, shoulders and back",
+          "pos": "50% 0%"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/yuanqi-daren-heat-patch-range.webp",
+          "alt": "Tmall listings for the shoulder, knee, ankle and neck patches with buyer counts by style"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/yuanqi-daren-waist-wrap.webp",
+          "alt": "Printed abdominal heat wrap in the Yuanqi Daren range",
+          "pos": "50% 5%"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/yuanqi-daren-back-patch.webp",
+          "alt": "A long warming patch shaped to fit the back"
         }
       ]
     }
