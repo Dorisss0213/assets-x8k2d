@@ -35,6 +35,11 @@
       "id": "consumer-tech",
       "name": "Consumer Tech",
       "emoji": "💍"
+    },
+    {
+      "id": "pain-relief",
+      "name": "Pain Relief",
+      "emoji": "🩹"
     }
   ],
   "trends": [
@@ -205,6 +210,12 @@
       "category": "home-textile",
       "name": "Wearable Heat Patches",
       "summary": "Single-use heat patches borrow from skincare, with rose essence ampoules, playful prints and shapes tailored to different parts of the body."
+    },
+    {
+      "id": "pain-relief-beautification",
+      "category": "pain-relief",
+      "name": "Beautification",
+      "summary": "Personal-care packaging, fragrance and application formats that make everyday relief feel more approachable. Cooling and soothing references are distinguished from medicated pain relief."
     }
   ],
   "products": [
@@ -4077,6 +4088,34 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/yuanqi-daren-back-patch.webp",
           "alt": "A long warming patch shaped to fit the back"
+        }
+      ]
+    },
+    {
+      "id": "pastel-fruity-balm-stick",
+      "category": "pain-relief",
+      "trend": "pain-relief-beautification",
+      "brand": "PASTEL (Thailand)",
+      "name": "Fruity Cooling Balm Stick",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Deodorant-style balm stick</mark></strong> — slide to unlock, flip open the cap and apply directly to the skin.",
+        "<strong>Cooling comfort &amp; fruity scents</strong> — the balm itself is for cooling and soothing, with mango, orange and mixed berry scent options.",
+        "<strong>For ZURU</strong> — we could borrow the packaging and application format, replace the contents with a Tiger Balm-style pain-relief formula, and explore adding a more appealing scent."
+      ],
+      "source": {
+        "label": "PASTEL Balm Stick · Lotus’s Thailand",
+        "url": "https://www.lotuss.com/en/product/75620515"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "media-webp/pastel-balm-stick-fruity-range.webp",
+          "alt": "PASTEL cooling balm sticks in orange, mixed berry and mango scent options with colourful deodorant-style cases"
+        },
+        {
+          "type": "image",
+          "src": "media-webp/pastel-balm-stick-flip-open.webp",
+          "alt": "PASTEL balm stick held in a hand with the purple cover flipped open to reveal the white balm and the slide-to-open instructions"
         }
       ]
     }
