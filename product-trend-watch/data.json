@@ -71,7 +71,7 @@
       "id": "disruptive-format",
       "category": "oral-care",
       "name": "New Formats in Oral Care",
-      "summary": "Bubbling candies, burst liquid capsules, chewable and foaming mouthwash, hands-free floss, bubble-jet toothbrushes, IP-collaboration gel toothpaste and auto-restringing flossers that refill from a replaceable capsule."
+      "summary": "From toothpaste that pipes like frosting to mouthwash you can chew, new formats change how people brush, floss and freshen their breath."
     },
     {
       "id": "oral-beautification",
@@ -4116,6 +4116,45 @@
           "type": "image",
           "src": "media-webp/pastel-balm-stick-flip-open.webp",
           "alt": "PASTEL balm stick held in a hand with the purple cover flipped open to reveal the white balm and the slide-to-open instructions"
+        }
+      ]
+    },
+    {
+      "id": "hello-whipped-toothpaste",
+      "category": "oral-care",
+      "trend": "disruptive-format",
+      "brand": "hello",
+      "name": "Whipped Fluoride Toothpaste",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Pipes like frosting</mark></strong> — a star-shaped nozzle creates a ridged swirl on the brush",
+        "<strong>Less mess in the cap</strong> — the nozzle draws excess paste back in after each squeeze",
+        "<strong>Fast-foaming formula</strong> — two flavors, Mellow Mint Dream and Peppermint Stick"
+      ],
+      "price": "US$5.96 / 4 oz (113 g) tube",
+      "source": {
+        "label": "Walmart US · Mellow Mint Dream",
+        "url": "https://www.walmart.com/ip/17963000947"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/hello-whipped-piped-swirl.webp",
+          "alt": "Lavender hello Whipped tube dispensing a ridged swirl of toothpaste"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/hello-whipped-nozzle-and-brush.webp",
+          "alt": "Close-up of the nozzle piping toothpaste onto a toothbrush"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/hello-whipped-mint-flavors.webp",
+          "alt": "Peppermint Stick in mint green and Mellow Mint Dream in lavender"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/hello-whipped-on-brush.webp",
+          "alt": "Whipped toothpaste holding its swirl on the bristles"
         }
       ]
     }
