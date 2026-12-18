@@ -18,7 +18,7 @@
     },
     {
       "id": "home-textile",
-      "name": "Home Textile",
+      "name": "Home Lifestyle",
       "emoji": "🛏️"
     },
     {
@@ -3238,40 +3238,6 @@
       ]
     },
     {
-      "id": "qicobay-upflosser-c1s",
-      "category": "oral-care",
-      "trend": "disruptive-format",
-      "brand": "QicoBay",
-      "name": "UpFlosser C1S — Auto-Restringing Flosser with Refill Capsules",
-      "features": [
-        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A flosser that restrings itself</mark></strong> — press the button and fresh floss feeds out of a replaceable capsule, then reels back in, so one 90-use capsule replaces some 90 floss picks",
-        "<strong>Colour and flavour come as a set</strong> — the C1S runs in nine colours, and the limited Rainbow Collection gift box pairs seven of them with seven natural flavours (out of stock, open for back-order)",
-        "<strong>Price</strong> — US$29.00 per flosser with one capsule and a case, up to US$199.00 for the seven-piece Rainbow Collection; refills US$15.00 for three or US$28.00 for six"
-      ],
-      "sales": "3.8/5 from 190 ratings and 50+ bought in past month on Amazon US <span class=\"hedge\">(ASIN B0DCZNV3DD, #430 in Dental Floss)</span> · the 2023 Kickstarter for the original C1 raised US$52,665 from 860 backers",
-      "source": {
-        "label": "QicoBay official product page and Amazon US listing",
-        "url": "https://qicobay.com/products/qicobay-c1s-flosser"
-      },
-      "media": [
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/qicobay-c1s-flosser-inuse.webp",
-          "alt": "A person holding the QicoBay C1S flosser mid-use, with the floss extended from the body and the capsule window visible"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/qicobay-c1s-rainbow-collection.webp",
-          "alt": "The C1S Rainbow Collection gift box open to show seven flossers in purple, blue, green, cyan, sand yellow, orange and lava red, with the printed slogan 'Every Smile Deserves a Rainbow'"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/qicobay-c1s-flosser-lava-red.webp",
-          "alt": "The QicoBay C1S flosser in Lava Red on a white background, showing the capsule window and the round metal push button"
-        }
-      ]
-    },
-    {
       "id": "powerdot-duo-red",
       "category": "consumer-tech",
       "trend": "electrical-stimulation-wearables",
@@ -3308,50 +3274,6 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/powerdot-duo-red-in-box.webp",
           "alt": "PowerDot Duo Red kit laid out on white: carry case, storage box, four lead cables, electrode pads, instruction booklet and a replacement PADS pouch"
-        }
-      ]
-    },
-    {
-      "id": "inne-ifocus-dha",
-      "category": "supplement",
-      "trend": "disruptive-format-supplement",
-      "brand": "inne 因你 (Germany)",
-      "name": "iFocus DHA Day & Night — 60 Fish-Shaped Softgels",
-      "features": [
-        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A fish for the day, a fish for the night</mark></strong> — 60 fish-shaped chewable softgels in a daytime orange (Focus) and a nighttime dark-chocolate (Memory) formula, one each morning and night",
-        "<strong>Same DHA base, different third act</strong> — 250 mg DHA and 50 mg phosphatidylserine each; day adds 35 mg L-tyrosine, night 30 mg Bacopa monnieri <span class=\"hedge\">(pack says L-tyrosine, site says L-lysine)</span>",
-        "<strong>Price</strong> — CN¥278 per 60-softgel case on JD.com (CN¥744 for three cases), CN¥278-315 on Tmall Global (JD China reference, 14 Dec 2026)"
-      ],
-      "sales": "<strong>No.1 in JD.com's DHA best-seller ranking</strong> <span class=\"hedge\">(JD.com category ranking)</span> · review counts across JD.com listing pages range from 10,000 to 500,000+ <span class=\"hedge\">(listing)</span> · also sold at Watsons China <span class=\"hedge\">(retail material)</span>",
-      "source": {
-        "label": "inne 因你 iFocus DHA official product page and JD.com listing",
-        "url": "https://inne.com/products/inne-ifocus-dha"
-      },
-      "media": [
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/inne-ifocus-dha-box.webp",
-          "alt": "A hand holding two stacked inne boxes: the blue MEMORY pack with a moon icon and Great Taste badge on top of the orange-to-yellow iFocus DHA pack with a sun icon, labelled 60 chewable softgels"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/inne-ifocus-dha-hero.webp",
-          "alt": "Watsons exam-season poster showing the blue MEMORY and orange FOCUS inne boxes beside two blister packs of black and cream fish-shaped softgels"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/inne-ifocus-dha-nutrients.webp",
-          "alt": "Two fish-shaped softgels, black and cream, held between fingers above the pack's dose panel listing 250 mg DHA, 50 mg phosphatidylserine and 35 mg L-tyrosine for the day softgel and 30 mg Bacopa monnieri extract for the night softgel"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/inne-ifocus-dha-softgels.webp",
-          "alt": "Two silver blister sheets held in a hand, each holding six fish-shaped softgels in black and yellow"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/inne-ifocus-dha-focus-season.webp",
-          "alt": "A torn blister sheet held open with one black softgel pushed out and a yellow one still seated, on a Watsons poster about a split morning and evening formula"
         }
       ]
     },
@@ -3482,7 +3404,7 @@
       "category": "snacking",
       "trend": "high-fibre-snacks",
       "brand": "邻小言 (LIN XIAO YAN)",
-      "name": "口袋苹果吐司（果糕）— Apple-and-Egg Fruit-Cake Toast",
+      "name": "High Fiber Apple-and-Egg Fruit-Cake Toast",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Twice the fibre of kale</mark></strong> — the brand's own chart puts 100g of the toast at 9.1g of dietary fibre against 3.7g for 100g of kale, and every pouch is printed with 53.7mg of vitamin C per 100g",
         "<strong>Only apples and eggs</strong> — the ingredient list reads apple and egg and nothing else, with apple at 95% or more; no flour, no sucrose, no preservatives and no added sugar",
@@ -3517,7 +3439,7 @@
       "category": "snacking",
       "trend": "high-fibre-snacks",
       "brand": "Veggie Vice",
-      "name": "Freeze-Dried Veggie Chips — Zucchini Sea Salt and Broccoli Sour Cream & Onion",
+      "name": "High Fiber Freeze-Dried Veggie Chips — Zucchini Sea Salt and Broccoli Sour Cream & Onion",
       "features": [
         "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A chip that is just vegetables</mark></strong> — thinly sliced zucchini is freeze-dried crisp and seasoned only with sea salt, so the ingredient list reads zucchini and sea salt, with no oil, starch or filler",
         "<strong>Fibre you can count</strong> — one 0.7oz bag is 60 calories with 4g of dietary fibre and 4g of protein, and the broccoli pack claims a full pound of broccoli per 1oz bag",
