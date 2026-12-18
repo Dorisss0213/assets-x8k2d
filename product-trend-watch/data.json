@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "categories": [
     {
       "id": "supplement",
@@ -175,12 +175,6 @@
       "category": "consumer-tech",
       "name": "Electrical Stimulation Wearables",
       "summary": "Wrist-worn devices marketed for targeted electrical stimulation to address everyday needs such as travel-related nausea, fatigue and focus, beyond health tracking — extending into body-wired pod systems where the app guides muscle training, recovery and pain-relief programmes."
-    },
-    {
-      "id": "wearable-health-monitoring",
-      "category": "consumer-tech",
-      "name": "Wearable Health Monitoring",
-      "summary": "Body-worn monitors for babies — soft socks and clip-on bands reading pulse rate, oxygen level or abdominal movement, plus bedside hardware that raises colour-coded alerts."
     },
     {
       "id": "high-fibre-snacks",
@@ -3301,50 +3295,6 @@
       ]
     },
     {
-      "id": "owlet-dream-sock",
-      "category": "consumer-tech",
-      "trend": "wearable-health-monitoring",
-      "brand": "Owlet",
-      "name": "Dream Sock — FDA-Cleared Smart Baby Monitor",
-      "features": [
-        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">First FDA-cleared baby monitor</mark></strong> — a sensor in a soft fabric sock reads pulse rate and oxygen saturation, the first over-the-counter medical-grade pulse oximeter cleared for infants <span class=\"hedge\">(Owlet)</span>",
-        "<strong>Alerts without checking the phone</strong> — the bedside base station flashes red when pulse rate or oxygen leaves the preset zone, while the app adds sleep cycles <span class=\"hedge\">(brand claim)</span>",
-        "<strong>Price</strong> — US$299.99 for the Dream Sock, sensor, four fabric socks and base station (owletcare.com); monitoring itself needs no subscription"
-      ],
-      "sales": "<strong>4.4/5 from 2,751 reviews</strong> on owletcare.com <span class=\"hedge\">(listing)</span> · 4.0/5 from 5,552 ratings and 200+ bought in past week on Amazon <span class=\"hedge\">(ASIN B09NCGQSY9)</span> · No.4 in Baby Monitors and No.429 in Baby on Amazon <span class=\"hedge\">(Amazon rank)</span>",
-      "source": {
-        "label": "Owlet Dream Sock product page and Amazon listing",
-        "url": "https://owletcare.com/products/owlet-dream-sock"
-      },
-      "media": [
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/owlet-dream-sock-hero.webp",
-          "alt": "Mint green Owlet Dream Sock fabric sock with the round sensor pod, next to floating readouts of 91 bpm pulse rate and 98% oxygen, with FDA-Cleared and HSA/FSA Eligible badges"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/owlet-dream-sock-inuse.webp",
-          "alt": "Baby's foot wearing the mint Dream Sock sensor with a live health readout of 119 bpm pulse rate and 100% oxygen"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/owlet-dream-sock-sleep-cycles.webp",
-          "alt": "Sleeping baby in a crib with a sleep-cycle timeline showing awake, light and deep stages across the night"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/owlet-dream-sock-alerts.webp",
-          "alt": "Four base station light states explained: slow pulsing green for active monitoring, flashing red for out-of-zone pulse rate or oxygen, flashing yellow for poor sensor placement and solid blue for low battery"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/owlet-dream-sock-connectivity.webp",
-          "alt": "Round base station on a wooden table with callouts for the primary notification source, 2.4 GHz Wi-Fi requirement and Bluetooth connection to the Dream Sock sensor"
-        }
-      ]
-    },
-    {
       "id": "inne-ifocus-dha",
       "category": "supplement",
       "trend": "disruptive-format-supplement",
@@ -3385,50 +3335,6 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/inne-ifocus-dha-focus-season.webp",
           "alt": "A torn blister sheet held open with one black softgel pushed out and a yellow one still seated, on a Watsons poster about a split morning and evening formula"
-        }
-      ]
-    },
-    {
-      "id": "sense-u-pro-clip-on-baby-monitor",
-      "category": "consumer-tech",
-      "trend": "wearable-health-monitoring",
-      "brand": "Sense-U",
-      "name": "Sense-U Pro — Clip-On Baby Movement Monitor",
-      "features": [
-        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Reads the cause, not the symptom</mark></strong> — clipped to the diaper, it tracks abdominal movement, sleep position and feeling temperature instead of heart rate <span class=\"hedge\">(brand claim)</span>",
-        "<strong>Wakes the baby before it alarms you</strong> — 15 seconds without abdominal movement triggers a gentle vibration to rouse the baby; rollover and overheating trigger a loud alarm and an app alert <span class=\"hedge\">(brand claim)</span>",
-        "<strong>Price</strong> — US$172 for the Bluetooth version, list US$264 (shop.sense-u.com); US$158 for the Long Range version, list US$224; sleep analysis is free"
-      ],
-      "sales": "Award-winning (brand claim, 2018 iF Design Award) <span class=\"hedge\">(Sense-U)</span> · 200+ bought in past month on Amazon <span class=\"hedge\">(ASIN B089NQKWP6)</span> · 4.0/5 on Amazon across 1,300+ ratings <span class=\"hedge\">(ASIN listing)</span>",
-      "source": {
-        "label": "Sense-U Pro Baby Monitor product page and Amazon listing",
-        "url": "https://shop.sense-u.com/products/baby-monitor"
-      },
-      "media": [
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/sense-u-pro-clip-on-baby-monitor.webp",
-          "alt": "Baby lying on a bed wearing the small white Sense-U Pro clip-on monitor on the diaper, surrounded by callouts for easy clip-on design, abdominal movement, arousal vibration and audible alarms, rollover and overheating alerts, real-time app notifications and sleep status and quality analysis"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/sense-u-pro-alert-vibration.webp",
-          "alt": "Baby sleeping on a bed with the Sense-U Pro clipped to the diaper, under the heading Arousal Vibration and Audible Alarm, triggered by no abdominal movement, with a 15-second gentle vibration to wake the baby and a 20-second loud sound to notify parents"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/sense-u-pro-sleep-analysis.webp",
-          "alt": "Hand holding a phone showing the Sense-U Baby app sleep report with deep sleep 6 hours 43 minutes, light sleep 5 hours 30 minutes, two wakeups, average abdominal movement 32 per minute and average feeling temperature 90.2 degrees Fahrenheit"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/sense-u-pro-device-and-app-alert.webp",
-          "alt": "Split view showing a baby wearing the clip-on monitor with a green status light and the phone app raising a Slow Abdominal Movement alert, with a note to check the baby is okay and properly worn"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/sense-u-pro-app-readings.webp",
-          "alt": "Phone showing the Sense-U Baby app with a Pro Baby Monitor panel reading breathing 28 per minute and feeling temperature 76.8 degrees Fahrenheit, and a sleep chart of 12 hours 28 minutes split into deep, light and awake stages, next to the white Sense-U clip-on device"
         }
       ]
     },
