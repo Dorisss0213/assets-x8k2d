@@ -96,7 +96,7 @@
       "id": "sleep-aid",
       "category": "home-textile",
       "name": "Bedding & Sleep Accessories",
-      "summary": "Supportive pillows and waist belts, stay-put sheets, temperature-regulating quilts, weighted and steam eye masks, sleep hoods, character earplugs with carry cases, warming earplugs with replaceable heat inserts, and inflatable travel neck pillows with character pumps and storage cases."
+      "summary": "Supportive pillows and waist belts, stay-put sheets, temperature-regulating quilts, weighted and steam eye masks, sleep hoods, character earplugs with carry cases, warming earplugs with replaceable heat inserts, and inflatable travel neck pillows with character pumps and storage cases, and reusable silicone earplugs restyled as fashion jewellery with Swarovski-crystal and celebrity colourways."
     },
     {
       "id": "disruptive-format-snacking",
@@ -3938,6 +3938,45 @@
           "type": "image",
           "src": "media-webp/positive-hotel-camera-ready-coffee.webp",
           "alt": "POSITIVE HOTEL Mint Dark Chocolate and Raspberry Sorbet coffee pouches"
+        }
+      ]
+    },
+    {
+      "id": "loop-earwear-earplugs",
+      "category": "home-textile",
+      "trend": "sleep-aid",
+      "brand": "Loop 律谱 (Belgium)",
+      "name": "Loop Earwear — Belgian Earplugs as Jewellery",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Earplugs restyled as jewellery</mark></strong> — a Belgian brand selling &quot;earwear&quot; like sunglasses for your ears, in Paris Hilton pink or Swarovski crystals set in 3D-printed bezels",
+        "<strong>Five families, one fashion platform</strong> — Dream for 27 dB sleep, Switch 2 on a three-mode dial at 26/23/20 dB, and Swarovski or Paris Pink colourways for daily noise",
+        "<strong>Price</strong> — CN¥244–278 on the Loop Tmall flagship store in Shanghai, or €19.95–€54.95 on Loop's own EU store; the Swarovski x Loop Experience 2 limited edition at €119 / $129"
+      ],
+      "sales": "14M+ Loopers served worldwide <span class=\"hedge\">(brand-reported)</span> · Over 10 million earplug sets sold across 150+ countries <span class=\"hedge\">(brand)</span> · 4.6/5 from 6,827 reviews on the Swarovski edition <span class=\"hedge\">(brand)</span>",
+      "source": {
+        "label": "Loop Earplugs official store and press releases",
+        "url": "https://www.loopearplugs.com/pages/about-us"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/loop-earwear-family.webp",
+          "alt": "The Loop Earplugs family on display under the Loop logo and Belgian flag, with purple, yellow, emerald, brown, green and grey sets in colour-matched boxes, beside a red card showing the Christmas custom pattern"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/loop-earwear-swarovski.webp",
+          "alt": "Swarovski x Loop Experience 2 earplugs in glossy chrome, set with Swarovski crystals in 3D-printed bezels on white silicone tips, under the words Back for a limited time only"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/loop-earwear-paris-hilton.webp",
+          "alt": "Paris Hilton x Loop Engage 2 earplugs in translucent pink on a pink gradient, captioned with four selling points in Chinese and the loop x Paris mark"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/loop-earwear-colourwall.webp",
+          "alt": "Two round white display stands holding fifteen Loop earplugs in pink, lilac, blue, apricot, red, mint, navy, cream, black, orange and burgundy"
         }
       ]
     }
