@@ -37,6 +37,11 @@
       "emoji": "💍"
     },
     {
+      "id": "at-home-diagnostic-testing",
+      "name": "At-Home Diagnostic Testing",
+      "emoji": "🧪"
+    },
+    {
       "id": "pain-relief",
       "name": "Pain Relief",
       "emoji": "🩹"
@@ -201,7 +206,7 @@
     },
     {
       "id": "at-home-blood-testing",
-      "category": "consumer-tech",
+      "category": "at-home-diagnostic-testing",
       "name": "At-Home Blood Testing",
       "summary": "Upper-arm collectors fill a small tube at home. The sample goes to a lab by mail or into a countertop analyzer for results in minutes."
     },
@@ -3785,7 +3790,7 @@
     },
     {
       "id": "mgi-bloomics",
-      "category": "consumer-tech",
+      "category": "at-home-diagnostic-testing",
       "trend": "at-home-blood-testing",
       "brand": "MGI (China)",
       "name": "Bloomics — Mail-In Blood Collection Kit",
@@ -3818,7 +3823,7 @@
     },
     {
       "id": "juce-home-blood-testing",
-      "category": "consumer-tech",
+      "category": "at-home-diagnostic-testing",
       "trend": "at-home-blood-testing",
       "brand": "JUCE (China)",
       "name": "CX1 Blood Collector with C2 and J2 Home Analyzers",
