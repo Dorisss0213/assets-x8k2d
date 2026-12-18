@@ -3912,16 +3912,16 @@
       "category": "home-textile",
       "trend": "sleep-aid",
       "brand": "Loop 律谱 (Belgium)",
-      "name": "Loop Earwear — Belgian Earplugs as Jewellery",
+      "name": "Switch 2 Adjustable Earplugs",
       "features": [
-        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Earplugs restyled as jewellery</mark></strong> — a Belgian brand selling &quot;earwear&quot; like sunglasses for your ears, in Paris Hilton pink or Swarovski crystals set in 3D-printed bezels",
-        "<strong>Five families, one fashion platform</strong> — Dream for 27 dB sleep, Switch 2 on a three-mode dial at 26/23/20 dB, and Swarovski or Paris Pink colourways for daily noise",
-        "<strong>Price</strong> — CN¥244–278 on the Loop Tmall flagship store in Shanghai, or €19.95–€54.95 on Loop's own EU store; the Swarovski x Loop Experience 2 limited edition at €119 / $129"
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A volume dial for your ears</mark></strong> — twist the ring to change modes without taking the earplugs out",
+        "<strong>Three mechanical settings</strong> — 20 dB for conversation, 23 dB for concerts, 26 dB for focus. No batteries or charging",
+        "<strong>Also in the range</strong> — <a href=\"https://www.swarovski.com/en-US/p-M5746072/LOOP-Experience-2-Earplugs?variantID=5746072\" target=\"_blank\" rel=\"noopener\">Swarovski × Loop Experience 2</a> with crystal accents (US$129 list price, US$34.95 for the standard pair)"
       ],
-      "sales": "14M+ Loopers served worldwide <span class=\"hedge\">(brand-reported)</span> · Over 10 million earplug sets sold across 150+ countries <span class=\"hedge\">(brand)</span> · 4.6/5 from 6,827 reviews on the Swarovski edition <span class=\"hedge\">(brand)</span>",
+      "price": "US$59.95 / pair (Switch 2)",
       "source": {
-        "label": "Loop Earplugs official store and press releases",
-        "url": "https://www.loopearplugs.com/pages/about-us"
+        "label": "Loop US",
+        "url": "https://us.loopearplugs.com/products/switch"
       },
       "media": [
         {
@@ -3943,48 +3943,6 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/loop-earwear-colourwall.webp",
           "alt": "Two round white display stands holding fifteen Loop earplugs in pink, lilac, blue, apricot, red, mint, navy, cream, black, orange and burgundy"
-        }
-      ]
-    },
-    {
-      "id": "loop-switch-2-adjustable-earplugs",
-      "category": "consumer-tech",
-      "trend": "jewellery-led-wearables",
-      "brand": "Loop 律谱 (Belgium)",
-      "name": "Switch 2 Adjustable Earplugs",
-      "features": [
-        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A volume dial for your ears</mark></strong> — twist the ring to change modes without taking the earplugs out",
-        "<strong>Three mechanical settings</strong> — 20 dB for conversation, 23 dB for concerts, 26 dB for focus. No batteries or charging",
-        "<strong>Also in the range</strong> — <a href=\"https://www.swarovski.com/en-US/p-M5746072/LOOP-Experience-2-Earplugs?variantID=5746072\" target=\"_blank\" rel=\"noopener\">Swarovski × Loop Experience 2</a> with crystal accents (US$129 list price, US$34.95 for the standard pair)"
-      ],
-      "price": "US$59.95 / pair (Switch 2)",
-      "source": {
-        "label": "Loop US",
-        "url": "https://us.loopearplugs.com/products/switch"
-      },
-      "media": [
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/loop-switch-2-emerald-pair.webp",
-          "alt": "Emerald Loop Switch 2 earplugs showing the rotating ring and mode markings",
-          "pos": "50% 0%"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/loop-switch-2-dial.webp",
-          "alt": "Side view of the Switch 2 dial and the three mode indicators"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/loop-switch-2-in-ear.webp",
-          "alt": "Emerald Switch 2 worn in the ear, with the dial facing out",
-          "pos": "50% 0%"
-        },
-        {
-          "type": "image",
-          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/loop-swarovski-experience-2-crystals.webp",
-          "alt": "Swarovski × Loop Experience 2 crystal edition",
-          "pos": "50% 45%"
         }
       ]
     },
