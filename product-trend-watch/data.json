@@ -88,7 +88,7 @@
       "id": "disruptive-format-coffee-tea",
       "category": "coffee-tea",
       "name": "Instant Coffee & Tea Formats",
-      "summary": "Coffee paste in a tube, nitro coffee concentrate, pressed tea shapes and freeze-dried blocks for coffee, tea and fruit tea."
+      "summary": "Coffee paste in a tube, nitro coffee concentrate, pressed tea shapes and freeze-dried blocks for coffee, tea and fruit tea, plus pocket-sized tins of Yunnan tea paste shaped as loose leaf balls, sold as randomised blind-box flavour assortments."
     },
     {
       "id": "playful-packaging",
@@ -4106,6 +4106,40 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/peace-balm-apply.webp",
           "alt": "A lilac Peace Balm roll-on held against a woman's neck, the PEACE BALM lettering clear on the bottle, with a teal earring and gold ring visible"
+        }
+      ]
+    },
+    {
+      "id": "fuxiaobai-pocket-tea-paste",
+      "category": "coffee-tea",
+      "trend": "disruptive-format-coffee-tea",
+      "brand": "Fuxiaobai 傅小白 事茶十二载 (Yunnan)",
+      "name": "Pocket Tea Paste — 12 Flavours in an 18 g Tin",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Tea paste in a tin small enough for a pocket</mark></strong> — 18 g of Yunnan tea concentrate in about 30 loose pieces, dropped into hot or cold water with no leaves and no brewing pot",
+        "<strong>Twelve teas, one blind-box tin</strong> — Osmanthus, blueberry, rose, jasmine, white-bean, white peach-coffee and tangerine-patch puer, plus five more, randomly packed so no tin is complete",
+        "<strong>Price</strong> — CN¥39.8 per 18 g pocket tin (¥79.6 list), CN¥90–93 per 60 g jar (¥79.2 with the coupon), on the brand's own Taobao store in Kunming"
+      ],
+      "sales": "10k+ yearly Taobao sales for the 12-flavour pocket tin <span class=\"hedge\">(brand store)</span> · 5000+ monthly on the mixed-flavour link <span class=\"hedge\">(brand store)</span> · 1000+ sold for the Nuomomo puer jar <span class=\"hedge\">(brand store)</span>",
+      "source": {
+        "label": "Fuxiaobai Taobao store listing",
+        "url": "https://www.taouq.com/id-9zzb9Qg5uBtOKKRza5pC22qCQt6-vz2ooBs8rOBOX4MtOo"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/fuxiaobai-pocket-tea-paste.webp",
+          "alt": "A hand holds an open white tin of individually wrapped tea-paste balls in gold, purple, blue, green, silver and pink, with speech bubbles naming the white-bean, jasmine and rose variants, beside a white stick marked Fuxiaobai Pocket Tea Paste, 18 g"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/fuxiaobai-tea-paste-flavours.webp",
+          "alt": "The product information sheet for Fuxiaobai Pocket Tea Paste, listing name, 18 g specification of about 30 pieces, Yunnan Kunming origin and cool dry storage, above a grid of the twelve flavour variants with their tea names"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/fuxiaobai-pocket-tea-paste-hand.webp",
+          "alt": "A hand holding the white Fuxiaobai Pocket Tea Paste stick against a grey sweater and denim jeans, with the pocket tea paste series label at the top"
         }
       ]
     }
