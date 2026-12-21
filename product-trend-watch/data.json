@@ -94,7 +94,7 @@
       "id": "playful-packaging",
       "category": "coffee-tea",
       "name": "Playful Packaging",
-      "summary": "Freeze-dried coffee turned into a toy — gashapon machines, keyboards, collectible cubes — packaging itself becomes the reason to buy, gift and post."
+      "summary": "Freeze-dried coffee turned into a toy — gashapon machines, keyboards, collectible cubes — packaging itself becomes the reason to buy, gift and post, and tea gift boxes built as storybooks and as make-up palettes, with tea pressed into blush and eyeshadow pans and lined with velvet and gold trinkets."
     },
     {
       "id": "beautification",
@@ -4179,6 +4179,46 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/amuri-balm-lemongrass-lime.webp",
           "alt": "Green Lemongrass and Kaffir Lime balm with a silicone clip"
+        }
+      ]
+    },
+    {
+      "id": "blanbunny-tea-gift-box-packing",
+      "category": "coffee-tea",
+      "trend": "playful-packaging",
+      "brand": "Blanbunny 布兰兔 (Hangzhou)",
+      "name": "Tea Books and Makeup-Pan Gift Boxes",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Book-shaped packaging</mark></strong> — a hardback reading Tea Showcase Box that opens into a drawer of wrapped teas and a house-shaped tin, both drawn as Candy Dream Metropolis, CN¥75.6 on Tmall",
+        "<strong>Tea pressed into a makeup palette</strong> — four floral white-tea cakes in blush pans, one a gold star, above eight fruit tea bricks in eyeshadow slots, CN¥86.9 for 48 g",
+        "<strong>Seven dessert flavours, no repeat all week</strong> — honey madeleine, tiramisu, moonlit cheese, mocha cocoa, milk caramel, cream strawberry and rose lychee, a seven-window box on Tmall",
+        "<strong>Tins in black velvet with a wearable filter</strong> — a 250 g set seats twelve illustrated tins in a velvet tray beside a gold star pouch and a flower-shaped pendant, CN¥168–179"
+      ],
+      "sales": "54 brand-owned stores in China as of 2026 <span class=\"hedge\">(brand)</span> · 300+ SKUs from tea sourced in 20+ countries <span class=\"hedge\">(brand)</span> · German aroma-spraying and low-temperature freeze-cutting <span class=\"hedge\">(brand)</span>",
+      "source": {
+        "label": "Blanbunny brand site and Tmall, Youzan and Suning listings",
+        "url": "https://blanbunny.com/sy"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/blanbunny-tea-book-hero.webp",
+          "alt": "A dessert tea book gift box styled as a storybook, with the pink hardback case printed Tea Showcase Box above a pastel castle illustration, a pull-out drawer of wrapped teas, a house-shaped tin and a teacup on a pink pedestal"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/blanbunny-tea-book-gift-box-open.webp",
+          "alt": "A pink Candy Dream Metropolis box opened flat, its lid printed with the castle street scene, the upper tray holding four blush-pan tea cakes including a gold star pan and the lower tray seating eight eyeshadow-pan tea bricks in cut slots beside a gold tea spoon"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/blanbunny-tea-book-flavours.webp",
+          "alt": "A grid of seven dessert-flavoured teas on a pink background, each paired with a photograph of the dessert it evokes, from honey madeleine and tiramisu to cream strawberry and rose lychee"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/blanbunny-tea-book-hands.webp",
+          "alt": "An orange Candy Dream Metropolis case held open in two hands, the inner lid printed with the city name and four illustrated flavour vignettes, and twelve round tea tins plus a gold star pouch and a flower-shaped pendant nestled in black velvet lining"
         }
       ]
     }
