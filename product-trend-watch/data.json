@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "categories": [
     {
       "id": "supplement",
@@ -214,7 +214,7 @@
       "id": "pain-relief-beautification",
       "category": "pain-relief",
       "name": "Beautification",
-      "summary": "Personal-care packaging, fragrance and application formats that make everyday relief feel more approachable. Cooling and soothing references are distinguished from medicated pain relief."
+      "summary": "Personal-care packaging, fragrance and application formats that make everyday relief feel more approachable. Cooling and soothing references are distinguished from medicated pain relief, and medicated menthol-and-camphor roll-ons and fragrance-led discovery kits built for everyday relief."
     }
   ],
   "products": [
@@ -4062,6 +4062,50 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/hello-whipped-on-brush.webp",
           "alt": "Whipped toothpaste holding its swirl on the bristles"
+        }
+      ]
+    },
+    {
+      "id": "peace-labs-peace-balm-roll-on",
+      "category": "pain-relief",
+      "trend": "pain-relief-beautification",
+      "brand": "The Peace Labs (Canada)",
+      "name": "Peace Balm Roll-On — Cooling Muscle Relief",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Medicinal-strength relief in a roll-on</mark></strong> — 10% L-menthol and 3% camphor in a 50 ml applicator for headache, neck and back tension, pitched as a spa-scented alternative to painkillers",
+        "<strong>Five spa scents from a TCM-rooted formula</strong> — Eucalyptus for cooling clarity, Cedar Mist for grounding, Lavender for evening wind-down, Fresh Rain for a reset, plus a $160 Discovery Kit",
+        "<strong>Price</strong> — US$45 per 50 ml roll-on and $160 for the Discovery Kit on thepeacelabs.com; Canadian orders ship from Calgary, Alberta and US orders from Pennsylvania"
+      ],
+      "sales": "5.0/5 from 4 reviews on Cedar Mist <span class=\"hedge\">(brand store)</span> · Stocked in spas, boutiques and studios across Canada <span class=\"hedge\">(brand)</span> · Vegan, cruelty-free and 100% natural with sustainable packaging <span class=\"hedge\">(brand)</span>",
+      "source": {
+        "label": "The Peace Labs official store and brand story",
+        "url": "https://thepeacelabs.com/products/peace-balm-eucalyptus"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/peace-balm-eucalyptus.webp",
+          "alt": "The green Eucalyptus Peace Balm roll-on bottle beside its matching green carton and a bamboo cap on a white studio background, the box reading Muscle Relief Roll on, 100% Natural, Cruelty Free, Vegan, Made in Canada and NPN #80125835"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/peace-balm-store-page.webp",
+          "alt": "The Peace Labs store page for Cedar Mist, rated 5.0 from 4 reviews, described as a forest-inspired cedarwood and grapefruit roll-on for deep grounding, priced at $45"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/peace-balm-discovery-kit.webp",
+          "alt": "The Peace Balm Discovery Kit gift box holding five bamboo-capped roll-ons in deep green, green, pale green, lilac and teal, the box front reading Peace Balm Discovery Kit, 50 ML, NPN #80125835, Lotion"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/peace-balm-lavender.webp",
+          "alt": "A woman rolling the lavender Peace Balm onto the side of her neck and shoulder on a sofa, the bottle reading Peace Balm Muscle Relief Roll on"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/peace-balm-apply.webp",
+          "alt": "A lilac Peace Balm roll-on held against a woman's neck, the PEACE BALM lettering clear on the bottle, with a teal earring and gold ring visible"
         }
       ]
     }
