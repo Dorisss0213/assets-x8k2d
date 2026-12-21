@@ -4142,6 +4142,45 @@
           "alt": "A hand holding the white Fuxiaobai Pocket Tea Paste stick against a grey sweater and denim jeans, with the pocket tea paste series label at the top"
         }
       ]
+    },
+    {
+      "id": "amuri-aromatic-herbal-balm",
+      "category": "pain-relief",
+      "trend": "pain-relief-beautification",
+      "brand": "AMURI (Thailand)",
+      "name": "Aromatic Herbal Balm",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A beauty-led alternative to Tiger Balm</mark></strong> — AMURI pairs its own blend of 18 herbs for sore muscles with fine fragrance.",
+        "<strong>Clip it to your bag</strong> — the balm doubles as a solid perfume and comes in a colourful silicone case with a built-in loop.",
+        "<strong>Seven scents</strong> — including Thai Tea &amp; Vanilla, Peach &amp; Apple and limited-edition Mango Sticky Rice."
+      ],
+      "price": "US$4.90 / 15 g",
+      "source": {
+        "label": "AMURI Thailand · Aromatic Herbal Balm",
+        "url": "https://amuri.co.th/en/product/aromatic-herbal-balm/"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/amuri-balm-on-bag.webp",
+          "alt": "An open AMURI balm tin in its silicone holder clipped to a shoulder bag"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/amuri-balm-peach-apple.webp",
+          "alt": "Blue Peach and Apple balm with a matching clip beside fresh fruit"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/amuri-balm-thai-tea.webp",
+          "alt": "Orange Thai Tea and Vanilla balm beside a glass of Thai tea"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/amuri-balm-lemongrass-lime.webp",
+          "alt": "Green Lemongrass and Kaffir Lime balm with a silicone clip"
+        }
+      ]
     }
   ]
 }
