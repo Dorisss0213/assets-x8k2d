@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "categories": [
     {
       "id": "supplement",
@@ -4264,6 +4264,50 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/brisse-rabbit-tongue-tint-film-wconcept-rank.webp",
           "alt": "W Concept Korea's oral-care category page showing the Brisse rabbit tongue tint film ranked number one"
+        }
+      ]
+    },
+    {
+      "id": "cogit-cool-babubabu",
+      "category": "pain-relief",
+      "trend": "pain-relief-beautification",
+      "brand": "Cogit (Japan)",
+      "name": "COOL BABUBABU Cooling Spray",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A DIY cooling patch in a can</mark></strong> — the blue foam forms a flexible gel sheet in seconds.",
+        "<strong>Shape it to fit</strong> — make a small patch or a longer strip to wrap around a wrist or ankle. <a href=\"https://www.instagram.com/reel/DbuRewPho7E/\" target=\"_blank\" rel=\"noopener\">Watch the demo</a>",
+        "<strong>Post-workout cooling</strong> — the stretchy texture and citrus scent give a familiar cold pack the playful feel of a skincare mask."
+      ],
+      "price": "~US$9 / 220 ml (¥1,430 in Japan)",
+      "source": {
+        "label": "Cogit Japan · COOL BABUBABU",
+        "url": "https://www.cogit.co.jp/goods/19877/"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/cogit-cool-babubabu-demo.webp",
+          "alt": "Cogit demo showing blue foam turning into a sheet, wrapping around a wrist and fitting across a forehead"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/cogit-cool-babubabu-spray.webp",
+          "alt": "The nozzle dispenses bright blue cooling foam"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/cogit-cool-babubabu-stretch.webp",
+          "alt": "Two hands stretching a flexible strip of cooling gel"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/cogit-cool-babubabu-wrap.webp",
+          "alt": "The blue gel wrapped around a wrist"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/cogit-cool-babubabu-can.webp",
+          "alt": "COOL BABUBABU 220 ml spray can with a polar bear on the front"
         }
       ]
     }
