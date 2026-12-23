@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "categories": [
     {
       "id": "supplement",
@@ -82,7 +82,7 @@
       "id": "oral-beautification",
       "category": "oral-care",
       "name": "Beautification",
-      "summary": "Skincare logic applied to the whole brushing regimen — hero actives with % printed on the front (The Ordinary style), serum-style packaging and texture. One consistent actives-and-% system across toothpaste, sprays and mouthwash."
+      "summary": "Skincare logic applied to the whole brushing regimen — hero actives with % printed on the front (The Ordinary style), serum-style packaging and texture. One consistent actives-and-% system across toothpaste, sprays and mouthwash, and tongue tint films that colour the tongue with plant pigments, turning freshening breath into a make-up effect."
     },
     {
       "id": "disruptive-format-coffee-tea",
@@ -4219,6 +4219,51 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/blanbunny-tea-book-hands.webp",
           "alt": "An orange Candy Dream Metropolis case held open in two hands, the inner lid printed with the city name and four illustrated flavour vignettes, and twelve round tea tins plus a gold star pouch and a flower-shaped pendant nestled in black velvet lining"
+        }
+      ]
+    },
+    {
+      "id": "brisse-rabbit-tongue-tint-film",
+      "category": "oral-care",
+      "trend": "oral-beautification",
+      "brand": "Brisse (HLB Global)",
+      "name": "Rabbit Tongue Tint Film",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Makeup logic moved onto the tongue</mark></strong> — a dissolving film that tints the tongue a soft pink instead of colouring the lips, using plant pigments rather than added colourants",
+        "<strong>One film, no water</strong> — pullulan film carrying Bromelain S, green tea extract, Aspergillus enzymes, propolis and aloe, 105.5 mg a sheet in ten sealed pouches",
+        "<strong>Three flavours, one habit</strong> — Signature Mist, Peach Mist and Cranberry Mint, sold at KR₩14,500 on Olive Young, where it ranks first in W Concept Korea's oral-care category",
+        "<strong>Colours named on the label</strong> — tomato, purple sweet potato, grape skin and gardenia blue, and HLB Global bills it oral-etiquette care for users in their twenties and thirties"
+      ],
+      "sales": "1,303 reviews at 4.7 on Olive Young <span class=\"hedge\">(listing, Dec 2026)</span> · No.1 in W Concept Korea's oral-care category <span class=\"hedge\">(ranking)</span> · Featured on ENA's Idol Dispatch Work <span class=\"hedge\">(brand)</span>",
+      "source": {
+        "label": "Olive Young and W Concept Korea listings",
+        "url": "https://www.wconcept.com/product/tongue-tint-film/720982729.html"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/brisse-rabbit-tongue-tint-film-model.webp",
+          "alt": "A model against a red backdrop winking with her tongue out and tinted a soft red, three Brisse rabbit tongue tint film boxes in mint, peach and cranberry shown beside her"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/brisse-rabbit-tongue-tint-film-boxes.webp",
+          "alt": "Three Brisse rabbit tongue tint film boxes in mint, peach and cranberry laid on a table next to a silver quilted pouch, each box scalloped like a vintage label and printed with the flavour name"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/brisse-rabbit-tongue-tint-film-sachet.webp",
+          "alt": "A hand holding an opened silver individual foil pouch with a small square of red tinted film inside, the mint Signature Mist box standing behind it"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/brisse-rabbit-tongue-tint-film-flavours.webp",
+          "alt": "The three Brisse flavours arranged as packaging and loose films, each paired with a caption naming the flavour and its tongue-staining effect"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/brisse-rabbit-tongue-tint-film-wconcept-rank.webp",
+          "alt": "W Concept Korea's oral-care category page showing the Brisse rabbit tongue tint film ranked number one"
         }
       ]
     }
