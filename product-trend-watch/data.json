@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "categories": [
     {
       "id": "supplement",
@@ -52,7 +52,7 @@
       "id": "healthy-functional-snack",
       "category": "supplement",
       "name": "Functional Snacks",
-      "summary": "Fortified cookies, fruit melts, marshmallow pops, mini cones, drink straws and functional chocolate."
+      "summary": "Fortified cookies, fruit melts, marshmallow pops, mini cones, drink straws and functional chocolate, and windmill-shaped sugar-free lollipops that carry vitamin C and lutein ester in five fruit flavours."
     },
     {
       "id": "jelly",
@@ -4308,6 +4308,46 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/cogit-cool-babubabu-can.webp",
           "alt": "COOL BABUBABU 220 ml spray can with a polar bear on the front"
+        }
+      ]
+    },
+    {
+      "id": "beazero-zero-sugar-windmill-lollipop",
+      "category": "supplement",
+      "trend": "healthy-functional-snack",
+      "brand": "Beazero 未零 (Linghe Future Food, Suzhou)",
+      "name": "Zero-Sugar Windmill Lollipop",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A vitamin dose shaped like a windmill</mark></strong> — a white-hub lollipop with five heart-shaped petals, one per flavour, so 30% NRV vitamin C and a lutein ester claim arrive as a spinning toy",
+        "<strong>Zero sugar, zero fat, zero additives</strong> — maltitol syrup and maltitol sweeten it, pectin and citric acid keep the chew soft, and a third-party test found five sugars below detection",
+        "<strong>One stick, one portion</strong> — 12 g in a sealed aluminium sachet, sold as a 10-stick 120 g box and a 30-stick box for children aged three and up; sugar alcohols can upset small stomachs",
+        "<strong>Roughly ¥1.80 a stick</strong> — ¥53.9 for a 30-stick box of 12 g sticks on the Beazero JD store, against ¥39.9 in the Beazero Tmall flagship or ¥19.9 after its ¥20 limited-time subsidy"
+      ],
+      "sales": "50,000+ reviews on the JD 10-stick listing <span class=\"hedge\">(listing)</span> · 10,000+ units sold in the Beazero Tmall flagship <span class=\"hedge\">(listing)</span> · 1,444 ratings on a Youzan storefront <span class=\"hedge\">(listing, Dec 2026)</span>",
+      "source": {
+        "label": "JD and Tmall listings for the Beazero zero-sugar windmill lollipop",
+        "url": "https://item.jd.com/100362308146.html"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/beazero-zero-sugar-windmill-lollipop-hero.webp",
+          "alt": "A girl licking a white windmill lollipop against a blue sky, green selling-point tags beside her and handwritten Chinese copy saying the flavour is spinning"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/beazero-zero-sugar-windmill-lollipop-texture.webp",
+          "alt": "Fingers holding an orange heart-shaped gummy above a white plate scattered with red, green, yellow and pink hearts, with a complete five-petal windmill lollipop behind"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/beazero-zero-sugar-windmill-lollipop-vitamins.webp",
+          "alt": "Yellow juice splashing over red, yellow, green and pink heart gummies, round badges for vitamin C and lutein ester, and a white windmill lollipop in the background"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/beazero-zero-sugar-windmill-lollipop-zero-claims.webp",
+          "alt": "A ring of grapefruit, melon, strawberry and cherries on a white plate under the headline for a truly zero-sugar zero-fat treat, with four additives struck out"
         }
       ]
     }
