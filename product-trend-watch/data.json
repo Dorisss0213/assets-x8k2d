@@ -76,7 +76,7 @@
       "id": "disruptive-format",
       "category": "oral-care",
       "name": "New Formats in Oral Care",
-      "summary": "From toothpaste that pipes like frosting to mouthwash you can chew, new formats change how people brush, floss and freshen their breath."
+      "summary": "From toothpaste that pipes like frosting to mouthwash you can chew, new formats change how people brush, floss and freshen their breath, and single-use multi-tool burst-bead toothbrushes fold floss, toothpick and tongue scraper into one handle."
     },
     {
       "id": "oral-beautification",
@@ -4348,6 +4348,52 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/beazero-zero-sugar-windmill-lollipop-zero-claims.webp",
           "alt": "A ring of grapefruit, melon, strawberry and cherries on a white plate under the headline for a truly zero-sugar zero-fat treat, with four additives struck out"
+        }
+      ]
+    },
+    {
+      "id": "iqou-naic-portable-burst-bead-toothbrush",
+      "category": "oral-care",
+      "trend": "disruptive-format",
+      "brand": "iQOU · NAI'C",
+      "name": "Portable Burst-Bead Multi-Tool Toothbrush — 4-in-1 / 5-in-1 Disposable",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">One stick replaces the whole kit</mark></strong> — the brush head, a flosser, a toothpick and a tongue scraper share one handle, so a trip needs no toothpaste tube, no cup and no floss box",
+        "<strong>Scented burst beads instead of a tube</strong> — NAI'C's beads release gel when bitten, so no water and no toothpaste needed; iQOU skips the tube but still asks for water; scents run Juicy Peach to mint",
+        "<strong>Tools hide in the handle, sticks seal one at a time</strong> — the toothpick and floss retract into the grip; each stick ships sealed and is thrown away after use, and iQOU maps the routine to four steps",
+        "<strong>The toothbrush becomes a refill consumable</strong> — NAI'C ships five-stick bags and ran a gift-with-purchase refill promotion to 31 Dec 2026, so the format is bought again rather than owned",
+        "<strong>Price</strong> — CN¥1.5–3.6 a stick, CN¥29.9–86.9 a pack for the same multi-tool burst-bead format on JD (20-stick packs CN¥29.9–43.5; 24-stick plus mouthwash CN¥86.9)"
+      ],
+      "sales": "No published sales for either brand <span class=\"hedge\">(platform-native sellers); the format already sells at scale on JD, where 12–26-stick packs list CN¥29.9–214</span>",
+      "source": {
+        "label": "JD 次抛牙刷 category guide — burst-bead vs freeze-dried formats, pack prices CN¥11.26–214",
+        "url": "https://dir.jd.com/guide/jd-geo-guide-ci-pao-ya-shua-v1"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/burst-bead-naic-juicy-peach.webp",
+          "alt": "NAI'C scented burst toothbrush in the Juicy Peach black box, five sticks per bag"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/burst-bead-iqou-four-steps.webp",
+          "alt": "iQOU four-step routine: unwrap, floss and pick, wet and brush, flip for the tongue"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/burst-bead-iqou-anatomy.webp",
+          "alt": "iQOU 4-in-1 handle broken down into brush head, toothpick, floss and tongue scraper"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/burst-bead-naic-travel-5in1.webp",
+          "alt": "NAI'C 5-in-1 travel toothbrush with hidden toothpick and floss, positioned as a business-trip essential"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/burst-bead-naic-colour-lineup.webp",
+          "alt": "NAI'C line-up of five colourways of the scented burst toothbrush, five sticks per bag"
         }
       ]
     }
