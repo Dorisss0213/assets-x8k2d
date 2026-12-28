@@ -93,7 +93,7 @@
       "id": "disruptive-format-coffee-tea",
       "category": "coffee-tea",
       "name": "Instant Coffee & Tea Formats",
-      "summary": "Coffee paste in a tube, nitro coffee concentrate, pressed tea shapes and freeze-dried blocks for coffee, tea and fruit tea, plus pocket-sized tins of Yunnan tea paste shaped as loose leaf balls, sold as randomised blind-box flavour assortments."
+      "summary": "Coffee paste in a tube, nitro coffee concentrate, pressed tea shapes and freeze-dried blocks for coffee, tea and fruit tea, plus pocket-sized tins of Yunnan tea paste shaped as loose leaf balls, sold as randomised blind-box flavour assortments, and a spoon-shaped single-serve ginger honey sachet you tear and stir into hot water for an eight-second cup."
     },
     {
       "id": "playful-packaging",
@@ -4480,6 +4480,46 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/dreamlight-air-cushion-fit.webp",
           "alt": "Dreamlight 4S Pro sizing diagram: 70 cm head circumference, 40 cm mask width, hook-and-loop patches on the strap"
+        }
+      ]
+    },
+    {
+      "id": "smeal-warm-spoon-ginger-honey",
+      "category": "coffee-tea",
+      "trend": "disruptive-format-coffee-tea",
+      "brand": "SMEAL 暖勺 (Senfengyuan Bee, Shanghai)",
+      "name": "Warm Spoon Ginger-Honey Sachets",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A tea spoon built into the sachet</mark></strong> — each 12 g stick is a spoon-shaped pouch you tear and stir, patented as ZL 2019 3 0323497.4 and ZL 2019 2 0847638.7, a cup takes eight seconds",
+        "<strong>Six named origins, no brown sugar</strong> — New Zealand manuka honey, Changbai ginseng paste, Xishuangbanna motherwort honey, Luoping yellow ginger, Xinjiang grey jujube and rose, 0 g fat",
+        "<strong>Four moments a day</strong> — one in the morning for breakfast, one through overtime, one on period days and one before sleep, though it is barred for pregnancy, nursing and under-14s",
+        "<strong>Seven sticks to a tin, ¥139.92 for five</strong> — each 84 g tin holds seven 12 g sticks at 40.47 kcal a stick, and JD's Smeal flagship lists the five-tin pack at ¥159, 12% off over ¥99"
+      ],
+      "sales": "20,000+ reviews on the JD Smeal flagship listing <span class=\"hedge\">(listing)</span> · Over 1,000 units sold in the Tmall supermarket <span class=\"hedge\">(listing)</span> · 823 followers on the SMZDM brand page <span class=\"hedge\">(listing)</span>",
+      "source": {
+        "label": "JD Smeal flagship listing and SMZDM product record",
+        "url": "https://item.jd.com/100015197385.html"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/smeal-warm-spoon-ginger-honey-tin.webp",
+          "alt": "A purple-to-pink SMEAL tin beside a glass of pale honey-ginger liquid with a spoon in it, two red dates on the table and the headline promising a warm cup in eight seconds"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/smeal-warm-spoon-spoon-sachet.webp",
+          "alt": "A purple SMEAL sachet with a spoon-shaped pouch visible at the top, next to diagrams showing how to tear the film and stir it in two steps"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/smeal-warm-spoon-four-moments.webp",
+          "alt": "Crystallised manuka honey dripping from a comb beside a spoonful of amber liquid, labelled for breakfast, night shift, menstruation and bedtime"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/smeal-warm-spoon-six-ingredients.webp",
+          "alt": "The SMEAL range arranged with strips naming rose, Luoping small yellow ginger and Xinjiang grey jujube, each paired with a photo of the ingredient"
         }
       ]
     }
