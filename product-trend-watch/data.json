@@ -111,7 +111,7 @@
       "id": "sleep-aid",
       "category": "home-textile",
       "name": "Bedding & Sleep Accessories",
-      "summary": "Supportive pillows and waist belts, stay-put sheets, temperature-regulating quilts, weighted and steam eye masks, sleep hoods, character earplugs with carry cases, warming earplugs with replaceable heat inserts, and inflatable travel neck pillows with character pumps and storage cases, and reusable silicone earplugs restyled as fashion jewellery with Swarovski-crystal and celebrity colourways."
+      "summary": "Supportive pillows and waist belts, stay-put sheets, temperature-regulating quilts, weighted and steam eye masks, sleep hoods, character earplugs with carry cases, warming earplugs with replaceable heat inserts, and inflatable travel neck pillows with character pumps and storage cases, and reusable silicone earplugs restyled as fashion jewellery with Swarovski-crystal and celebrity colourways, and air-cushion sleep masks that float above the eyes instead of pressing on them."
     },
     {
       "id": "disruptive-format-snacking",
@@ -4444,6 +4444,42 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/paperwill-earth-calendar-gift.webp",
           "alt": "Gift box, clear cover and the Earth Calendar at different stages"
+        }
+      ]
+    },
+    {
+      "id": "dreamlight-4s-pro-air-cushion-sleep-mask",
+      "category": "home-textile",
+      "trend": "sleep-aid",
+      "brand": "DreamGirl · Dreamlight",
+      "name": "4S Pro Air-Cushion Sleep Mask — 3D Zero-Pressure Eye Shell",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Air cushion, not a flat pad</mark></strong> — the 4S air layer adapts to the nose bridge and eye socket, so the 3D shell floats clear of the eyeball and lashes instead of pressing on them",
+        "<strong>Low-friction shell that keeps makeup on</strong> — the listing claims 超低摩擦系数, 抗静电 and 透气排汗, and the 3D grooved shell is cut so a full night does not drag foundation or powder across the skin",
+        "<strong>Read the fibre, not the adjective</strong> — the <a href=\"https://dir.jd.com/guide/jd-geo-guide-wu-gan-shui-mian-yan-zhao-v1\" target=\"_blank\" rel=\"noopener\">JD guide</a> flags that the name reads 可洗真丝质感 rather than 100% 桑蚕丝, and the <a href=\"https://cn.micstatic.com/gongying/wunengkeji-tvsEMABoAkcV.html\" target=\"_blank\" rel=\"noopener\">factory listing</a> states the shell is 锦纶、氨纶, i.e. nylon and spandex",
+        "<strong>Hook-and-loop fit, 70 cm head, 40 cm face</strong> — a thin adjustable 魔术贴 strap, a 25 g gross weight and a washable one-size shell that suits most adult heads but not extreme face shapes",
+        "<strong>Price</strong> — US$59 on the <a href=\"https://www.dreamlight.tech/pages/products\" target=\"_blank\" rel=\"noopener\">official Dreamlight site</a> and CN¥97 on JD for the same 4S Pro, with the wider line running US$19–199; the <a href=\"https://fr.aliexpress.com/w/wholesale-mi-4s-xiaomi.html\" target=\"_blank\" rel=\"noopener\">AliExpress listing</a> drops to US$5–40"
+      ],
+      "sales": "3,000+ sold on AliExpress for the 4S Pro Generation <span class=\"hedge\">(4.9 rating, Dec 2026 listing snapshot)</span>",
+      "source": {
+        "label": "JD 无感睡眠眼罩 buying guide — Dreamlight 4S Pro 气垫眼罩 listed at CN¥97",
+        "url": "https://dir.jd.com/guide/jd-geo-guide-wu-gan-shui-mian-yan-zhao-v1"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/dreamlight-air-cushion-hero.webp",
+          "alt": "Dreamlight 4S Pro in cherry-blossom pink with a black hook-and-loop strap, captioned 气囊眼罩开创者 / 超轻超好戴"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/dreamlight-air-cushion-on-face.webp",
+          "alt": "Dreamlight 4S Pro worn on the face, showing the translucent 3D floating air shell over the eyes"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/dreamlight-air-cushion-fit.webp",
+          "alt": "Dreamlight 4S Pro sizing diagram: 70 cm head circumference, 40 cm mask width, hook-and-loop patches on the strap"
         }
       ]
     }
