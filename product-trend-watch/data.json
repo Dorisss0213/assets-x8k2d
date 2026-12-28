@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "categories": [
     {
       "id": "supplement",
@@ -45,6 +45,11 @@
       "id": "pain-relief",
       "name": "Pain Relief",
       "emoji": "🩹"
+    },
+    {
+      "id": "new-opportunities",
+      "name": "New Opportunities",
+      "emoji": "💡"
     }
   ],
   "trends": [
@@ -215,6 +220,12 @@
       "category": "pain-relief",
       "name": "Beautification",
       "summary": "Personal-care packaging, fragrance and application formats that make everyday relief feel more approachable. Cooling and soothing references are distinguished from medicated pain relief, and medicated menthol-and-camphor roll-ons and fragrance-led discovery kits built for everyday relief."
+    },
+    {
+      "id": "creative-stationery",
+      "category": "new-opportunities",
+      "name": "Creative Stationery",
+      "summary": "Everyday stationery that reveals a little more with each use and leaves you with a keepsake."
     }
   ],
   "products": [
@@ -4394,6 +4405,45 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/burst-bead-naic-colour-lineup.webp",
           "alt": "NAI'C line-up of five colourways of the scented burst toothbrush, five sticks per bag"
+        }
+      ]
+    },
+    {
+      "id": "paperwill-earth-calendar",
+      "category": "new-opportunities",
+      "trend": "creative-stationery",
+      "brand": "Paperwill 纸志 (China)",
+      "name": "3D Earth Calendar",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">A calendar that turns into a globe</mark></strong> — tear off one dated page a day to reveal the continents, layer by layer. <a href=\"https://www.youtube.com/watch?v=jFRZdJ1jAGc\" target=\"_blank\" rel=\"noopener\">Watch the reveal</a>",
+        "<strong>From desk notes to a keepsake</strong> — jot a note on each page. By day 365, you have a paper globe to display under the clear cover.",
+        "<strong>Ideas to explore</strong> — a 24-day Advent calendar that reveals a Christmas village, or a memo pad that blooms into a bouquet."
+      ],
+      "price": "US$52.61 on sale · <a href=\"https://en.pinkoi.com/product/gvxmGLzD\" target=\"_blank\" rel=\"noopener\">2026 English edition on Pinkoi</a>",
+      "source": {
+        "label": "Paperwill · Earth Calendar",
+        "url": "https://www.paperwill.net/wOPRsxe/products/pJ0t8/74"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/paperwill-earth-calendar-desk.webp",
+          "alt": "A colourful paper globe emerging from a stack of calendar pages on a desk"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/paperwill-earth-calendar-peel.webp",
+          "alt": "A hand pulling away a dated corner to reveal more of the globe"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/paperwill-earth-calendar-globe.webp",
+          "alt": "The finished globe with layers of coloured paper, held in two hands"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/paperwill-earth-calendar-gift.webp",
+          "alt": "Gift box, clear cover and the Earth Calendar at different stages"
         }
       ]
     }
