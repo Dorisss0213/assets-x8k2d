@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "categories": [
     {
       "id": "supplement",
@@ -4520,6 +4520,55 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/smeal-warm-spoon-six-ingredients.webp",
           "alt": "The SMEAL range arranged with strips naming rose, Luoping small yellow ginger and Xinjiang grey jujube, each paired with a photo of the ingredient"
+        }
+      ]
+    },
+    {
+      "id": "fiboo-functional-freeze-dried-coffee",
+      "category": "coffee-tea",
+      "trend": "nutrient-enriched-coffee",
+      "brand": "fiboo.life (China)",
+      "name": "Freeze-Dried Coffee + Supplements",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">Pick a mini cup to match your day</mark></strong> — six colour-coded Arabica blends in one tub. Stir the contents into cold water.",
+        "<strong>How fiboo positions each blend</strong><span style=\"display:block;padding-left:12px;text-indent:-12px\"><span aria-hidden=\"true\" style=\"color:#90b42d\">●</span> <strong>Morning</strong> — Corn silk + prickly pear for a lighter start</span><span style=\"display:block;padding-left:12px;text-indent:-12px\"><span aria-hidden=\"true\" style=\"color:#e34936\">●</span> <strong>Pre-workout</strong> — EGCG + tea polyphenols for calorie burn</span><span style=\"display:block;padding-left:12px;text-indent:-12px\"><span aria-hidden=\"true\" style=\"color:#e5af28\">●</span> <strong>Regularity</strong> — Two prebiotic fibres, inulin + FOS</span><span style=\"display:block;padding-left:12px;text-indent:-12px\"><span aria-hidden=\"true\" style=\"color:#955237\">●</span> <strong>Before meals</strong> — White kidney bean, L-arabinose + mulberry leaf for carb management</span><span style=\"display:block;padding-left:12px;text-indent:-12px\"><span aria-hidden=\"true\" style=\"color:#b193cf\">●</span> <strong>After meals</strong> — Prune + inulin for digestive comfort</span><span style=\"display:block;padding-left:12px;text-indent:-12px\"><span aria-hidden=\"true\" style=\"color:#23aaca\">●</span> <strong>Evening workouts</strong> — Yerba mate + green coffee for a pick-me-up</span>",
+        "<strong>Sold separately · Vitality Coffee</strong> — low-caffeine coffee with 200 mg of blood protein peptides and ginger. Marketed for everyday energy and period comfort."
+      ],
+      "price": "From ~US$25 for 60 servings <span class=\"hedge\">(Taobao promo)</span>",
+      "sales": "3,000+ sold on the listing · ~500K Taobao store followers",
+      "source": {
+        "label": "fiboo.life · Taobao listing and store, Dec 2026"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/fiboo-functional-freeze-dried-coffee-mix.webp",
+          "alt": "A tub of 60 miniature coffee cups, colour-coded by blend"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/fiboo-functional-freeze-dried-coffee-morning-workout.webp",
+          "alt": "Green morning cup with corn silk and prickly pear, and red pre-workout cup with tea polyphenols"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/fiboo-functional-freeze-dried-coffee-fibre-meals.webp",
+          "alt": "Yellow prebiotic fibre cup for regularity and brown white kidney bean blend for before meals"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/fiboo-functional-freeze-dried-coffee-prune-mate.webp",
+          "alt": "Purple prune and inulin blend for after meals, and blue yerba mate blend for evening workouts"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/fiboo-functional-freeze-dried-coffee-vitality.webp",
+          "alt": "Separate Vitality Coffee pack with ginger and 200 mg of blood protein peptides in low-caffeine coffee"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/fiboo-functional-freeze-dried-coffee-period.webp",
+          "alt": "Brand positioning for the low-caffeine blend, including energy and period comfort"
         }
       ]
     }
