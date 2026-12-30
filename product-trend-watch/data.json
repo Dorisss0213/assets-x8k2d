@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "categories": [
     {
       "id": "supplement",
@@ -4569,6 +4569,35 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/fiboo-functional-freeze-dried-coffee-period.webp",
           "alt": "Brand positioning for the low-caffeine blend, including energy and period comfort"
+        }
+      ]
+    },
+    {
+      "id": "sprinklebites-protein-sprinkles",
+      "category": "supplement",
+      "trend": "disruptive-format-supplement",
+      "brand": "SprinkleBites (US)",
+      "name": "Protein Sprinkles",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">5g of plant protein per sachet</mark></strong> — sprinkle crunchy pea protein over toast, yoghurt or oats.",
+        "<strong>Dessert sprinkles for breakfast</strong> — turmeric gives Lemonade its bright yellow colour. The Berry mix gets its blue from spirulina.",
+        "<strong>Idea for a wider range</strong> — a different shape for each ingredient. Fibre hearts, collagen flowers or vitamin stars."
+      ],
+      "price": "US$19.99 for 10 Lemonade sachets <span class=\"hedge\">(brand pre-order)</span><br><a href=\"https://thrivemarket.com/p/sprinklebites-protein-sprinkles-variety-pack-cocoa-and-berry\" target=\"_blank\" rel=\"noopener\">Thrive Market</a> also lists an 8-pack of Cocoa &amp; Berry.",
+      "source": {
+        "label": "SprinkleBites · Lemonade 10-pack",
+        "url": "https://www.sprinklebites.com/products/yellow-lemon-reduced-sugar-protein-sprinkles-10-pack"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/sprinklebites-protein-sprinkles-breakfast.webp",
+          "alt": "SprinkleBites campaign showing bright yellow protein sprinkles on a frosted pastry"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/sprinklebites-protein-sprinkles-banana-toast.webp",
+          "alt": "Banana toast topped with crunchy yellow protein sprinkles"
         }
       ]
     }
