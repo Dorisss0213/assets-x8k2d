@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "categories": [
     {
       "id": "supplement",
@@ -93,7 +93,7 @@
       "id": "disruptive-format-coffee-tea",
       "category": "coffee-tea",
       "name": "Instant Coffee & Tea Formats",
-      "summary": "Coffee paste in a tube, nitro coffee concentrate, pressed tea shapes and freeze-dried blocks for coffee, tea and fruit tea, plus pocket-sized tins of Yunnan tea paste shaped as loose leaf balls, sold as randomised blind-box flavour assortments, and a spoon-shaped single-serve ginger honey sachet you tear and stir into hot water for an eight-second cup."
+      "summary": "Coffee paste in a tube, nitro coffee concentrate, pressed tea shapes and freeze-dried blocks for coffee, tea and fruit tea, plus pocket-sized tins of Yunnan tea paste shaped as loose leaf balls, sold as randomised blind-box flavour assortments, and a spoon-shaped single-serve ginger honey sachet you tear and stir into hot water for an eight-second cup, and a 39x espresso concentrate in a flat 8 ml card that pours a 300 ml cup and layers through milk for a home Dirty."
     },
     {
       "id": "playful-packaging",
@@ -4598,6 +4598,46 @@
           "type": "image",
           "src": "https://fastly.jsdelivr.net/gh/Dorisss0213/assets-x8k2d@main/product-trend-watch/media-webp/sprinklebites-protein-sprinkles-banana-toast.webp",
           "alt": "Banana toast topped with crunchy yellow protein sprinkles"
+        }
+      ]
+    },
+    {
+      "id": "liancoffee-dirty-espresso-39x",
+      "category": "coffee-tea",
+      "trend": "disruptive-format-coffee-tea",
+      "brand": "连咖啡 (Lian Coffee)",
+      "name": "Dirty Espresso 39x Concentrate — 8 ml Card Sachets",
+      "features": [
+        "<strong><mark style=\"background:var(--red-soft);color:inherit;border-radius:3px;padding:0 .2em\">39x concentrate in an 8 ml card</mark></strong> — one 8 ml sachet pours a 300 ml cup, where mainstream coffee liquids at 8-15x stop at 150-200 ml; each card is the extraction of about 18 g of roasted beans, or roughly 105 beans per the listing",
+        "<strong>Thick enough to cling to the glass</strong> — the concentrate sinks through milk in visible layers, so a cafe Dirty can be rebuilt at home in seconds; single-pass extraction taking only the front and middle fractions, aseptic oxygen-free hot filling, 0 g fat",
+        "<strong>100% Colombian Arabica</strong> — high-altitude washed beans, medium-deep roast, dark chocolate and nut notes with low acidity; the ingredient list is just concentrated coffee, water and sodium bicarbonate",
+        "<strong>Fold, squeeze, no splash</strong> — the flat card format slips into a pocket or bag and needs no machine, grinder or ice; 270-day shelf life at room temperature"
+      ],
+      "price": "CN¥8.9-9.9 for 3 x 8 ml, CN¥65.8-95.2 for the 32-card box (about CN¥2-3 a cup) <span class=\"hedge\">(JD and SMZDM listings, Dec 2026)</span>",
+      "source": {
+        "label": "JD product listings and SMZDM price records",
+        "url": "https://www.smzdm.com/p/187976647/"
+      },
+      "media": [
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/liancoffee-dirty-espresso-box.webp",
+          "alt": "Lian Coffee Dirty Espresso box and a single card sachet beside a glass of iced Dirty with the concentrate layering through the milk, with 39x and 100% Arabica badges"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/liancoffee-dirty-espresso-sachet.webp",
+          "alt": "A single Lian Coffee Dirty Espresso card sachet against a swirl of glossy coffee concentrate, labelled 100% Arabica, Colombia, with a note that one card is about 18 g of roasted beans"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/liancoffee-dirty-espresso-pour.webp",
+          "alt": "A woman squeezing a Dirty Espresso card into a bottle of milk, with the headline promising one small card makes a large 300 ml cup"
+        },
+        {
+          "type": "image",
+          "src": "https://fastly.jsdelivr.net/gh/dorisss0213/beauty-innovation-media@main/product-trend-watch/media-webp/liancoffee-dirty-espresso-comparison.webp",
+          "alt": "Side-by-side comparison of a mainstream coffee liquid at 8-15x making 150-200 ml and Lian Coffee Dirty Espresso at 39x making 300 ml"
         }
       ]
     }
